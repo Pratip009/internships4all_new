@@ -48,7 +48,7 @@ export default async function MyApplications({ searchParams }: { searchParams: P
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {apps.map((a) => (
             <li key={String(a._id)}>
-              <Link href={`/student/applications/${a._id}`} className="grid gap-4 p-4 hover:bg-paper sm:p-5 md:grid-cols-[1fr_300px] md:items-center">
+              <Link href={`/student/applications/${a._id}`} className="grid gap-4 p-4 hover:bg-paper-sunk sm:p-5 md:grid-cols-[1fr_300px] md:items-center">
                 <div className="flex min-w-0 items-center gap-3">
                   <CompanyLogo company={a.company} size={44} />
                   <div className="min-w-0">

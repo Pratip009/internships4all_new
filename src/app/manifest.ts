@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Internships and externships in Hudson County, New Jersey.",
     start_url: "/",
     display: "standalone",
-    background_color: "#F5F6FA",
+    background_color: "#FFFFFF",
     theme_color: "#1A47E5",
     icons: [
       { src: "/brand/icon-512.png", sizes: "512x512", type: "image/png" },

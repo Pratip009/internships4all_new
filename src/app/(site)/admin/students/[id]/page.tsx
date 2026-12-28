@@ -68,7 +68,7 @@ export default async function AdminStudent({ params }: { params: Promise<{ id: s
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {apps.map((a) => (
             <li key={String(a._id)}>
-              <Link href={`/admin/applications/${a._id}`} className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-paper">
+              <Link href={`/admin/applications/${a._id}`} className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-paper-sunk">
                 <span className="min-w-0">
                   <span className="block truncate font-medium">{a.internship?.title}</span>
                   <span className="block text-sm text-ink-muted">

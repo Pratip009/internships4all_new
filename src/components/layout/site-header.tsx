@@ -10,14 +10,15 @@ import { NavLinks } from "./nav-links";
 export async function SiteHeader() {
   const user = await getCurrentUser();
   const links = [
-    { href: "/internships", label: "Internships" },
+    { href: "/internships", label: "Find internships" },
+    ...(user?.role === "employer" ? [{ href: "/employer/internships/new", label: "Post an internship" }] : !user ? [{ href: "/for-employers", label: "For employers" }] : []),
     { href: "/companies", label: "Companies" },
     { href: "/blog", label: "Career guides" },
-    ...(user?.role === "employer" ? [{ href: "/employer/internships/new", label: "Post an internship" }] : !user ? [{ href: "/for-employers", label: "For employers" }] : []),
+    { href: "/p/about", label: "About" },
   ];
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 sm:px-6">
+      <div className="mx-auto flex h-[72px] max-w-[1200px] items-center gap-4 px-5">
         <Brand />
         <NavLinks links={links} />
         <div className="ml-auto flex items-center gap-2">
@@ -31,11 +32,14 @@ export async function SiteHeader() {
             </>
           ) : (
             <>
-              <Link href="/login" className="hidden rounded-field px-3 py-2 text-[15px] font-semibold text-ink hover:bg-paper-sunk sm:block">
+              <Link href="/login" className="hidden rounded-field px-3 py-2 text-[15px] font-semibold text-ink hover:bg-paper-sunk lg:block">
                 Sign in
               </Link>
-              <ButtonLink href="/register" size="md" className="hidden sm:inline-flex">
-                Join free
+              <ButtonLink href="/register?role=employer" variant="outline" className="hidden xl:inline-flex">
+                Post a job
+              </ButtonLink>
+              <ButtonLink href="/register?role=student" variant="accent" className="hidden sm:inline-flex">
+                Post your resume
               </ButtonLink>
             </>
           )}

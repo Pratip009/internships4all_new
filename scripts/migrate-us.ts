@@ -10,9 +10,9 @@ config();
 
 import { writeFileSync } from "node:fs";
 import mongoose from "mongoose";
-import { Internship, Page, Settings, Taxonomy } from "../src/lib/models";
+import { Faq, Internship, Page, Settings, Taxonomy } from "../src/lib/models";
 import { DEFAULT_TAXONOMY } from "../src/lib/taxonomy-defaults";
-import { ABOUT, contactPage, legalPage } from "./us-content";
+import { ABOUT, FAQS, FAQ_RENAMES, contactPage, legalPage } from "./us-content";
 
 const APPLY = process.argv.includes("--apply");
 const LEGAL = process.argv.includes("--legal");
@@ -47,16 +47,23 @@ async function main() {
   }
 
   // Pages: replace only the original placeholder text
-  const page = async (p: { slug: string; title: string; body: string }, original: string) => {
+  const page = async (p: { slug: string; title: string; body: string }, ...originals: string[]) => {
     const cur = await Page.findOne({ slug: p.slug }).lean();
-    if (cur && !cur.body.includes(original)) return void (cur.body !== p.body && console.log(`- Left alone: /p/${p.slug} (already rewritten)`));
+    if (cur && (cur.body === p.body || !originals.some((o) => cur.body.includes(o)))) return void (cur.body !== p.body && console.log(`- Left alone: /p/${p.slug} (already rewritten)`));
     steps.push({ say: `Rewrite page /p/${p.slug}`, run: () => Page.updateOne({ slug: p.slug }, { $set: p }, { upsert: true }) });
   };
-  await page(ABOUT, "students across India");
+  await page(ABOUT, "students across India", "## Internships and externships close to home");
   if (email) await page(contactPage(email, process.env.SUPPORT_PHONE?.trim()), "support@yourdomain.com");
   else console.log("- Skipped: Contact page. Set SUPPORT_EMAIL first.");
   for (const p of legal) await page(p, "Replace this placeholder");
   if (!LEGAL) console.log("- Skipped: privacy policy and terms. Run with --legal after a lawyer has reviewed them.");
+
+  // FAQs: reword and add, never overwrite answers
+  for (const [from, to] of FAQ_RENAMES)
+    if ((await Faq.exists({ question: from })) && !(await Faq.exists({ question: to }))) steps.push({ say: `Reword FAQ: "${from}" to "${to}"`, run: () => Faq.updateOne({ question: from }, { question: to }) });
+  const asked = new Set((await Faq.find().select("question").lean()).map((f) => FAQ_RENAMES.find(([from]) => from === f.question)?.[1] ?? f.question));
+  const newFaqs = FAQS.filter((f) => !asked.has(f.question));
+  if (newFaqs.length) steps.push({ say: `Add ${newFaqs.length} FAQs: ${newFaqs.map((f) => f.question).join(" ")}`, run: () => Faq.insertMany(newFaqs) });
 
   const settings = await Settings.findOne({ key: "global" }).lean();
   if (email && !settings?.supportEmail) steps.push({ say: `Set the support email to ${email}`, run: () => Settings.updateOne({ key: "global" }, { supportEmail: email }, { upsert: true }) });
@@ -70,7 +77,7 @@ async function main() {
   if (steps.length && !APPLY) console.log("\nNothing was changed. Run again with --apply to make these changes.");
   if (steps.length && APPLY) {
     const file = `us-migration-backup-${new Date().toISOString().replace(/[:.]/g, "-")}.json`;
-    writeFileSync(file, JSON.stringify({ taxonomy: await Taxonomy.find().lean(), pages: await Page.find().lean(), settings, listings: old }, null, 2));
+    writeFileSync(file, JSON.stringify({ taxonomy: await Taxonomy.find().lean(), pages: await Page.find().lean(), faqs: await Faq.find().lean(), settings, listings: old }, null, 2));
     console.log(`\nBackup saved: ${file}`);
     for (const s of steps) await s.run();
     console.log("Done.");

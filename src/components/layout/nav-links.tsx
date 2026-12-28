@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 export function NavLinks({ links }: { links: { href: string; label: string }[] }) {
   const pathname = usePathname();
   return (
-    <nav className="hidden items-center gap-1 md:flex" aria-label="Main">
+    <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Main">
       {links.map((l) => {
         const active = pathname === l.href || pathname.startsWith(l.href + "/");
         return (
@@ -16,8 +16,8 @@ export function NavLinks({ links }: { links: { href: string; label: string }[] }
             href={l.href}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "relative rounded-field px-3 py-2 text-[15px] font-medium text-ink-soft hover:text-ink",
-              active && "text-ink after:absolute after:inset-x-3 after:-bottom-[13px] after:h-[3px] after:rounded-full after:bg-marigold",
+              "whitespace-nowrap rounded-[10px] px-3 py-2.5 text-[15px] font-semibold text-ink hover:bg-sky-soft",
+              active && "bg-sky-soft text-sky",
             )}
           >
             {l.label}

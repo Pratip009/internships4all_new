@@ -78,7 +78,7 @@ export function NotificationBell() {
             <ul className="max-h-96 divide-y divide-line overflow-y-auto">
               {data.items.map((n) => (
                 <li key={n._id}>
-                  <Link href={n.link || "/notifications"} onClick={() => setOpen(false)} className={cn("flex gap-3 px-4 py-3 hover:bg-paper", !n.read && "bg-marigold-soft/40")}>
+                  <Link href={n.link || "/notifications"} onClick={() => setOpen(false)} className={cn("flex gap-3 px-4 py-3 hover:bg-paper-sunk", !n.read && "bg-marigold-soft/40")}>
                     <span className={cn("mt-1.5 h-2 w-2 shrink-0 rounded-full", n.read ? "bg-transparent" : "bg-marigold")} />
                     <span className="min-w-0">
                       <span className="block text-sm font-medium leading-snug text-ink">{n.title}</span>

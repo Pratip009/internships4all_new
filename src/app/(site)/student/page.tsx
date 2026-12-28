@@ -125,7 +125,7 @@ export default async function StudentHome() {
           <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
             {active.map((a) => (
               <li key={String(a._id)}>
-                <Link href={`/student/applications/${a._id}`} className="grid gap-4 p-4 hover:bg-paper sm:grid-cols-[1fr_minmax(220px,300px)] sm:items-center sm:p-5">
+                <Link href={`/student/applications/${a._id}`} className="grid gap-4 p-4 hover:bg-paper-sunk sm:grid-cols-[1fr_minmax(220px,300px)] sm:items-center sm:p-5">
                   <div className="flex min-w-0 items-center gap-3">
                     <CompanyLogo company={a.company} size={44} />
                     <div className="min-w-0">

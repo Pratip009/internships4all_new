@@ -10,6 +10,7 @@ import { Badge, Chip } from "@/components/ui/badge";
 import { CompanyLogo } from "@/components/ui/avatar";
 import { Section } from "@/components/dashboard/stat";
 import { ModerationButtons, AdminInternshipForm } from "../moderation";
+import { jobTypeLabel } from "@/lib/constants";
 import { formatStipend } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Listing" };
@@ -53,7 +54,7 @@ export default async function AdminInternship({ params }: { params: Promise<{ id
       <Section title="Listing details">
         <dl className="grid gap-4 rounded-panel border border-line bg-paper-raised p-5 sm:grid-cols-3">
           {[
-            ["Type", i.jobType === "externship" ? "Externship" : "Internship"],
+            ["Type", jobTypeLabel(i.jobType)],
             ["Pay", formatStipend(i.stipend)],
             ["Duration", `${i.durationMonths} months`],
             ["Mode", `${i.workMode}${i.location ? ` · ${i.location}` : ""}`],
@@ -100,7 +101,7 @@ export default async function AdminInternship({ params }: { params: Promise<{ id
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {apps.map((a) => (
             <li key={String(a._id)}>
-              <Link href={`/admin/applications/${a._id}`} className="flex items-center justify-between px-4 py-3 hover:bg-paper">
+              <Link href={`/admin/applications/${a._id}`} className="flex items-center justify-between px-4 py-3 hover:bg-paper-sunk">
                 <span>
                   <span className="block font-medium">{a.snapshot?.name}</span>
                   <span className="text-sm text-ink-muted">{fmtDate(a.createdAt, "date")}</span>

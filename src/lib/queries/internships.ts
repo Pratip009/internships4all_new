@@ -13,7 +13,7 @@ const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v
 const many = (v: string | string[] | undefined) => (Array.isArray(v) ? v : v ? v.split(",") : []).filter(Boolean);
 
 export const LIST_FIELDS =
-  "title slug summary company workMode location stipend durationMonths deadline skills category jobType experienceLevel featured publishedAt applicationsCount openings";
+  "title slug summary company workMode location stipend durationMonths deadline skills category jobType academicCredit commute experienceLevel featured publishedAt applicationsCount openings";
 
 /** Only listings a student can actually see and apply to. */
 export function liveFilter(): FilterQuery<InternshipDoc> {
@@ -42,6 +42,7 @@ export async function searchInternships(sp: SearchParams, extra: FilterQuery<Int
   const pay = first(sp.pay);
   if (pay === "paid") filter["stipend.paid"] = true;
   if (pay === "unpaid") filter["stipend.paid"] = false;
+  if (pay === "credit") filter.academicCredit = true;
   const minStipend = toInt(first(sp.minStipend), 0);
   if (minStipend > 0) and.push({ "stipend.paid": true, "stipend.period": "hour", $or: [{ "stipend.max": { $gte: minStipend } }, { "stipend.min": { $gte: minStipend } }] });
 
@@ -50,9 +51,11 @@ export async function searchInternships(sp: SearchParams, extra: FilterQuery<Int
 
   const categories = many(sp.category);
   if (categories.length) filter.category = { $in: expandFields(categories) };
-  const type = first(sp.type);
-  if (type === "externship") filter.jobType = "externship";
-  if (type === "internship") filter.jobType = { $ne: "externship" };
+  const types = many(sp.type);
+  // Listings saved before job types existed have none, and count as internships.
+  const others = ["externship", "first_job"];
+  if (types.includes("internship")) filter.jobType = { $nin: others.filter((t) => !types.includes(t)) } as never;
+  else if (types.length) filter.jobType = { $in: types.filter((t) => others.includes(t)) } as never;
   const industry = first(sp.industry);
   if (industry) filter.industry = industry;
   const level = first(sp.level);

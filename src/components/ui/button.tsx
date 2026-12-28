@@ -4,8 +4,10 @@ import { cn } from "@/lib/utils";
 
 const variants = {
   primary: "bg-sky text-white hover:bg-sky-deep active:bg-sky-deep",
+  accent: "bg-accent text-white hover:bg-accent-deep",
+  white: "bg-white text-sky hover:bg-sky-soft",
   dark: "bg-ink text-white hover:bg-ink-soft",
-  outline: "border border-line bg-paper-raised text-ink hover:border-ink/40",
+  outline: "border border-line bg-paper-raised text-ink hover:border-sky hover:text-sky",
   ghost: "text-ink hover:bg-paper-sunk",
   danger: "bg-rose text-white hover:bg-[#AE2C41]",
   subtle: "bg-paper-sunk text-ink hover:bg-line/70",

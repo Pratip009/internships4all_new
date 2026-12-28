@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fmtDay, siteToday } from "@/lib/dates";
-import { WORK_AUTHORIZATION } from "@/lib/constants";
+import { WORK_AUTHORIZATION, jobTypeLabel } from "@/lib/constants";
 import { DEFAULT_TAXONOMY } from "@/lib/taxonomy-defaults";
 import { BadgeCheck, Briefcase, CalendarDays, Clock, Globe, DollarSign, GraduationCap, MapPin, TrainFront, Users } from "lucide-react";
 import { connectDB } from "@/lib/db";
@@ -88,7 +88,7 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
     description: i.description,
     datePosted: i.publishedAt,
     validThrough: i.deadline,
-    employmentType: "INTERN",
+    employmentType: i.jobType === "first_job" ? "OTHER" : "INTERN",
     hiringOrganization: { "@type": "Organization", name: i.company.name, sameAs: i.company.website || undefined },
     jobLocationType: i.workMode === "remote" ? "TELECOMMUTE" : undefined,
     jobLocation: i.workMode !== "remote" ? { "@type": "Place", address: { "@type": "PostalAddress", ...postalPlace(i.location), addressCountry: "US" } } : undefined,
@@ -100,8 +100,8 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
   };
 
   const facts = [
-    { icon: GraduationCap, label: "Type", value: i.jobType === "externship" ? "Externship" : "Internship" },
-    { icon: DollarSign, label: "Pay", value: formatStipend(i.stipend) + (i.academicCredit ? " + academic credit" : "") },
+    { icon: GraduationCap, label: "Type", value: jobTypeLabel(i.jobType) },
+    { icon: DollarSign, label: "Pay", value: i.academicCredit ? (i.stipend?.paid ? `${formatStipend(i.stipend)} + school credit` : "School credit") : formatStipend(i.stipend) },
     { icon: Clock, label: "Duration", value: `${i.durationMonths} ${i.durationMonths === 1 ? "month" : "months"}` },
     { icon: MapPin, label: "Where", value: i.workMode === "remote" ? "Remote" : `${MODE[i.workMode]} · ${i.location}` },
     { icon: CalendarDays, label: "Starts", value: i.startDate ? fmtDay(i.startDate, "date") : "Immediately" },
@@ -154,7 +154,7 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
           </div>
 
           <section className="mt-10">
-            <h2 className="mb-3 font-display text-xl font-semibold">About the internship</h2>
+            <h2 className="mb-3 font-display text-xl font-semibold">About the role</h2>
             <PlainText text={i.description} className="prose-brand" />
           </section>
 
@@ -227,7 +227,7 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
               ) : open && companyLive && canQuickApply ? (
                 <QuickApply internshipId={String(i._id)} />
               ) : open && companyLive ? (
-                <ButtonLink href={user ? `/internships/${i.slug}/apply` : `/login?next=/internships/${i.slug}/apply`} size="lg" className="flex-1">
+                <ButtonLink variant="accent" href={user ? `/internships/${i.slug}/apply` : `/login?next=/internships/${i.slug}/apply`} size="lg" className="flex-1">
                   Apply now
                 </ButtonLink>
               ) : (

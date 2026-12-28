@@ -8,6 +8,7 @@ import { SaveButton } from "./save-button";
 import { MatchBadge } from "./match-badge";
 import type { MatchResult } from "@/lib/match";
 import { formatStipend } from "@/lib/utils";
+import { jobTypeLabel } from "@/lib/constants";
 
 export type ListingLite = {
   _id: unknown;
@@ -21,6 +22,8 @@ export type ListingLite = {
   deadline: Date | string;
   skills?: string[] | null;
   jobType?: string | null;
+  academicCredit?: boolean | null;
+  commute?: string | null;
   featured?: boolean | null;
   publishedAt?: Date | string | null;
   company?: { name?: string | null; slug?: string | null; logo?: { url?: string | null } | null; verificationStatus?: string | null } | unknown;
@@ -52,7 +55,7 @@ export function InternshipRow({ item, saved, signedInStudent, matched, match }: 
               {item.title}
             </Link>
           </h3>
-          {item.jobType === "externship" && <Badge tone="neutral">Externship</Badge>}
+          {item.jobType && item.jobType !== "internship" && <Badge tone="neutral">{jobTypeLabel(item.jobType)}</Badge>}
           {item.featured && <Badge tone="warn">Featured</Badge>}
           {isNew && !item.featured && <Badge tone="info">New</Badge>}
           {match && <MatchBadge score={match.score} />}

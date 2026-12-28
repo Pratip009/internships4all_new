@@ -5,12 +5,13 @@ import { isValidObjectId } from "mongoose";
 import { SavedSearch } from "@/lib/models";
 import { ActionError, actionUser } from "@/lib/session";
 import type { ActionState } from "@/lib/validation";
+import { jobTypeLabel } from "@/lib/constants";
 import { safe } from "./_safe";
 
 const KEYS = ["q", "location", "mode", "pay", "minStipend", "duration", "category", "industry", "level", "company", "type"];
 
 function describe(p: URLSearchParams) {
-  const parts = [p.get("q") && `“${p.get("q")}”`, ...p.getAll("category"), p.get("location"), ...p.getAll("mode").map((m) => (m === "onsite" ? "On-site" : m[0]!.toUpperCase() + m.slice(1))), p.get("pay") === "paid" && "Paid", p.get("type") && (p.get("type") === "externship" ? "Externships" : "Internships"), p.get("minStipend") && `$${p.get("minStipend")}+/hour`].filter(Boolean);
+  const parts = [p.get("q") && `“${p.get("q")}”`, ...p.getAll("category"), p.get("location"), ...p.getAll("mode").map((m) => (m === "onsite" ? "On-site" : m[0]!.toUpperCase() + m.slice(1))), p.get("pay") === "paid" && "Paid", ...p.getAll("type").map(jobTypeLabel), p.get("pay") === "credit" && "School credit", p.get("minStipend") && `$${p.get("minStipend")}+/hour`].filter(Boolean);
   return (parts.join(" · ") || "All internships").slice(0, 120);
 }
 

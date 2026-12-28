@@ -55,7 +55,7 @@ export function CandidateTable({ rows }: { rows: Row[] }) {
       </div>
       <ul className="divide-y divide-line">
         {rows.map((r) => (
-          <li key={r.id} className="flex items-center gap-3 px-4 py-3.5 hover:bg-paper">
+          <li key={r.id} className="flex items-center gap-3 px-4 py-3.5 hover:bg-paper-sunk">
             <input type="checkbox" aria-label={`Select ${r.name}`} checked={sel.has(r.id)} onChange={() => toggle(r.id)} disabled={r.status === "withdrawn"} className="h-4 w-4 shrink-0 accent-ink" />
             <Avatar src={r.image} name={r.name} size={40} />
             <Link href={`/employer/applications/${r.id}`} className="min-w-0 flex-1">

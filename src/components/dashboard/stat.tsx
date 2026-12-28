@@ -3,19 +3,19 @@ import { cn } from "@/lib/utils";
 
 export function StatRow({ items }: { items: { label: string; value: number | string; href?: string; highlight?: boolean }[] }) {
   return (
-    <dl className="grid grid-cols-2 overflow-hidden rounded-panel border border-line bg-paper-raised sm:grid-cols-3 lg:grid-cols-6 [&>*]:border-line">
+    <div className="grid grid-cols-2 overflow-hidden rounded-panel border border-line bg-paper-raised sm:grid-cols-3 lg:grid-cols-6 [&>*]:border-line">
       {items.map((s, i) => {
         const inner = (
           <>
-            <dt className="text-sm text-ink-muted">{s.label}</dt>
-            <dd className={cn("mt-1 font-display text-[28px] font-bold leading-none tracking-tight", s.highlight && "text-ink")}>
+            <p className="text-sm text-ink-muted">{s.label}</p>
+            <p className={cn("mt-1 font-display text-[28px] font-bold leading-none tracking-tight", s.highlight && "text-ink")}>
               {s.highlight ? <span className="mark">{s.value}</span> : s.value}
-            </dd>
+            </p>
           </>
         );
         const cls = cn("block border-b border-r px-5 py-4", i % 2 === 1 && "max-sm:border-r-0");
         return s.href ? (
-          <Link key={s.label} href={s.href} className={cn(cls, "hover:bg-paper")}>
+          <Link key={s.label} href={s.href} className={cn(cls, "hover:bg-paper-sunk")}>
             {inner}
           </Link>
         ) : (
@@ -24,7 +24,7 @@ export function StatRow({ items }: { items: { label: string; value: number | str
           </div>
         );
       })}
-    </dl>
+    </div>
   );
 }
 

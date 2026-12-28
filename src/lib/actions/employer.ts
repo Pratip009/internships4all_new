@@ -122,7 +122,7 @@ const internshipSchema = z
     qualifications: str(1000).default(""),
     category: reqStr("Category", 80),
     industry: str(80).default(""),
-    jobType: z.enum(["internship", "externship"]).default("internship"),
+    jobType: z.enum(["internship", "externship", "first_job"]).default("internship"),
     experienceLevel: z.enum(["beginner", "intermediate", "advanced"]),
     workMode: z.enum(["remote", "onsite", "hybrid"], { message: "Choose where the intern will work." }),
     location: str(120).default(""),

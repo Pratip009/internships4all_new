@@ -65,7 +65,7 @@ export default async function EmployerHome() {
           <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
             {apps.map((a) => (
               <li key={String(a._id)}>
-                <Link href={`/employer/applications/${a._id}`} className="flex items-center gap-3 p-4 hover:bg-paper">
+                <Link href={`/employer/applications/${a._id}`} className="flex items-center gap-3 p-4 hover:bg-paper-sunk">
                   <Avatar src={a.student?.image} name={a.snapshot?.name} size={40} />
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-semibold">{a.snapshot?.name}</p>
@@ -100,7 +100,7 @@ export default async function EmployerHome() {
               </thead>
               <tbody className="divide-y divide-line">
                 {listings.slice(0, 10).map((l) => (
-                  <tr key={String(l._id)} className="hover:bg-paper">
+                  <tr key={String(l._id)} className="hover:bg-paper-sunk">
                     <td className="px-4 py-3 font-medium">
                       <Link href={`/employer/internships/${l._id}/applications`} className="hover:underline">
                         {l.title}

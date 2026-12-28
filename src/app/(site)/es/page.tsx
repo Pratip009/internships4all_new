@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WRAP } from "@/components/site/blocks";
 import { ButtonLink } from "@/components/ui/button";
 
 export const metadata: Metadata = {
@@ -19,12 +20,13 @@ const STEPS = [
 
 export default function Inicio() {
   return (
-    <main id="main" lang="es" className="mx-auto max-w-7xl px-4 sm:px-6">
+    <main id="main" lang="es" className="bg-gradient-to-b from-sky-soft to-paper to-[640px] pb-20">
+      <div className={WRAP}>
       <section className="py-16 lg:py-24">
         <h1 className="max-w-4xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre la pasantía que lo empieza todo.</h1>
         <p className="mt-6 max-w-xl text-lg text-ink-soft">Pasantías pagadas y prácticas clínicas en Jersey City y el condado de Hudson, con empresas verificadas. Solicitar siempre es gratis.</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href="/es/registro" size="lg">Crear cuenta gratis</ButtonLink>
+          <ButtonLink href="/es/registro" size="lg" variant="accent">Crear cuenta gratis</ButtonLink>
           <ButtonLink href="/internships" size="lg" variant="outline">Ver vacantes (en inglés)</ButtonLink>
         </div>
       </section>
@@ -57,6 +59,7 @@ export default function Inicio() {
         <p className="mt-3 max-w-lg text-white/75">Publique su primer puesto gratis y reciba candidatos de la zona.</p>
         <ButtonLink href="/es/empleadores" size="lg" className="mt-6">Información para empleadores</ButtonLink>
       </section>
+      </div>
     </main>
   );
 }

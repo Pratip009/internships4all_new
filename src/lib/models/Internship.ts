@@ -25,7 +25,7 @@ const internshipSchema = new Schema(
     skills: { type: [String], default: [], index: true },
     category: { type: String, default: "", index: true },
     industry: { type: String, default: "" },
-    jobType: { type: String, enum: ["internship", "externship"], default: "internship", index: true },
+    jobType: { type: String, enum: ["internship", "externship", "first_job"], default: "internship", index: true },
     experienceLevel: { type: String, enum: ["beginner", "intermediate", "advanced"], default: "beginner" },
     workMode: { type: String, enum: ["remote", "onsite", "hybrid"], required: true, index: true },
     location: { type: String, default: "", index: true },

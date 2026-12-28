@@ -54,7 +54,7 @@ export default async function AdminApplications({ searchParams }: { searchParams
             </thead>
             <tbody className="divide-y divide-line">
               {list.map((a) => (
-                <tr key={String(a._id)} className="hover:bg-paper">
+                <tr key={String(a._id)} className="hover:bg-paper-sunk">
                   <td className="px-4 py-3">
                     <Link href={`/admin/applications/${a._id}`} className="font-medium hover:underline">
                       {a.snapshot?.name}

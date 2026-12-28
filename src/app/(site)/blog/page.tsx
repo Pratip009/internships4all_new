@@ -4,7 +4,8 @@ import Image from "next/image";
 import { fmtDate } from "@/lib/dates";
 import { connectDB } from "@/lib/db";
 import { Post } from "@/lib/models";
-import { EmptyState } from "@/components/ui/empty";
+import { H2, PageHead, WRAP } from "@/components/site/blocks";
+import { PLANNED_GUIDES } from "@/lib/site-content";
 
 export const metadata: Metadata = { title: "Career guides", description: "Practical advice on resumes, interviews and landing your first internship." };
 
@@ -13,16 +14,26 @@ export default async function Blog() {
   const posts = await Post.find({ published: true }).sort({ publishedAt: -1 }).limit(50).select("title slug excerpt cover publishedAt readMinutes tags").lean();
   const [lead, ...rest] = posts;
   return (
-    <main id="main" className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-      <h1 className="font-display text-4xl font-bold tracking-[-0.03em]">Career guides</h1>
-      <p className="mt-2 max-w-xl text-ink-muted">Straight answers on resumes, interviews and getting your first offer.</p>
+    <main id="main">
+      <PageHead crumb="Career guides" title="Career guides" text="Straight answers on resumes, interviews and getting your first offer." />
+      <div className={`${WRAP} pb-20 pt-10`}>
       {!lead ? (
-        <div className="mt-10">
-          <EmptyState title="Guides are on the way" body="Our first articles will be here soon." />
-        </div>
+        <>
+          <H2>Guides are on the way</H2>
+          <p className="mt-2 text-ink-muted">These are the first topics we're writing.</p>
+          <ul className="mt-7 grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3">
+            {PLANNED_GUIDES.map((g) => (
+              <li key={g.title} className="rounded-panel border border-line p-[22px]">
+                <p className="text-sm font-bold text-sky">{g.tag}</p>
+                <h3 className="mb-1.5 mt-2 text-[19px] font-bold">{g.title}</h3>
+                <p className="text-sm text-ink-muted">Coming soon</p>
+              </li>
+            ))}
+          </ul>
+        </>
       ) : (
         <>
-          <Link href={`/blog/${lead.slug}`} className="group mt-10 grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-center">
+          <Link href={`/blog/${lead.slug}`} className="group grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-center">
             {lead.cover?.url ? (
               <Image src={lead.cover.url} alt="" width={900} height={560} className="aspect-[16/10] w-full rounded-panel object-cover" />
             ) : (
@@ -51,6 +62,7 @@ export default async function Blog() {
           </ul>
         </>
       )}
+      </div>
     </main>
   );
 }

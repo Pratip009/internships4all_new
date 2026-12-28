@@ -1,4 +1,14 @@
+import { readdirSync } from "node:fs";
 import type { NextConfig } from "next";
+
+/** Photos in public/photos, so pages know which ones are there. See public/photos/README.txt. */
+const photos = () => {
+  try {
+    return readdirSync("public/photos").filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).join(",");
+  } catch {
+    return "";
+  }
+};
 
 const securityHeaders = [
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -9,6 +19,7 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  env: { SITE_PHOTOS: photos() },
   serverExternalPackages: ["mongoose", "unpdf"],
   images: {
     remotePatterns: [

@@ -58,7 +58,7 @@ export default async function Students({ searchParams }: { searchParams: Promise
             </thead>
             <tbody className="divide-y divide-line">
               {users.map((u) => (
-                <tr key={String(u._id)} className="hover:bg-paper">
+                <tr key={String(u._id)} className="hover:bg-paper-sunk">
                   <td className="px-4 py-3">
                     <Link href={`/admin/students/${u._id}`} className="flex items-center gap-3">
                       <Avatar src={u.image} name={u.name} size={34} />

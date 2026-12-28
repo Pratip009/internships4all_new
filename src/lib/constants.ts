@@ -11,7 +11,9 @@ export type WorkMode = (typeof WORK_MODES)[number]["value"];
 export const JOB_TYPES = [
   { value: "internship", label: "Internship" },
   { value: "externship", label: "Externship" },
+  { value: "first_job", label: "First job" },
 ] as const;
+export const jobTypeLabel = (t?: string | null) => JOB_TYPES.find((x) => x.value === t)?.label ?? "Internship";
 
 export const HEALTH_REQUIREMENTS = ["Immunization records", "TB test", "Background check", "Drug screening", "CPR/BLS certification", "HIPAA training", "Liability insurance"] as const;
 

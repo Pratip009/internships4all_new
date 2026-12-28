@@ -10,7 +10,7 @@ function resend() {
   return client;
 }
 
-export async function sendEmail(to: string, subject: string, content: { preview: string; heading: string; blocks: EmailBlock[] }) {
+export async function sendEmail(to: string, subject: string, content: { preview: string; heading: string; blocks: EmailBlock[] }, replyTo?: string) {
   const r = resend();
   const { html, text } = renderEmail(content);
   if (!r) {
@@ -22,6 +22,7 @@ export async function sendEmail(to: string, subject: string, content: { preview:
     from: process.env.EMAIL_FROM ?? `${appName()} <onboarding@resend.dev>`,
     to,
     subject,
+    ...(replyTo && { replyTo }),
     html,
     text,
   });

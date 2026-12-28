@@ -40,7 +40,7 @@ export default async function Interviews() {
                   const Icon = a.interview?.mode === "video" ? Video : a.interview?.mode === "phone" ? Phone : MapPin;
                   return (
                     <li key={String(a._id)}>
-                      <Link href={`/employer/applications/${a._id}`} className="flex items-center gap-4 p-4 hover:bg-paper">
+                      <Link href={`/employer/applications/${a._id}`} className="flex items-center gap-4 p-4 hover:bg-paper-sunk">
                         <span className="w-20 shrink-0 font-display text-lg font-bold">{fmtDate(a.interview!.at!, "time")}</span>
                         <Avatar src={a.student?.image} name={a.snapshot?.name} size={40} />
                         <span className="min-w-0 flex-1">

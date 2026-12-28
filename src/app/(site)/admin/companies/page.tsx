@@ -50,7 +50,7 @@ export default async function AdminCompanies({ searchParams }: { searchParams: P
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {list.map((co) => (
             <li key={String(co._id)}>
-              <Link href={`/admin/companies/${co._id}`} className="flex items-center gap-4 px-4 py-3.5 hover:bg-paper">
+              <Link href={`/admin/companies/${co._id}`} className="flex items-center gap-4 px-4 py-3.5 hover:bg-paper-sunk">
                 <CompanyLogo company={co} size={44} />
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-semibold">{co.name}</span>

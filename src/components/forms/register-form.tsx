@@ -30,9 +30,9 @@ export function RegisterForm({ defaultRole, lang = "en" }: { defaultRole: "stude
             { v: "student" as const, label: t.student, icon: GraduationCap },
             { v: "employer" as const, label: t.employer, icon: Building2 },
           ].map((o) => (
-            <label key={o.v} className={cn("flex cursor-pointer items-center gap-2.5 rounded-field border px-3.5 py-3 text-[15px] font-semibold transition-colors", role === o.v ? "border-ink bg-ink text-white" : "border-line bg-paper-raised hover:border-ink/40")}>
+            <label key={o.v} className={cn("flex cursor-pointer items-center gap-2.5 rounded-field border px-3.5 py-3 text-[15px] font-semibold transition-colors", role === o.v ? "border-sky bg-sky-soft text-ink" : "border-line bg-paper-raised hover:border-ink/40")}>
               <input type="radio" name="role" value={o.v} checked={role === o.v} onChange={() => setRole(o.v)} className="sr-only" />
-              <o.icon size={18} className={role === o.v ? "text-marigold" : "text-ink-muted"} />
+              <o.icon size={18} className={role === o.v ? "text-sky" : "text-ink-muted"} />
               {o.label}
             </label>
           ))}
@@ -64,7 +64,7 @@ export function RegisterForm({ defaultRole, lang = "en" }: { defaultRole: "stude
       </label>
       {fe.terms && <p className="text-sm text-rose">{fe.terms}</p>}
       <FormMessage state={state} />
-      <SubmitButton size="lg" className="w-full" pendingText={t.creating}>
+      <SubmitButton variant="accent" size="lg" className="w-full" pendingText={t.creating}>
         {t.create}
       </SubmitButton>
     </form>

@@ -76,7 +76,7 @@ export default async function AdminCompany({ params }: { params: Promise<{ id: s
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {listings.map((l) => (
             <li key={String(l._id)}>
-              <Link href={`/admin/internships/${l._id}`} className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-paper">
+              <Link href={`/admin/internships/${l._id}`} className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-paper-sunk">
                 <span>
                   <span className="block font-medium">{l.title}</span>
                   <span className="text-sm text-ink-muted">

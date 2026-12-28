@@ -11,7 +11,7 @@ import mongoose from "mongoose";
 import bcrypt from "bcryptjs";
 import { User, Settings, Taxonomy, Page, Faq, Company, Internship, StudentProfile } from "../src/lib/models";
 import { DEFAULT_TAXONOMY } from "../src/lib/taxonomy-defaults";
-import { ABOUT, contactPage, legalPage } from "./us-content";
+import { ABOUT, FAQS, contactPage, legalPage } from "./us-content";
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -52,12 +52,7 @@ async function main() {
   console.log("✓ static pages");
 
   if (!(await Faq.exists({}))) {
-    await Faq.insertMany([
-      { question: "Is it free for students?", answer: "Yes. Applying is always free, and companies are not allowed to ask you for money.", audience: "student", order: 0 },
-      { question: "How do I know a company is real?", answer: "Our team verifies every company before it can publish. Look for the blue check next to the company name.", audience: "student", order: 1 },
-      { question: "Can I use a different resume for each application?", answer: "Yes — when applying, choose “Upload one for this role” to send a tailored PDF.", audience: "student", order: 2 },
-      { question: "How long does company verification take?", answer: "Usually one business day. You can draft listings while you wait.", audience: "employer", order: 3 },
-    ]);
+    await Faq.insertMany(FAQS);
     console.log("✓ FAQs");
   }
 
