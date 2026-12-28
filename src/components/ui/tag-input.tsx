@@ -42,7 +42,7 @@ export function TagInput({
     <div>
       <div className={cn(controlClass, "flex min-h-11 flex-wrap items-center gap-1.5 px-2 py-1.5", invalid && "border-rose")}>
         {value.map((t) => (
-          <span key={t} className="inline-flex items-center gap-1 rounded-full bg-ink px-2.5 py-1 text-[13px] font-medium text-white">
+          <span key={t} className="inline-flex items-center gap-1 rounded-full bg-sky px-2.5 py-1 text-[13px] font-medium text-white">
             {t}
             <button type="button" onClick={() => onChange(value.filter((v) => v !== t))} aria-label={`Remove ${t}`} className="rounded-full text-white/70 hover:text-white">
               <X size={13} />
@@ -51,6 +51,7 @@ export function TagInput({
         ))}
         <input
           id={id}
+          aria-label={placeholder || "Add another"}
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
           onKeyDown={onKey}
@@ -63,7 +64,7 @@ export function TagInput({
       {open.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-1.5">
           {open.map((s) => (
-            <button key={s} type="button" onClick={() => add(s)} className="rounded-full border border-dashed border-line px-2.5 py-0.5 text-[13px] text-ink-soft hover:border-ink/40 hover:text-ink">
+            <button key={s} type="button" onClick={() => add(s)} className="rounded-full border border-dashed border-line px-2.5 py-0.5 text-[13px] text-ink-soft hover:border-sky hover:text-ink">
               + {s}
             </button>
           ))}

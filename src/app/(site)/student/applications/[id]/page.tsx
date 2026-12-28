@@ -41,11 +41,11 @@ export default async function ApplicationDetail({ params, searchParams }: { para
         </div>
       )}
 
-      <header className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+      <header className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="flex items-center gap-4">
           <CompanyLogo company={app.company} size={56} />
           <div>
-            <h1 className="font-display text-2xl font-bold tracking-[-0.02em] sm:text-3xl">{app.internship?.title}</h1>
+            <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em] sm:text-3xl">{app.internship?.title}</h1>
             <p className="text-ink-muted">
               <Link href={`/companies/${app.company?.slug}`} className="hover:underline">
                 {app.company?.name}
@@ -68,7 +68,7 @@ export default async function ApplicationDetail({ params, searchParams }: { para
 
       {app.status === "interview" && iv?.at && (
         <section className="rounded-panel border-2 border-marigold bg-paper-raised p-5 sm:p-6">
-          <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
+          <h2 className="flex items-center gap-2 text-lg font-bold">
             <CalendarClock size={20} /> Your interview
           </h2>
           <dl className="mt-4 grid gap-4 sm:grid-cols-3">
@@ -88,7 +88,7 @@ export default async function ApplicationDetail({ params, searchParams }: { para
             </div>
           </dl>
           {iv.mode === "video" && iv.link && (
-            <a href={iv.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 rounded-field bg-ink px-4 py-2.5 text-sm font-semibold text-white hover:bg-ink-soft">
+            <a href={iv.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-1.5 rounded-field bg-sky px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-deep">
               Join video call <ExternalLink size={14} />
             </a>
           )}
@@ -106,7 +106,7 @@ export default async function ApplicationDetail({ params, searchParams }: { para
           disabled={app.status === "withdrawn" ? "You withdrew this application, so messaging is closed." : undefined}
         />
         <aside className="space-y-6">
-          <section className="rounded-panel border border-line p-5">
+          <section className="rounded-panel border border-line bg-paper-raised p-5">
             <h2 className="font-display font-semibold">What you sent</h2>
             <a href={`/api/files/resume?application=${app._id}`} target="_blank" rel="noopener" className="mt-3 flex items-center gap-2 text-sm font-medium text-sky hover:underline">
               <FileText size={16} /> {app.resume?.name || "Resume.pdf"}

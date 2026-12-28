@@ -58,7 +58,7 @@ export function ProfileEditor({
         setDirty(false);
         return action(fd);
       }}
-      className="space-y-14 pb-28"
+      className="space-y-5 pb-28"
     >
       <Block id="photo" title="Photo and basics">
         <div className="flex items-center gap-5">
@@ -101,10 +101,10 @@ export function ProfileEditor({
               {resumeFile.uploadedAt && <p className="text-sm text-ink-muted">Uploaded {fmtDate(resumeFile.uploadedAt)}</p>}
             </div>
             <div className="flex flex-wrap gap-2">
-              <a href={`/api/files/resume?student=${user.id}`} target="_blank" rel="noopener" className="inline-flex h-8 items-center gap-1.5 rounded-field border border-line px-3 text-sm font-semibold hover:border-ink/40">
+              <a href={`/api/files/resume?student=${user.id}`} target="_blank" rel="noopener" className="inline-flex h-8 items-center gap-1.5 rounded-field border border-line px-3 text-sm font-semibold hover:border-sky">
                 <Eye size={15} /> Preview
               </a>
-              <a href={`/api/files/resume?student=${user.id}&download=1`} className="inline-flex h-8 items-center gap-1.5 rounded-field border border-line px-3 text-sm font-semibold hover:border-ink/40">
+              <a href={`/api/files/resume?student=${user.id}&download=1`} className="inline-flex h-8 items-center gap-1.5 rounded-field border border-line px-3 text-sm font-semibold hover:border-sky">
                 <Download size={15} /> Download
               </a>
               <FileUpload kind="resume" accept="application/pdf" maxMb={5} label="Replace" onUploaded={(f) => { setResumeFile({ name: f.name, uploadedAt: new Date().toISOString() }); router.refresh(); }} />
@@ -123,7 +123,7 @@ export function ProfileEditor({
           </div>
         ) : (
           <FileUpload kind="resume" accept="application/pdf" maxMb={5} onUploaded={(f) => { setResumeFile({ name: f.name, uploadedAt: new Date().toISOString() }); router.refresh(); }}>
-            <span className="flex flex-col items-center gap-2 rounded-panel border-2 border-dashed border-line bg-paper-raised px-6 py-10 text-center hover:border-ink/40">
+            <span className="flex flex-col items-center gap-2 rounded-panel border-2 border-dashed border-line bg-paper-raised px-6 py-10 text-center hover:border-sky">
               <FileText size={28} className="text-ink-muted" />
               <span className="font-semibold">Upload your resume</span>
               <span className="text-sm text-ink-muted">PDF, up to 5 MB</span>
@@ -270,9 +270,9 @@ export function ProfileEditor({
 
 function Block({ id, title, description, children }: { id: string; title: string; description?: string; children: ReactNode }) {
   return (
-    <section id={id} className="scroll-mt-24 space-y-5">
+    <section id={id} className="scroll-mt-24 space-y-5 rounded-panel border border-line bg-paper-raised p-5 sm:p-7">
       <div>
-        <h2 className="font-display text-xl font-semibold">{title}</h2>
+        <h2 className="text-[19px] font-bold tracking-[-0.01em]">{title}</h2>
         {description && <p className="mt-1 text-sm text-ink-muted">{description}</p>}
       </div>
       {children}

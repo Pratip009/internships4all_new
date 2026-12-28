@@ -13,6 +13,7 @@ const ICONS = {
   Search, Send, Settings, SlidersHorizontal, Tags, UserRound, Users,
 } satisfies Record<string, LucideIcon>;
 import { cn } from "@/lib/utils";
+import { Stairs } from "@/components/site/stairs";
 
 export type DashNavItem = { href: string; label: string; icon: keyof typeof ICONS; badge?: number; exact?: boolean };
 
@@ -20,19 +21,20 @@ export function DashShell({ nav, title, children }: { nav: DashNavItem[]; title:
   const pathname = usePathname();
   const isActive = (i: DashNavItem) => (i.exact ? pathname === i.href : pathname === i.href || pathname.startsWith(i.href + "/"));
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+    <div className="min-h-[70vh] bg-paper-sunk">
+    <div className="mx-auto max-w-[1240px] px-5">
       {/* Mobile: horizontal scrolling tabs */}
-      <nav className="-mx-4 mb-2 flex gap-1 overflow-x-auto border-b border-line px-4 py-2 lg:hidden" aria-label={title}>
+      <nav className="-mx-5 flex gap-1 overflow-x-auto border-b border-line bg-paper px-5 py-2.5 lg:hidden" aria-label={title}>
         {nav.map((i) => (
-          <Link key={i.href} href={i.href} aria-current={isActive(i) ? "page" : undefined} className={cn("flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium", isActive(i) ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk")}>
+          <Link key={i.href} href={i.href} aria-current={isActive(i) ? "page" : undefined} className={cn("flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium", isActive(i) ? "bg-sky text-white" : "text-ink-soft hover:bg-paper-sunk")}>
             {i.label}
-            {!!i.badge && <span className="rounded-full bg-marigold px-1.5 text-[11px] font-bold text-ink">{i.badge}</span>}
+            {!!i.badge && <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{i.badge}</span>}
           </Link>
         ))}
       </nav>
-      <div className="flex gap-10 py-6 lg:py-10">
-        <aside className="sticky top-24 hidden h-fit w-56 shrink-0 lg:block">
-          <p className="mb-3 px-3 font-display text-sm font-semibold text-ink-muted">{title}</p>
+      <div className="flex gap-8 py-6 lg:py-9">
+        <aside className="sticky top-24 hidden h-fit w-60 shrink-0 rounded-panel border border-line bg-paper-raised p-3 lg:block">
+          <p className="mb-2 px-3 pt-1.5 text-sm font-bold text-ink-muted">{title}</p>
           <nav className="space-y-0.5" aria-label={title}>
             {nav.map((i) => {
               const Icon = ICONS[i.icon];
@@ -42,11 +44,11 @@ export function DashShell({ nav, title, children }: { nav: DashNavItem[]; title:
                   key={i.href}
                   href={i.href}
                   aria-current={active ? "page" : undefined}
-                  className={cn("flex items-center gap-3 rounded-field px-3 py-2.5 text-[15px] font-medium transition-colors", active ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk hover:text-ink")}
+                  className={cn("flex items-center gap-3 rounded-field px-3 py-2.5 text-[15px] font-semibold transition-colors", active ? "bg-sky-soft text-sky" : "text-ink-soft hover:bg-paper-sunk hover:text-ink")}
                 >
-                  <Icon size={18} className={active ? "text-marigold" : ""} />
+                  <Icon size={18} className={active ? "text-sky" : ""} />
                   <span className="flex-1">{i.label}</span>
-                  {!!i.badge && <span className={cn("rounded-full px-1.5 text-[11px] font-bold", active ? "bg-marigold text-ink" : "bg-marigold-soft text-[#9A2A10]")}>{i.badge}</span>}
+                  {!!i.badge && <span className={cn("rounded-full bg-accent px-1.5 text-[11px] font-bold text-white")}>{i.badge}</span>}
                 </Link>
               );
             })}
@@ -57,17 +59,22 @@ export function DashShell({ nav, title, children }: { nav: DashNavItem[]; title:
         </main>
       </div>
     </div>
+    </div>
   );
 }
 
+/** Blue header panel at the top of each dashboard page. Links in the description are shown in white. */
 export function PageHeader({ title, description, actions }: { title: ReactNode; description?: ReactNode; actions?: ReactNode }) {
   return (
-    <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <div className="relative mb-7 overflow-hidden rounded-[20px] bg-sky px-6 py-7 text-white sm:px-8">
+      <Stairs />
+      <div className="relative flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <h1 className="font-display text-[28px] font-bold leading-tight tracking-[-0.02em] text-ink sm:text-[32px]">{title}</h1>
-        {description && <p className="mt-1.5 max-w-2xl text-[15px] text-ink-muted">{description}</p>}
+        <h1 className="text-[28px] font-extrabold leading-tight tracking-[-0.02em] sm:text-[34px]">{title}</h1>
+        {description && <div className="mt-1.5 max-w-2xl text-[#E3E9FF] [&_a]:font-semibold [&_a]:text-white [&_a]:underline">{description}</div>}
       </div>
-      {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
+      {actions && <div className="flex shrink-0 flex-wrap gap-2">{actions}</div>}
+      </div>
     </div>
   );
 }

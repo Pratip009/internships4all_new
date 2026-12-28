@@ -23,7 +23,7 @@ export default async function MyInternships() {
 
   return (
     <>
-      <PageHeader title="Internships" description="Manage listings and review applicants." actions={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
+      <PageHeader title="Internships" description="Manage listings and review applicants." actions={<ButtonLink href="/employer/internships/new" variant="white">Post an internship</ButtonLink>} />
       {items.length ? (
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {items.map((i) => (
@@ -45,9 +45,9 @@ export default async function MyInternships() {
                 </p>
                 {i.status === "rejected" && i.moderationNote && <p className="mt-1 text-sm text-rose">Reviewer: {i.moderationNote}</p>}
               </div>
-              <Link href={`/employer/internships/${i._id}/applications`} className="inline-flex items-center gap-2 rounded-field border border-line px-3.5 py-2 text-sm font-semibold hover:border-ink/40">
+              <Link href={`/employer/internships/${i._id}/applications`} className="inline-flex items-center gap-2 rounded-field border border-line px-3.5 py-2 text-sm font-semibold hover:border-sky">
                 <Users size={16} /> {i.applicationsCount} applicant{i.applicationsCount === 1 ? "" : "s"}
-                {freshBy.get(String(i._id)) ? <span className="rounded-full bg-marigold px-1.5 text-[11px]">{freshBy.get(String(i._id))} new</span> : null}
+                {freshBy.get(String(i._id)) ? <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{freshBy.get(String(i._id))} new</span> : null}
               </Link>
               <ListingActions id={String(i._id)} status={i.status} slug={i.slug} />
             </li>

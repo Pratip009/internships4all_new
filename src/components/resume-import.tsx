@@ -55,8 +55,8 @@ export function ResumeImport(props: Props) {
             <span className="absolute inset-0 animate-ping rounded-[14px] bg-marigold/20" />
           </span>
           <div>
-            <p className="font-display text-lg font-semibold">Reading your resume…</p>
-            <p className="text-sm text-white/70">Pulling out your education, skills, projects and experience. This usually takes 10–20 seconds — you can keep editing.</p>
+            <p className="text-lg font-bold">Reading your resume…</p>
+            <p className="text-sm text-white/90">Pulling out your education, skills, projects and experience. This usually takes 10–20 seconds — you can keep editing.</p>
           </div>
         </div>
       </Shell>
@@ -81,15 +81,15 @@ export function ResumeImport(props: Props) {
   if (!props.hasResume)
     return (
       <FileUpload kind="resume" accept="application/pdf" maxMb={5} onUploaded={() => { setStatus("pending"); router.refresh(); }}>
-        <span className="flex flex-col items-start gap-4 rounded-panel bg-ink p-6 text-white sm:flex-row sm:items-center">
+        <span className="flex flex-col items-start gap-4 rounded-panel bg-sky p-6 text-white sm:flex-row sm:items-center">
           <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px] bg-marigold text-ink">
             <Sparkles size={24} />
           </span>
           <span className="flex-1">
-            <span className="block font-display text-lg font-semibold">Fill your profile in one step</span>
-            <span className="block text-sm text-white/70">Upload your resume (PDF) and we'll fill in your education, skills, projects and experience for you to review.</span>
+            <span className="block text-lg font-bold">Fill your profile in one step</span>
+            <span className="block text-sm text-white/90">Upload your resume (PDF) and we'll fill in your education, skills, projects and experience for you to review.</span>
           </span>
-          <span className="rounded-field bg-marigold px-4 py-2.5 text-[15px] font-semibold text-ink">Upload resume</span>
+          <span className="rounded-field bg-white px-4 py-2.5 text-[15px] font-semibold text-sky">Upload resume</span>
         </span>
       </FileUpload>
     );
@@ -99,7 +99,7 @@ export function ResumeImport(props: Props) {
 
 function Shell({ children, tone }: { children: React.ReactNode; tone: "ink" | "warn" | "plain" }) {
   return (
-    <div className={cn("rounded-panel p-5 sm:p-6", tone === "ink" && "bg-ink text-white", tone === "warn" && "border border-rose/30 bg-rose-soft/40", tone === "plain" && "border-2 border-marigold bg-paper-raised")}>
+    <div className={cn("rounded-panel p-5 sm:p-6", tone === "ink" && "bg-sky text-white", tone === "warn" && "border border-rose/30 bg-rose-soft/40", tone === "plain" && "border-2 border-marigold bg-paper-raised")}>
       {children}
     </div>
   );
@@ -147,7 +147,7 @@ function Review({ parsed: p, source, onDone }: { parsed: ParsedResume; source: s
           <Sparkles size={20} />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="font-display text-lg font-semibold">We found this in your resume</p>
+          <p className="text-lg font-bold">We found this in your resume</p>
           <p className="text-sm text-ink-muted">Choose what to add to your profile. Nothing changes until you import{source === "basic" ? " — basic reading was used, so double-check the details" : ""}.</p>
         </div>
         <button type="button" onClick={() => start(async () => { await dismissResumeImportAction(); onDone(); })} aria-label="Dismiss" className="rounded-field p-1.5 text-ink-muted hover:bg-paper-sunk">

@@ -37,8 +37,8 @@ export default async function Blog() {
             {lead.cover?.url ? (
               <Image src={lead.cover.url} alt="" width={900} height={560} className="aspect-[16/10] w-full rounded-panel object-cover" />
             ) : (
-              <div className="flex aspect-[16/10] items-end rounded-panel bg-ink p-8">
-                <span className="font-display text-3xl font-bold text-marigold">{lead.tags?.[0] ?? "Guide"}</span>
+              <div className="flex aspect-[16/10] items-end rounded-panel bg-sky p-8">
+                <span className="text-3xl font-extrabold text-white">{lead.tags?.[0] ?? "Guide"}</span>
               </div>
             )}
             <div>
@@ -53,7 +53,7 @@ export default async function Blog() {
             {rest.map((p) => (
               <li key={String(p._id)}>
                 <Link href={`/blog/${p.slug}`} className="group block">
-                  <h3 className="font-display text-xl font-semibold leading-snug group-hover:underline group-hover:decoration-marigold group-hover:decoration-[3px] group-hover:underline-offset-4">{p.title}</h3>
+                  <h3 className="text-[19px] font-bold tracking-[-0.01em] leading-snug group-hover:underline group-hover:decoration-marigold group-hover:decoration-[3px] group-hover:underline-offset-4">{p.title}</h3>
                   <p className="mt-2 line-clamp-3 text-[15px] text-ink-muted">{p.excerpt}</p>
                   <p className="mt-3 text-sm text-ink-muted">{p.readMinutes} min read</p>
                 </Link>

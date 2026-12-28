@@ -54,7 +54,7 @@ export function InternshipForm({
   const today = siteDay();
   const live = status === "published";
 
-  const section = "space-y-5 border-t border-line pt-8";
+  const section = "space-y-5 rounded-panel border border-line bg-paper-raised p-5 sm:p-7";
   const formRef = useRef<HTMLFormElement>(null);
   useKeepOnReset(formRef);
   const [aiOpen, setAiOpen] = useState(false);
@@ -80,12 +80,12 @@ export function InternshipForm({
       toast.success("Draft added — review and edit before publishing.");
     });
   return (
-    <form ref={formRef} action={action} className="max-w-3xl space-y-8 pb-10" noValidate>
+    <form ref={formRef} action={action} className="max-w-3xl space-y-5 pb-10" noValidate>
       {aiEnabled && (
-        <div className="flex flex-wrap items-center gap-3 rounded-panel bg-ink px-5 py-4 text-white">
-          <Sparkles size={20} className="text-marigold" />
+        <div className="flex flex-wrap items-center gap-3 rounded-panel bg-sky px-5 py-4 text-white">
+          <Sparkles size={20} />
           <p className="flex-1 text-sm">Add a title, then let AI draft the description, responsibilities, requirements and skills.</p>
-          <Button variant="primary" size="sm" onClick={() => (val("title").trim().length < 3 ? toast.error("Add a title first.") : setAiOpen(true))}>
+          <Button variant="white" size="sm" onClick={() => (val("title").trim().length < 3 ? toast.error("Add a title first.") : setAiOpen(true))}>
             Write with AI
           </Button>
         </div>
@@ -102,7 +102,7 @@ export function InternshipForm({
       <input type="hidden" name="skills" value={JSON.stringify(skills)} />
       <input type="hidden" name="questions" value={JSON.stringify(questions)} />
 
-      <div className="space-y-5">
+      <div className={section}>
         <Select name="jobType" label="Type" defaultValue={initial.jobType} hint="Choose Externship for supervised hours that are part of a training program.">
           {JOB_TYPES.map((t) => (
             <option key={t.value} value={t.value}>
@@ -130,7 +130,7 @@ export function InternshipForm({
       </div>
 
       <div className={section}>
-        <h2 className="font-display text-lg font-semibold">The role</h2>
+        <h2 className="text-lg font-bold">The role</h2>
         <Textarea name="description" label="Description" required rows={8} defaultValue={initial.description} maxLength={8000} error={fe.description} hint="What the intern will work on, who they'll work with and what they'll learn." />
         <Textarea name="responsibilities" label="Responsibilities" optional rows={5} defaultValue={initial.responsibilities} hint="One per line." />
         <Textarea name="requirements" label="Requirements" optional rows={5} defaultValue={initial.requirements} hint="One per line." />
@@ -144,7 +144,7 @@ export function InternshipForm({
       </div>
 
       <div className={section}>
-        <h2 className="font-display text-lg font-semibold">Where and when</h2>
+        <h2 className="text-lg font-bold">Where and when</h2>
         <fieldset>
           <legend className="mb-2 text-sm font-semibold">Work mode</legend>
           <div className="flex rounded-field bg-paper-sunk p-1 sm:w-fit">
@@ -180,7 +180,7 @@ export function InternshipForm({
       </div>
 
       <div className={section}>
-        <h2 className="font-display text-lg font-semibold">Requirements to start</h2>
+        <h2 className="text-lg font-bold">Requirements to start</h2>
         <Select name="workAuthorization" label="Work authorization" defaultValue={initial.workAuthorization}>
           {WORK_AUTHORIZATION.map((w) => (
             <option key={w.value} value={w.value}>
@@ -201,11 +201,11 @@ export function InternshipForm({
       </div>
 
       <div className={section}>
-        <h2 className="font-display text-lg font-semibold">Pay</h2>
+        <h2 className="text-lg font-bold">Pay</h2>
         <div className="flex gap-5">
           {[["yes", "Paid"], ["no", "Unpaid"]].map(([v, l]) => (
             <label key={v} className="flex items-center gap-2 text-[15px] font-medium">
-              <input type="radio" name="paid" value={v} checked={paid === v} onChange={() => setPaid(v as "yes" | "no")} className="accent-ink" /> {l}
+              <input type="radio" name="paid" value={v} checked={paid === v} onChange={() => setPaid(v as "yes" | "no")} className="accent-sky" /> {l}
             </label>
           ))}
         </div>
@@ -239,7 +239,7 @@ export function InternshipForm({
 
       <div className={section}>
         <div>
-          <h2 className="font-display text-lg font-semibold">Screening questions</h2>
+          <h2 className="text-lg font-bold">Screening questions</h2>
           <p className="mt-1 text-sm text-ink-muted">Optional. Up to 10 questions applicants answer when they apply.</p>
         </div>
         {questions.map((q, i) => (

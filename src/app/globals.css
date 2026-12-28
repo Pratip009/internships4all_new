@@ -45,11 +45,8 @@
   .prose-brand code { @apply rounded bg-paper-sunk px-1.5 py-0.5 text-[0.9em]; }
   .prose-brand strong { @apply font-semibold text-ink; }
 
-  /* Highlighter mark — the brand's accent gesture. */
-  .mark {
-    background: linear-gradient(180deg, transparent 58%, theme("colors.marigold.DEFAULT") 58%, theme("colors.marigold.DEFAULT") 92%, transparent 92%);
-    padding: 0 0.08em;
-  }
+  /* React adds hidden fields to forms; without this the first visible field gets a gap above it. */
+  form > input[type="hidden"] + :not(input) { margin-top: 0 !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -48,7 +48,7 @@ export function TermRow({ id, name, active }: { id: string; name: string; active
 
 export function ImportDefaults() {
   return (
-    <ConfirmAction action={() => seedTaxonomyAction()} variant="outline" size="md">
+    <ConfirmAction action={() => seedTaxonomyAction()} variant="white" size="md">
       Import defaults to edit
     </ConfirmAction>
   );

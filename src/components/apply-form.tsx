@@ -44,17 +44,17 @@ export function ApplyForm({
       toast.success("Draft ready — make it sound like you before sending.");
     });
 
-  const option = (active: boolean) => cn("flex cursor-pointer items-start gap-3 rounded-panel border p-4 transition-colors", active ? "border-ink bg-paper-raised ring-1 ring-ink" : "border-line hover:border-ink/40");
+  const option = (active: boolean) => cn("flex cursor-pointer items-start gap-3 rounded-panel border p-4 transition-colors", active ? "border-sky bg-sky-soft ring-1 ring-sky" : "border-line hover:border-sky");
 
   return (
     <form action={action} className="space-y-10">
       <fieldset>
-        <legend className="font-display text-xl font-semibold">Resume</legend>
+        <legend className="text-[19px] font-bold tracking-[-0.01em]">Resume</legend>
         <p className="mt-1 text-sm text-ink-muted">PDF only, up to {MAX_RESUME_BYTES / 1024 / 1024} MB.</p>
         <input type="hidden" name="resumeChoice" value={choice} />
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <label className={cn(option(choice === "profile"), !profileResume && "pointer-events-none opacity-50")}>
-            <input type="radio" name="_rc" className="mt-1 accent-ink" checked={choice === "profile"} onChange={() => setChoice("profile")} disabled={!profileResume} />
+            <input type="radio" name="_rc" className="mt-1 accent-sky" checked={choice === "profile"} onChange={() => setChoice("profile")} disabled={!profileResume} />
             <span className="min-w-0">
               <span className="block font-semibold">Use my profile resume</span>
               <span className="mt-0.5 flex items-center gap-1.5 truncate text-sm text-ink-muted">
@@ -69,7 +69,7 @@ export function ApplyForm({
             </span>
           </label>
           <label className={option(choice === "custom")}>
-            <input type="radio" name="_rc" className="mt-1 accent-ink" checked={choice === "custom"} onChange={() => setChoice("custom")} />
+            <input type="radio" name="_rc" className="mt-1 accent-sky" checked={choice === "custom"} onChange={() => setChoice("custom")} />
             <span className="min-w-0 flex-1">
               <span className="block font-semibold">Upload one for this role</span>
               <span className="mt-0.5 block text-sm text-ink-muted">{custom ? custom.name : "Tailor your resume to this internship"}</span>
@@ -92,7 +92,7 @@ export function ApplyForm({
       </fieldset>
 
       <fieldset>
-        <legend className="font-display text-xl font-semibold">Cover letter</legend>
+        <legend className="text-[19px] font-bold tracking-[-0.01em]">Cover letter</legend>
         <div className="mt-1 flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm text-ink-muted">Why this role, and why you? Three or four specific sentences beat a page of generalities.</p>
           {aiEnabled && (
@@ -116,7 +116,7 @@ export function ApplyForm({
 
       {questions.length > 0 && (
         <fieldset className="space-y-6">
-          <legend className="font-display text-xl font-semibold">Questions from the employer</legend>
+          <legend className="text-[19px] font-bold tracking-[-0.01em]">Questions from the employer</legend>
           {questions.map((q) =>
             q.kind === "yesno" ? (
               <div key={q._id}>
@@ -126,7 +126,7 @@ export function ApplyForm({
                 <div className="mt-2 flex gap-4">
                   {["Yes", "No"].map((v) => (
                     <label key={v} className="flex items-center gap-2 text-[15px]">
-                      <input type="radio" name={`q_${q._id}`} value={v} required={q.required} className="accent-ink" /> {v}
+                      <input type="radio" name={`q_${q._id}`} value={v} required={q.required} className="accent-sky" /> {v}
                     </label>
                   ))}
                 </div>

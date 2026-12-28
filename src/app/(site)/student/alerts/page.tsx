@@ -24,7 +24,7 @@ export default async function Alerts() {
   );
   return (
     <>
-      <PageHeader title="Job alerts" description="We check your saved searches every morning and email you new matches." actions={<ButtonLink href="/internships" variant="outline">New search</ButtonLink>} />
+      <PageHeader title="Job alerts" description="We check your saved searches every morning and email you new matches." actions={<ButtonLink href="/internships" variant="white">New search</ButtonLink>} />
       {alerts.length ? (
         <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
           {alerts.map((a, i) => (
@@ -36,7 +36,7 @@ export default async function Alerts() {
                   {counts[i]!.total} open now · last emailed {formatDistanceToNowStrict(a.lastSentAt, { addSuffix: true })}
                 </span>
               </Link>
-              {counts[i]!.fresh > 0 && <span className="rounded-full bg-marigold px-2 py-0.5 text-xs font-bold">{counts[i]!.fresh} new</span>}
+              {counts[i]!.fresh > 0 && <span className="rounded-full bg-accent px-2 py-0.5 text-xs font-bold text-white">{counts[i]!.fresh} new</span>}
               <DeleteAlert id={String(a._id)} />
             </li>
           ))}

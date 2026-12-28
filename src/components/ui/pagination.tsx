@@ -30,7 +30,7 @@ export function Pagination({ page, pages, basePath, params }: { page: number; pa
       {nums.map((n, i) => (
         <span key={n} className="flex items-center gap-1">
           {i > 0 && nums[i - 1]! < n - 1 && <span className="px-1 text-ink-muted">…</span>}
-          <Link href={href(n)} aria-current={n === page ? "page" : undefined} className={cn(item, n === page ? "bg-ink text-white" : "hover:bg-paper-sunk")}>
+          <Link href={href(n)} aria-current={n === page ? "page" : undefined} className={cn(item, n === page ? "bg-sky text-white" : "hover:bg-paper-sunk")}>
             {n}
           </Link>
         </span>

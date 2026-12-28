@@ -7,7 +7,8 @@ import { liveFilter, LIST_FIELDS } from "@/lib/queries/internships";
 import { getCurrentUser } from "@/lib/session";
 import { CompanyLogo } from "@/components/ui/avatar";
 import { PlainText } from "@/components/ui/plain-text";
-import { InternshipRow, ListingList } from "@/components/internship-row";
+import { CardGrid, InternshipCard } from "@/components/internship-card";
+import { PageHead, WRAP } from "@/components/site/blocks";
 import { EmptyState } from "@/components/ui/empty";
 import { ReportButton } from "@/components/report-button";
 
@@ -36,16 +37,20 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   ].filter(Boolean) as { href: string; label: string }[];
 
   return (
-    <main id="main" className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <header className="flex flex-col gap-5 sm:flex-row sm:items-center">
-        <CompanyLogo company={c} size={88} />
-        <div>
-          <h1 className="flex items-center gap-2 font-display text-4xl font-bold tracking-[-0.03em]">
+    <main id="main">
+      <PageHead
+        crumb={c.name}
+        trail={[{ label: "Companies", href: "/companies" }]}
+        media={<CompanyLogo company={c} size={84} />}
+        title={
+          <span className="inline-flex flex-wrap items-center gap-2.5">
             {c.name}
-            {c.verificationStatus === "approved" && <BadgeCheck size={26} className="text-sky" aria-label="Verified company" />}
-          </h1>
-          {c.tagline && <p className="mt-1 text-lg text-ink-soft">{c.tagline}</p>}
-          <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-ink-muted">
+            {c.verificationStatus === "approved" && <BadgeCheck size={28} aria-label="Verified company" />}
+          </span>
+        }
+        text={c.tagline}
+      >
+          <p className="mt-5 flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-[#E3E9FF]">
             {c.industry && <span>{c.industry}</span>}
             {c.location && (
               <span className="inline-flex items-center gap-1">
@@ -63,10 +68,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
               </span>
             )}
           </p>
-        </div>
-      </header>
+      </PageHead>
+      <div className="bg-paper-sunk">
+      <div className={`${WRAP} pb-20 pt-9`}>
       {links.length > 0 && (
-        <div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold">
+        <div className="mb-6 flex flex-wrap gap-4 text-sm font-semibold">
           {links.map((l) => (
             <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer nofollow" className="inline-flex items-center gap-1 text-sky hover:underline">
               <Globe size={14} /> {l.label}
@@ -75,27 +81,29 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </div>
       )}
       {c.description && (
-        <section className="mt-10">
-          <h2 className="mb-3 font-display text-xl font-semibold">About</h2>
+        <section className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7">
+          <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">About</h2>
           <PlainText text={c.description} className="prose-brand" />
         </section>
       )}
-      <section className="mt-12">
-        <h2 className="mb-4 font-display text-xl font-semibold">
+      <section className="mt-10">
+        <h2 className="mb-4 text-[19px] font-bold tracking-[-0.01em]">
           Open internships <span className="text-ink-muted">{listings.length}</span>
         </h2>
         {listings.length ? (
-          <ListingList>
+          <CardGrid>
             {listings.map((i) => (
-              <InternshipRow key={String(i._id)} item={i} signedInStudent={user?.role === "student"} />
+              <InternshipCard key={String(i._id)} item={i} signedInStudent={user?.role === "student"} />
             ))}
-          </ListingList>
+          </CardGrid>
         ) : (
           <EmptyState title="No open internships right now" body="Check back soon — new roles are posted every week." />
         )}
       </section>
       <div className="mt-10">
         <ReportButton targetType="company" target={String(c._id)} label="Report this company" signedIn={!!user} />
+      </div>
+      </div>
       </div>
     </main>
   );

@@ -1,10 +1,10 @@
 export default function Loading() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6" aria-busy="true" aria-label="Loading">
-      <div className="h-8 w-64 animate-pulse rounded-field bg-paper-sunk" />
-      <div className="mt-8 space-y-4">
-        {[0, 1, 2, 3].map((i) => (
-          <div key={i} className="h-20 animate-pulse rounded-panel bg-paper-sunk" style={{ animationDelay: `${i * 120}ms` }} />
+    <div aria-busy="true" aria-label="Loading">
+      <div className="h-[190px] animate-pulse bg-sky-soft" />
+      <div className="mx-auto grid max-w-[1200px] gap-[18px] px-5 py-9 sm:grid-cols-2 lg:grid-cols-3">
+        {[0, 1, 2, 3, 4, 5].map((i) => (
+          <div key={i} className="h-44 animate-pulse rounded-panel bg-paper-sunk" style={{ animationDelay: `${i * 100}ms` }} />
         ))}
       </div>
     </div>

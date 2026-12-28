@@ -12,7 +12,7 @@ import { StatRow, Section } from "@/components/dashboard/stat";
 import { RouteTracker } from "@/components/ui/route-tracker";
 import { StatusPill } from "@/components/ui/status";
 import { CompanyLogo } from "@/components/ui/avatar";
-import { InternshipRow, ListingList } from "@/components/internship-row";
+import { CardGrid, InternshipCard } from "@/components/internship-card";
 import { EmptyState } from "@/components/ui/empty";
 import { ButtonLink } from "@/components/ui/button";
 
@@ -47,11 +47,11 @@ export default async function StudentHome() {
       <PageHeader
         title={`Hi ${first}`}
         description={apps.length ? `You have ${active.length} active application${active.length === 1 ? "" : "s"}.` : "Let's land your first internship."}
-        actions={<ButtonLink href="/internships">Find internships</ButtonLink>}
+        actions={<ButtonLink href="/internships" variant="white">Find internships</ButtonLink>}
       />
 
       {percent < 100 && (
-        <div className="mb-8 grid gap-5 rounded-panel bg-ink p-6 text-white sm:grid-cols-[auto_1fr] sm:items-center">
+        <div className="mb-7 grid gap-5 rounded-panel bg-ink p-6 text-white sm:grid-cols-[auto_1fr] sm:items-center">
           <div className="relative h-24 w-24" aria-label={`Profile ${percent}% complete`}>
             <svg viewBox="0 0 36 36" className="h-24 w-24 -rotate-90">
               <circle cx="18" cy="18" r="15.5" fill="none" stroke="rgba(255,255,255,.15)" strokeWidth="3.5" />
@@ -60,12 +60,12 @@ export default async function StudentHome() {
             <span className="absolute inset-0 flex items-center justify-center font-display text-2xl font-bold">{percent}%</span>
           </div>
           <div>
-            <p className="font-display text-xl font-semibold">Profile strength</p>
+            <p className="text-[19px] font-bold tracking-[-0.01em]">Profile strength</p>
             <p className="mt-1 text-sm text-white/70">Employers shortlist complete profiles first. Next steps:</p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {missing.slice(0, 3).map((m) => (
                 <li key={m.key}>
-                  <Link href={`/student/profile#${m.key}`} className="inline-block rounded-full bg-white/10 px-3 py-1 text-sm hover:bg-marigold hover:text-ink">
+                  <Link href={`/student/profile#${m.key}`} className="inline-block rounded-full bg-white/10 px-3 py-1 text-sm hover:bg-white hover:text-sky">
                     {m.label}
                   </Link>
                 </li>
@@ -93,8 +93,8 @@ export default async function StudentHome() {
               const Icon = a.interview?.mode === "video" ? Video : a.interview?.mode === "phone" ? Phone : MapPin;
               return (
                 <Link key={String(a._id)} href={`/student/applications/${a._id}`} className="flex gap-4 rounded-panel border-2 border-marigold bg-paper-raised p-4 hover:bg-marigold-soft/40">
-                  <div className="flex w-14 shrink-0 flex-col items-center justify-center rounded-[12px] bg-ink py-2 text-white">
-                    <span className="text-xs uppercase text-marigold">{fmtDate(a.interview!.at!, "month")}</span>
+                  <div className="flex w-14 shrink-0 flex-col items-center justify-center rounded-[12px] bg-sky py-2 text-white">
+                    <span className="text-xs uppercase text-white/90">{fmtDate(a.interview!.at!, "month")}</span>
                     <span className="font-display text-2xl font-bold leading-none">{fmtDate(a.interview!.at!, "day")}</span>
                   </div>
                   <div className="min-w-0">
@@ -131,7 +131,7 @@ export default async function StudentHome() {
                     <div className="min-w-0">
                       <p className="flex items-center gap-2 truncate font-semibold">
                         {a.internship?.title}
-                        {a.unreadForStudent > 0 && <span className="rounded-full bg-marigold px-1.5 text-[11px] font-bold">{a.unreadForStudent} new</span>}
+                        {a.unreadForStudent > 0 && <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{a.unreadForStudent} new</span>}
                       </p>
                       <p className="truncate text-sm text-ink-muted">
                         {a.company?.name} · updated {formatDistanceToNowStrict(a.updatedAt, { addSuffix: true })}
@@ -162,11 +162,11 @@ export default async function StudentHome() {
         }
       >
         {recs.length ? (
-          <ListingList>
+          <CardGrid>
             {recs.map((r) => (
-              <InternshipRow key={String(r.item._id)} item={r.item} saved={savedSet.has(String(r.item._id))} signedInStudent match={r.match} />
+              <InternshipCard key={String(r.item._id)} item={r.item} saved={savedSet.has(String(r.item._id))} signedInStudent match={r.match} />
             ))}
-          </ListingList>
+          </CardGrid>
         ) : (
           <EmptyState title="Add skills to get matches" body="We recommend internships based on your skills and preferences." action={<ButtonLink href="/student/profile#skills" variant="outline">Add skills</ButtonLink>} />
         )}
@@ -174,11 +174,11 @@ export default async function StudentHome() {
 
       {recent.length > 0 && (
         <Section title="Recently viewed">
-          <ListingList>
+          <CardGrid>
             {recent.map((i) => (
-              <InternshipRow key={String(i._id)} item={i} saved={savedSet.has(String(i._id))} signedInStudent />
+              <InternshipCard key={String(i._id)} item={i} saved={savedSet.has(String(i._id))} signedInStudent />
             ))}
-          </ListingList>
+          </CardGrid>
         </Section>
       )}
 

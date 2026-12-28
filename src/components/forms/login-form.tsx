@@ -28,7 +28,7 @@ export function LoginForm({ next }: { next?: string }) {
         </SubmitButton>
       </form>
       {unverifiedEmail && (
-        <form action={resendAction} className="rounded-panel border border-line p-4">
+        <form action={resendAction} className="rounded-panel border border-line bg-paper-raised p-4">
           <input type="hidden" name="email" value={unverifiedEmail} />
           <p className="text-sm text-ink-soft">Didn't get the confirmation email? Check spam, or send a new link.</p>
           <div className="mt-3 flex items-center gap-3">

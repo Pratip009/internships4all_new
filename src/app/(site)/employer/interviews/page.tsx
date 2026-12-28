@@ -34,7 +34,7 @@ export default async function Interviews() {
         <div className="space-y-8">
           {[...groups.entries()].map(([day, list]) => (
             <section key={day}>
-              <h2 className="mb-3 font-display text-lg font-semibold">{day}</h2>
+              <h2 className="mb-3 text-lg font-bold">{day}</h2>
               <ul className="divide-y divide-line rounded-panel border border-line bg-paper-raised">
                 {list.map((a) => {
                   const Icon = a.interview?.mode === "video" ? Video : a.interview?.mode === "phone" ? Phone : MapPin;

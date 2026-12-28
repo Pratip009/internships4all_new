@@ -2,7 +2,7 @@ import Link from "next/link";
 import { CompanyLogo } from "@/components/ui/avatar";
 import { SaveButton } from "./save-button";
 import { MatchBadge } from "./match-badge";
-import { deadlineLabel, type ListingLite } from "./internship-row";
+import { deadlineLabel, type ListingLite } from "@/lib/listing";
 import type { MatchResult } from "@/lib/match";
 import { jobTypeLabel } from "@/lib/constants";
 import { shortPlace } from "@/lib/site-content";
@@ -12,7 +12,7 @@ const MODE: Record<string, string> = { remote: "Remote", onsite: "On-site", hybr
 const tag = "rounded-full px-2.5 py-1 text-[13px]";
 
 /** A listing on the public pages. Dashboards use the denser InternshipRow. */
-export function InternshipCard({ item, saved, signedInStudent, match }: { item: ListingLite; saved?: boolean; signedInStudent?: boolean; match?: MatchResult }) {
+export function InternshipCard({ item, saved, signedInStudent, match, applied }: { item: ListingLite; saved?: boolean; signedInStudent?: boolean; match?: MatchResult; applied?: boolean }) {
   const company = item.company as { name?: string; logo?: { url?: string } } | undefined;
   const dl = deadlineLabel(item.deadline);
   const pay = !item.stipend?.paid && item.academicCredit ? "School credit" : formatStipend(item.stipend as never);
@@ -38,6 +38,7 @@ export function InternshipCard({ item, saved, signedInStudent, match }: { item: 
         <span className={`${tag} bg-sky-soft font-medium`}>{MODE[item.workMode]}</span>
         {item.workMode !== "remote" && item.location && <span className={`${tag} bg-sky-soft font-medium`}>{shortPlace(item.location)}</span>}
         {item.featured && <span className={`${tag} border border-line font-medium`}>Featured</span>}
+        {applied && <span className={`${tag} bg-moss-soft font-bold text-moss`}>Applied</span>}
         {match && <MatchBadge score={match.score} />}
       </div>
       <div className="mt-auto flex items-center justify-between gap-2 border-t border-line pt-3 text-[13px] text-ink-muted">

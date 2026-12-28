@@ -24,10 +24,10 @@ export default async function AdminCompany({ params }: { params: Promise<{ id: s
       <Link href="/admin/companies" className="mb-4 inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink">
         <ArrowLeft size={16} /> Companies
       </Link>
-      <header className="flex flex-col gap-5 sm:flex-row sm:items-center">
+      <header className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7 flex flex-col gap-5 sm:flex-row sm:items-center">
         <CompanyLogo company={c} size={72} />
         <div className="flex-1">
-          <h1 className="font-display text-3xl font-bold">{c.name}</h1>
+          <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">{c.name}</h1>
           <p className="mt-1 flex flex-wrap items-center gap-2">
             <VerifyStatus status={c.verificationStatus} />
             {c.suspended && <Badge tone="bad">Suspended</Badge>}

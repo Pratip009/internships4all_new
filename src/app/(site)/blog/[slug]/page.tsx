@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { fmtDate } from "@/lib/dates";
-import { ArrowLeft } from "lucide-react";
 import { connectDB } from "@/lib/db";
 import { Post } from "@/lib/models";
 import { Markdown } from "@/components/ui/markdown";
+import { PageHead, WRAP } from "@/components/site/blocks";
 import { ButtonLink } from "@/components/ui/button";
 
 async function load(slug: string) {
@@ -23,21 +22,27 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
   const p = await load((await params).slug);
   if (!p) notFound();
   return (
-    <main id="main" className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
-      <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink">
-        <ArrowLeft size={16} /> Career guides
-      </Link>
-      <h1 className="mt-6 font-display text-[40px] font-bold leading-[1.08] tracking-[-0.03em]">{p.title}</h1>
-      <p className="mt-4 text-sm text-ink-muted">
-        {p.publishedAt && fmtDate(p.publishedAt, "long")} · {p.readMinutes} min read
-      </p>
-      {p.cover?.url && <Image src={p.cover.url} alt="" width={1200} height={700} className="mt-8 w-full rounded-panel" priority />}
-      <Markdown source={p.body} className="mt-10" />
-      <div className="mt-16 rounded-panel bg-ink p-8 text-white">
-        <p className="font-display text-2xl font-bold">Ready to put this into practice?</p>
-        <ButtonLink href="/internships" className="mt-5">
+    <main id="main">
+      <PageHead
+        narrow
+        crumb={p.title}
+        trail={[{ label: "Career guides", href: "/blog" }]}
+        title={p.title}
+        text={
+          <span className="text-base">
+            {p.publishedAt && fmtDate(p.publishedAt, "long")} · {p.readMinutes} min read
+          </span>
+        }
+      />
+      <div className={`${WRAP} max-w-[840px] pb-20 pt-10`}>
+      {p.cover?.url && <Image src={p.cover.url} alt="" width={1200} height={700} className="mb-10 w-full rounded-panel" priority />}
+      <Markdown source={p.body} />
+      <div className="mt-16 rounded-panel bg-sky p-8 text-white">
+        <p className="text-2xl font-extrabold">Ready to put this into practice?</p>
+        <ButtonLink href="/internships" variant="white" className="mt-5">
           Browse internships
         </ButtonLink>
+      </div>
       </div>
     </main>
   );

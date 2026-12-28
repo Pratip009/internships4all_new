@@ -21,7 +21,7 @@ export default async function TaxonomyPage() {
           const list = rows.filter((r) => r.kind === k.kind);
           return (
             <section key={k.kind} className="rounded-panel border border-line bg-paper-raised p-5">
-              <h2 className="font-display text-lg font-semibold">{k.title}</h2>
+              <h2 className="text-lg font-bold">{k.title}</h2>
               <p className="mb-4 text-sm text-ink-muted">{k.body}</p>
               <AddTermForm kind={k.kind} />
               <ul className="mt-4 divide-y divide-line">

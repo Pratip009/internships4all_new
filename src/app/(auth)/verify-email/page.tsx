@@ -12,7 +12,7 @@ export default async function VerifyEmail({ searchParams }: { searchParams: Prom
   const valid = await peekToken(token, "verify");
   return valid ? (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Confirm your email</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Confirm your email</h1>
       <p className="mt-3 text-ink-soft">One click and your account is ready.</p>
       <div className="mt-8">
         <VerifyForm token={token} />
@@ -20,7 +20,7 @@ export default async function VerifyEmail({ searchParams }: { searchParams: Prom
     </>
   ) : (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">This link has expired</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">This link has expired</h1>
       <p className="mt-3 text-ink-soft">Confirmation links work once and last 24 hours. Enter your email to get a new one.</p>
       <div className="mt-8">
         <ResendForm email="" />

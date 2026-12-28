@@ -44,10 +44,10 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         <ArrowLeft size={16} /> {app.internship?.title} applicants
       </Link>
 
-      <header className="flex flex-col gap-5 sm:flex-row sm:items-center">
+      <header className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7 flex flex-col gap-5 sm:flex-row sm:items-center">
         <Avatar src={student?.image} name={s.name} size={72} />
         <div className="min-w-0 flex-1">
-          <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">{s.name}</h1>
+          <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">{s.name}</h1>
           {(profile?.headline || s.headline) && <p className="mt-0.5 text-ink-soft">{profile?.headline || s.headline}</p>}
           <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-muted">
             <a href={`mailto:${s.email}`} className="inline-flex items-center gap-1.5 hover:text-ink">
@@ -102,16 +102,16 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
 
           {app.coverLetter && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Cover letter</h2>
+              <h2 className="mb-3 text-lg font-bold">Cover letter</h2>
               <PlainText text={app.coverLetter} className="prose-brand" />
             </section>
           )}
           {app.answers.length > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Screening answers</h2>
+              <h2 className="mb-3 text-lg font-bold">Screening answers</h2>
               <dl className="space-y-4">
                 {app.answers.map((a) => (
-                  <div key={a.questionId} className="rounded-panel border border-line p-4">
+                  <div key={a.questionId} className="rounded-panel border border-line bg-paper-raised p-4">
                     <dt className="font-semibold">{a.prompt}</dt>
                     <dd className="mt-1 whitespace-pre-line text-ink-soft">{a.answer || <span className="text-ink-muted">Not answered</span>}</dd>
                   </div>
@@ -121,7 +121,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           )}
 
           <section>
-            <h2 className="mb-3 font-display text-lg font-semibold">Skills</h2>
+            <h2 className="mb-3 text-lg font-bold">Skills</h2>
             <div className="flex flex-wrap gap-2">
               {skills.map((k) => (
                 <Chip key={k} className={wanted.has(k.toLowerCase()) ? "border-moss bg-moss-soft text-moss" : ""}>
@@ -134,14 +134,14 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
 
           {profile?.about && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">About</h2>
+              <h2 className="mb-3 text-lg font-bold">About</h2>
               <PlainText text={profile.about} className="prose-brand" />
             </section>
           )}
 
           {(profile?.education?.length ?? 0) > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Education</h2>
+              <h2 className="mb-3 text-lg font-bold">Education</h2>
               <ul className="space-y-3">
                 {profile!.education.map((e) => (
                   <li key={String(e._id)}>
@@ -159,7 +159,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           )}
           {(profile?.experience?.length ?? 0) > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Experience</h2>
+              <h2 className="mb-3 text-lg font-bold">Experience</h2>
               <ul className="space-y-4">
                 {profile!.experience.map((e) => (
                   <li key={String(e._id)}>
@@ -177,7 +177,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           )}
           {(profile?.projects?.length ?? 0) > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Projects</h2>
+              <h2 className="mb-3 text-lg font-bold">Projects</h2>
               <ul className="space-y-4">
                 {profile!.projects.map((p) => (
                   <li key={String(p._id)}>
@@ -198,7 +198,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           )}
           {(profile?.certifications?.length ?? 0) > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Certifications</h2>
+              <h2 className="mb-3 text-lg font-bold">Certifications</h2>
               <ul className="space-y-1.5 text-[15px]">
                 {profile!.certifications.map((c) => (
                   <li key={String(c._id)}>
@@ -213,7 +213,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           )}
           {(profile?.achievements?.length ?? 0) > 0 && (
             <section>
-              <h2 className="mb-3 font-display text-lg font-semibold">Achievements</h2>
+              <h2 className="mb-3 text-lg font-bold">Achievements</h2>
               <ul className="list-disc space-y-1 pl-5 text-[15px] text-ink-soft">
                 {profile!.achievements.map((a, i) => (
                   <li key={i}>{a}</li>
@@ -252,7 +252,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             </div>
           </section>
 
-          <section className="space-y-4 rounded-panel border border-line p-5">
+          <section className="space-y-4 rounded-panel border border-line bg-paper-raised p-5">
             <h2 className="font-display font-semibold">Team notes</h2>
             {app.notes.length > 0 && (
               <ul className="space-y-3">
@@ -269,7 +269,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             <NoteForm id={String(app._id)} />
           </section>
 
-          <section className="rounded-panel border border-line p-5 text-sm">
+          <section className="rounded-panel border border-line bg-paper-raised p-5 text-sm">
             <h2 className="mb-2 font-display font-semibold">History</h2>
             <ol className="space-y-1.5">
               {[...app.timeline].reverse().map((t, i) => (

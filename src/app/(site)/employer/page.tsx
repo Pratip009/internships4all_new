@@ -42,10 +42,10 @@ export default async function EmployerHome() {
         description={`Signed in as ${user.name}`}
         actions={
           <>
-            <ButtonLink href={`/companies/${company.slug}`} variant="outline">
+            <ButtonLink href={`/companies/${company.slug}`} variant="outline-white">
               View public page
             </ButtonLink>
-            <ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>
+            <ButtonLink href="/employer/internships/new" variant="white">Post an internship</ButtonLink>
           </>
         }
       />
@@ -73,7 +73,7 @@ export default async function EmployerHome() {
                       {a.internship?.title} · {formatDistanceToNowStrict(a.createdAt, { addSuffix: true })}
                     </p>
                   </div>
-                  {a.unreadForEmployer > 0 && <span className="rounded-full bg-marigold px-1.5 text-[11px] font-bold">{a.unreadForEmployer} new</span>}
+                  {a.unreadForEmployer > 0 && <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{a.unreadForEmployer} new</span>}
                   <StatusPill status={a.status} />
                 </Link>
               </li>

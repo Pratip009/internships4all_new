@@ -28,10 +28,10 @@ export default async function AdminStudent({ params }: { params: Promise<{ id: s
       <Link href="/admin/students" className="mb-4 inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink">
         <ArrowLeft size={16} /> Students
       </Link>
-      <header className="flex flex-col gap-5 sm:flex-row sm:items-center">
+      <header className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7 flex flex-col gap-5 sm:flex-row sm:items-center">
         <Avatar src={u.image} name={u.name} size={72} />
         <div className="flex-1">
-          <h1 className="font-display text-3xl font-bold">{u.name}</h1>
+          <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">{u.name}</h1>
           <p className="text-ink-muted">{u.email}</p>
           <p className="mt-2 flex flex-wrap gap-2">
             {u.status === "blocked" ? <Badge tone="bad">Blocked{u.blockedReason && `: ${u.blockedReason}`}</Badge> : <Badge tone="good">Active</Badge>}

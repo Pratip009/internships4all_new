@@ -19,7 +19,7 @@ export function AccountForm({ name, email, role, prefs }: { name: string; email:
         <Input label="Email" value={email} disabled hint="Contact support to change your email." />
       </div>
       <fieldset className="space-y-3">
-        <legend className="mb-3 font-display text-lg font-semibold">Email me about</legend>
+        <legend className="mb-3 text-lg font-bold">Email me about</legend>
         {role === "student" && (
           <>
             <Checkbox name="emailStatusUpdates" defaultChecked={prefs.emailStatusUpdates} label="Application updates" description="Status changes, interview invitations and employer messages." />

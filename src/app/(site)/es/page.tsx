@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { WRAP } from "@/components/site/blocks";
+import Link from "next/link";
+import { Photo } from "@/components/site/photo";
+import { Eyebrow, H2, SecHead, Section, Stairs, Steps, WRAP } from "@/components/site/blocks";
 import { ButtonLink } from "@/components/ui/button";
 
 export const metadata: Metadata = {
@@ -18,48 +20,68 @@ const STEPS = [
   ["Siga cada solicitud", "Vea si la empresa la recibió, la revisó o quiere entrevistarle."],
 ];
 
+const PROMESAS = [
+  ["Gratis para candidatos", "Solicitar siempre es gratis. Ninguna empresa puede pedirle dinero."],
+  ["Empresas verificadas", "Nuestro equipo revisa cada empresa antes de que pueda publicar."],
+  ["Pago a la vista", "Cada puesto muestra el pago por hora, o indica si es por crédito académico o sin pago."],
+  ["Cerca de casa", "Puestos a los que puede llegar en PATH, tren ligero o autobús."],
+];
+
 export default function Inicio() {
   return (
-    <main id="main" lang="es" className="bg-gradient-to-b from-sky-soft to-paper to-[640px] pb-20">
-      <div className={WRAP}>
-      <section className="py-16 lg:py-24">
-        <h1 className="max-w-4xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre la pasantía que lo empieza todo.</h1>
-        <p className="mt-6 max-w-xl text-lg text-ink-soft">Pasantías pagadas y prácticas clínicas en Jersey City y el condado de Hudson, con empresas verificadas. Solicitar siempre es gratis.</p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href="/es/registro" size="lg" variant="accent">Crear cuenta gratis</ButtonLink>
-          <ButtonLink href="/internships" size="lg" variant="outline">Ver vacantes (en inglés)</ButtonLink>
+    <main id="main" lang="es">
+      <section className="bg-gradient-to-b from-sky-soft to-paper pb-16 pt-10 sm:pt-14">
+        <div className={`${WRAP} grid items-center gap-12 min-[900px]:grid-cols-[1.05fr_.95fr]`}>
+          <div>
+            <Eyebrow>Pasantías, prácticas y primeros empleos en Nueva Jersey</Eyebrow>
+            <h1 className="text-[36px] font-extrabold leading-[1.1] tracking-[-0.025em] sm:text-[52px]">Empiece su carrera cerca de casa.</h1>
+            <p className="mt-4 max-w-[620px] text-lg text-ink-muted">Internships4All conecta a personas de Jersey City y el condado de Hudson con empresas locales. Para los candidatos es gratis.</p>
+            <div className="mt-7 flex flex-wrap gap-2.5">
+              <ButtonLink href="/es/registro" size="lg" variant="accent">Crear cuenta gratis</ButtonLink>
+              <ButtonLink href="/internships" size="lg" variant="outline">Ver vacantes (en inglés)</ButtonLink>
+            </div>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-[0_30px_60px_rgba(11,18,32,.18)] max-[899px]:-order-1 max-[899px]:aspect-[16/9]">
+            <Photo name="applicant-at-laptop" alt="Joven profesional sonriendo mientras trabaja en una computadora portátil" priority />
+          </div>
         </div>
       </section>
-      <section>
-        <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Áreas</h2>
-        <ul className="mt-6 flex flex-wrap gap-2.5">
-          {FIELDS.map(([label, category]) => (
-            <li key={category}>
-              <a href={`/internships?category=${encodeURIComponent(category!)}`} className="inline-flex rounded-full border border-line bg-paper-raised px-4 py-2 text-[15px] font-medium hover:border-ink hover:bg-ink hover:text-white">
-                {label}
-              </a>
+      <section aria-label="Nuestras promesas" className="border-y border-line">
+        <ul className={`${WRAP} grid gap-6 py-7 sm:grid-cols-2 lg:grid-cols-4`}>
+          {PROMESAS.map(([title, body]) => (
+            <li key={title}>
+              <b className="block">{title}</b>
+              <span className="text-sm text-ink-muted">{body}</span>
             </li>
           ))}
         </ul>
       </section>
-      <section className="pt-20">
-        <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Cómo funciona</h2>
-        <ol className="mt-8 grid gap-8 sm:grid-cols-3">
-          {STEPS.map(([title, body], i) => (
-            <li key={title}>
-              <span className="font-display text-5xl font-extrabold text-marigold-deep">{i + 1}</span>
-              <h3 className="mt-2 font-display text-lg font-semibold">{title}</h3>
-              <p className="mt-1.5 text-[15px] text-ink-muted">{body}</p>
+      <Section>
+        <SecHead eyebrow="Cómo funciona" title="Tres pasos sencillos" />
+        <Steps items={STEPS} />
+      </Section>
+      <Section alt>
+        <SecHead eyebrow="Áreas" title="Busque puestos en su área" />
+        <ul className="grid gap-[18px] sm:grid-cols-2 lg:grid-cols-4">
+          {FIELDS.map(([label, category]) => (
+            <li key={category}>
+              <Link href={`/internships?category=${encodeURIComponent(category!)}`} className="flex h-full min-h-16 items-center justify-between gap-3 rounded-[14px] border border-line bg-paper-raised px-5 py-[18px] font-bold hover:border-sky hover:text-sky">
+                {label} <span aria-hidden>→</span>
+              </Link>
             </li>
           ))}
-        </ol>
+        </ul>
+      </Section>
+      <section className="relative overflow-hidden bg-sky text-white">
+        <Stairs />
+        <div className={`${WRAP} relative flex flex-wrap items-center justify-between gap-6 py-16`}>
+          <div>
+            <H2>¿Busca pasantes?</H2>
+            <p className="mt-2 text-[#E3E9FF]">Publique su primer puesto gratis y reciba candidatos de la zona.</p>
+          </div>
+          <ButtonLink href="/es/empleadores" variant="white" size="lg">Información para empleadores</ButtonLink>
+        </div>
       </section>
-      <section className="mt-20 rounded-[28px] bg-ink p-8 text-white sm:p-12">
-        <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">¿Busca pasantes?</h2>
-        <p className="mt-3 max-w-lg text-white/75">Publique su primer puesto gratis y reciba candidatos de la zona.</p>
-        <ButtonLink href="/es/empleadores" size="lg" className="mt-6">Información para empleadores</ButtonLink>
-      </section>
-      </div>
     </main>
   );
 }

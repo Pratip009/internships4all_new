@@ -2,7 +2,7 @@ import { forwardRef, useId, type InputHTMLAttributes, type ReactNode, type Selec
 import { cn } from "@/lib/utils";
 
 export const controlClass =
-  "w-full rounded-field border border-line bg-paper-raised px-3.5 text-[15px] text-ink placeholder:text-ink-muted/70 transition-colors focus:border-sky focus:outline-none focus:ring-2 focus:ring-sky/20 disabled:bg-paper-sunk aria-[invalid=true]:border-rose";
+  "w-full rounded-field border-[1.5px] border-line bg-paper-raised px-3.5 text-base text-ink placeholder:text-ink-muted/70 transition-colors focus:border-sky focus:outline-none focus:ring-2 focus:ring-sky/20 disabled:bg-paper-sunk aria-[invalid=true]:border-rose";
 
 export function Field({
   label,
@@ -47,7 +47,7 @@ export const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputE
   ({ label, hint, error, optional, wrapperClassName, className, id, ...props }, ref) => {
     const auto = useId();
     const fid = id ?? auto;
-    const control = <input ref={ref} id={fid} aria-invalid={!!error} className={cn(controlClass, "h-11", className)} {...props} />;
+    const control = <input ref={ref} id={fid} aria-invalid={!!error} className={cn(controlClass, "h-12", className)} {...props} />;
     if (!label && !hint && !error) return control;
     return (
       <Field label={label} hint={hint} error={error} htmlFor={fid} optional={optional} className={wrapperClassName}>
@@ -78,7 +78,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HTMLSel
     const auto = useId();
     const fid = id ?? auto;
     const control = (
-      <select ref={ref} id={fid} aria-invalid={!!error} className={cn(controlClass, "h-11 appearance-none bg-[length:16px] bg-[right_12px_center] bg-no-repeat pr-9", className)} style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235B6478' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E\")" }} {...props}>
+      <select ref={ref} id={fid} aria-invalid={!!error} className={cn(controlClass, "h-12 appearance-none bg-[length:16px] bg-[right_12px_center] bg-no-repeat pr-9", className)} style={{ backgroundColor: "#fff", backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235B6478' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E\")" }} {...props}>
         {children}
       </select>
     );
@@ -95,7 +95,7 @@ Select.displayName = "Select";
 export function Checkbox({ label, description, className, ...props }: InputHTMLAttributes<HTMLInputElement> & { label: ReactNode; description?: ReactNode }) {
   return (
     <label className={cn("flex cursor-pointer items-start gap-3", className)}>
-      <input type="checkbox" className="mt-0.5 h-[18px] w-[18px] shrink-0 cursor-pointer rounded border-line accent-ink" {...props} />
+      <input type="checkbox" className="mt-0.5 h-[18px] w-[18px] shrink-0 cursor-pointer rounded border-line accent-sky" {...props} />
       <span>
         <span className="block text-[15px] font-medium text-ink">{label}</span>
         {description && <span className="block text-sm text-ink-muted">{description}</span>}

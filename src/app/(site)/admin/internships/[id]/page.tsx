@@ -29,10 +29,10 @@ export default async function AdminInternship({ params }: { params: Promise<{ id
       <Link href="/admin/internships" className="mb-4 inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink">
         <ArrowLeft size={16} /> Internships
       </Link>
-      <header className="flex flex-col gap-4 sm:flex-row sm:items-center">
+      <header className="rounded-panel border border-line bg-paper-raised p-5 sm:p-7 flex flex-col gap-4 sm:flex-row sm:items-center">
         <CompanyLogo company={i.company} size={60} />
         <div className="flex-1">
-          <h1 className="font-display text-3xl font-bold">{i.title}</h1>
+          <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">{i.title}</h1>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-ink-muted">
             <Link href={`/admin/companies/${i.company?._id}`} className="hover:underline">
               {i.company?.name}
@@ -79,7 +79,7 @@ export default async function AdminInternship({ params }: { params: Promise<{ id
         <Section title="Reports">
           <ul className="space-y-2">
             {reports.map((r) => (
-              <li key={String(r._id)} className="rounded-panel border border-line p-4 text-sm">
+              <li key={String(r._id)} className="rounded-panel border border-line bg-paper-raised p-4 text-sm">
                 <p className="font-semibold">
                   {r.reason} <Badge tone={r.status === "open" ? "bad" : "neutral"}>{r.status}</Badge>
                 </p>

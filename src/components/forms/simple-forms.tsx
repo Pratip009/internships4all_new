@@ -73,13 +73,13 @@ export function RoleForm() {
   return (
     <form action={action} className="space-y-4">
       {options.map((o) => (
-        <label key={o.v} className={cn("flex cursor-pointer gap-4 rounded-panel border p-5 transition-colors", role === o.v ? "border-ink ring-1 ring-ink" : "border-line hover:border-ink/40")}>
+        <label key={o.v} className={cn("flex cursor-pointer gap-4 rounded-panel border p-5 transition-colors", role === o.v ? "border-sky ring-1 ring-sky" : "border-line hover:border-sky")}>
           <input type="radio" name="role" value={o.v} checked={role === o.v} onChange={() => setRole(o.v)} className="sr-only" />
-          <span className={cn("flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px]", role === o.v ? "bg-ink text-marigold" : "bg-paper-sunk text-ink-muted")}>
+          <span className={cn("flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px]", role === o.v ? "bg-sky text-white" : "bg-paper-sunk text-ink-muted")}>
             <o.icon size={22} />
           </span>
           <span>
-            <span className="block font-display text-lg font-semibold">{o.title}</span>
+            <span className="block text-lg font-bold">{o.title}</span>
             <span className="mt-0.5 block text-sm text-ink-muted">{o.body}</span>
           </span>
         </label>

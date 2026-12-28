@@ -25,7 +25,7 @@ export function MobileNav({ links, signedIn }: { links: { href: string; label: s
         <div className="fixed inset-x-0 bottom-0 top-[72px] z-40 h-[calc(100dvh-72px)] animate-pop overflow-y-auto bg-paper px-5 py-6">
           <nav className="flex flex-col gap-1">
             {links.map((l) => (
-              <Link key={l.href} href={l.href} className={cn("rounded-field px-3 py-3 font-display text-xl font-semibold", pathname.startsWith(l.href) ? "bg-paper-sunk" : "")}>
+              <Link key={l.href} href={l.href} className={cn("rounded-field px-3 py-3 text-[19px] font-bold tracking-[-0.01em]", pathname.startsWith(l.href) ? "bg-paper-sunk" : "")}>
                 {l.label}
               </Link>
             ))}

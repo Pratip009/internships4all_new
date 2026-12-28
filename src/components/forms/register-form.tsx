@@ -30,7 +30,7 @@ export function RegisterForm({ defaultRole, lang = "en" }: { defaultRole: "stude
             { v: "student" as const, label: t.student, icon: GraduationCap },
             { v: "employer" as const, label: t.employer, icon: Building2 },
           ].map((o) => (
-            <label key={o.v} className={cn("flex cursor-pointer items-center gap-2.5 rounded-field border px-3.5 py-3 text-[15px] font-semibold transition-colors", role === o.v ? "border-sky bg-sky-soft text-ink" : "border-line bg-paper-raised hover:border-ink/40")}>
+            <label key={o.v} className={cn("flex cursor-pointer items-center gap-2.5 rounded-field border px-3.5 py-3 text-[15px] font-semibold transition-colors", role === o.v ? "border-sky bg-sky-soft text-ink" : "border-line bg-paper-raised hover:border-sky")}>
               <input type="radio" name="role" value={o.v} checked={role === o.v} onChange={() => setRole(o.v)} className="sr-only" />
               <o.icon size={18} className={role === o.v ? "text-sky" : "text-ink-muted"} />
               {o.label}
@@ -49,7 +49,7 @@ export function RegisterForm({ defaultRole, lang = "en" }: { defaultRole: "stude
         </div>
       </div>
       <label className="flex items-start gap-2.5 text-sm text-ink-soft">
-        <input type="checkbox" name="terms" className="mt-0.5 h-4 w-4 accent-ink" required />
+        <input type="checkbox" name="terms" className="mt-0.5 h-4 w-4 accent-sky" required />
         <span>
           {t.agree}{" "}
           <Link href="/p/terms" className="font-medium text-sky hover:underline" target="_blank">

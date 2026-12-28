@@ -19,7 +19,9 @@ import { StatusPill } from "@/components/ui/status";
 import { SaveButton } from "@/components/save-button";
 import { ReportButton } from "@/components/report-button";
 import { ShareButton } from "@/components/share-button";
-import { InternshipRow, ListingList, deadlineLabel } from "@/components/internship-row";
+import { deadlineLabel } from "@/lib/listing";
+import { CardGrid, InternshipCard } from "@/components/internship-card";
+import { Card, PageHead, WRAP } from "@/components/site/blocks";
 import { QuickApply } from "@/components/quick-apply";
 import { MatchBadge } from "@/components/match-badge";
 import { studentMatcher } from "@/lib/queries/match-context";
@@ -112,9 +114,23 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
   ];
 
   return (
-    <main id="main" className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <main id="main">
       {open && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />}
 
+      <PageHead
+        crumb={i.title}
+        trail={[{ label: "Find internships", href: "/internships" }]}
+        media={<CompanyLogo company={i.company} size={72} />}
+        title={i.title}
+        text={
+          <Link href={`/companies/${i.company.slug}`} className="inline-flex items-center gap-1.5 font-semibold text-white hover:underline">
+            {i.company.name}
+            {i.company.verificationStatus === "approved" && <BadgeCheck size={19} aria-label="Verified company" />}
+          </Link>
+        }
+      />
+      <div className="bg-paper-sunk">
+      <div className={`${WRAP} pb-20 pt-9`}>
       {(isOwner || isAdmin) && i.status !== "published" && (
         <div className="mb-6 rounded-panel bg-marigold-soft px-4 py-3 text-sm text-[#9A2A10]">
           Preview — this listing is <strong>{i.status}</strong> and isn't visible to students.
@@ -122,20 +138,9 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
         </div>
       )}
 
-      <div className="grid gap-12 lg:grid-cols-[1fr_340px]">
+      <div className="grid gap-6 lg:grid-cols-[1fr_340px] lg:gap-8">
         <article>
-          <div className="flex items-start gap-4">
-            <CompanyLogo company={i.company} size={64} />
-            <div className="min-w-0">
-              <h1 className="font-display text-[32px] font-bold leading-tight tracking-[-0.025em] sm:text-[40px]">{i.title}</h1>
-              <Link href={`/companies/${i.company.slug}`} className="mt-1 inline-flex items-center gap-1.5 text-lg text-ink-soft hover:text-ink hover:underline">
-                {i.company.name}
-                {i.company.verificationStatus === "approved" && <BadgeCheck size={18} className="text-sky" aria-label="Verified company" />}
-              </Link>
-            </div>
-          </div>
-
-          <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-5 border-y border-line py-6 sm:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-x-6 gap-y-5 rounded-panel border border-line bg-paper-raised p-5 sm:p-7 sm:grid-cols-3">
             {facts.map((f) => (
               <div key={f.label}>
                 <dt className="flex items-center gap-1.5 text-sm text-ink-muted">
@@ -153,14 +158,15 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
             <span className="text-sm text-ink-muted">{i.applicationsCount} applicant{i.applicationsCount === 1 ? "" : "s"}</span>
           </div>
 
-          <section className="mt-10">
-            <h2 className="mb-3 font-display text-xl font-semibold">About the role</h2>
+          <Card className="mt-5 space-y-9 sm:p-7">
+          <section>
+            <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">About the role</h2>
             <PlainText text={i.description} className="prose-brand" />
           </section>
 
           {i.responsibilities.length > 0 && (
-            <section className="mt-10">
-              <h2 className="mb-3 font-display text-xl font-semibold">What you'll do</h2>
+            <section>
+              <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">What you'll do</h2>
               <ul className="prose-brand list-disc space-y-1.5 pl-5">
                 {i.responsibilities.map((r, k) => (
                   <li key={k}>{r}</li>
@@ -169,8 +175,8 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
             </section>
           )}
           {i.requirements.length > 0 && (
-            <section className="mt-10">
-              <h2 className="mb-3 font-display text-xl font-semibold">Who should apply</h2>
+            <section>
+              <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">Who should apply</h2>
               <ul className="prose-brand list-disc space-y-1.5 pl-5">
                 {i.requirements.map((r, k) => (
                   <li key={k}>{r}</li>
@@ -180,27 +186,27 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
             </section>
           )}
           {(i.workAuthorization || (i.healthRequirements?.length ?? 0) > 0) && (
-            <section className="mt-10">
-              <h2 className="mb-3 font-display text-xl font-semibold">Before you start</h2>
+            <section>
+              <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">Before you start</h2>
               <ul className="prose-brand list-disc space-y-1.5 pl-5">
                 {i.workAuthorization && <li>{WORK_AUTHORIZATION.find((w) => w.value === i.workAuthorization)?.label}</li>}
                 {i.healthRequirements?.map((h) => <li key={h}>{h}</li>)}
               </ul>
             </section>
           )}
-          <section className="mt-10">
-            <h2 className="mb-3 font-display text-xl font-semibold">Skills</h2>
+          <section>
+            <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">Skills</h2>
             <div className="flex flex-wrap gap-2">
               {i.skills.map((s) => (
                 <Link key={s} href={`/internships?q=${encodeURIComponent(s)}`}>
-                  <Chip className="hover:border-ink/40">{s}</Chip>
+                  <Chip className="hover:border-sky">{s}</Chip>
                 </Link>
               ))}
             </div>
           </section>
           {i.perks.length > 0 && (
-            <section className="mt-10">
-              <h2 className="mb-3 font-display text-xl font-semibold">Perks</h2>
+            <section>
+              <h2 className="mb-3 text-[19px] font-bold tracking-[-0.01em]">Perks</h2>
               <div className="flex flex-wrap gap-2">
                 {i.perks.map((p) => (
                   <Badge key={p} tone="good">
@@ -210,9 +216,10 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
               </div>
             </section>
           )}
+          </Card>
         </article>
 
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:h-fit">
+        <aside className="space-y-4 lg:sticky lg:top-24 lg:h-fit">
           <div className="rounded-panel border border-line bg-paper-raised p-5 shadow-lift">
             <p className={dl.urgent ? "font-semibold text-rose" : "text-ink-muted"}>{open ? dl.text : "Applications are closed"}</p>
             <div className="mt-4 flex gap-2">
@@ -285,7 +292,7 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
             </div>
           )}
 
-          <div className="rounded-panel border border-line p-5">
+          <div className="rounded-panel border border-line bg-paper-raised p-5">
             <div className="flex items-center gap-3">
               <CompanyLogo company={i.company} size={44} />
               <div className="min-w-0">
@@ -309,15 +316,17 @@ export default async function InternshipPage({ params }: { params: Promise<{ slu
       </div>
 
       {similar.length > 0 && (
-        <section className="mt-20">
-          <h2 className="mb-5 font-display text-2xl font-bold tracking-[-0.02em]">Similar internships</h2>
-          <ListingList>
+        <section className="mt-14">
+          <h2 className="mb-5 text-[28px] font-extrabold tracking-[-0.02em]">Similar roles</h2>
+          <CardGrid>
             {similar.map((s) => (
-              <InternshipRow key={String(s._id)} item={s} signedInStudent={!!student} saved={matcher.saved.has(String(s._id))} match={student ? matcher.match(s) : undefined} />
+              <InternshipCard key={String(s._id)} item={s} signedInStudent={!!student} saved={matcher.saved.has(String(s._id))} match={student ? matcher.match(s) : undefined} />
             ))}
-          </ListingList>
+          </CardGrid>
         </section>
       )}
+      </div>
+      </div>
     </main>
   );
 }

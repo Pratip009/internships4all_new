@@ -9,7 +9,7 @@ export default async function RegisterPage({ searchParams }: { searchParams: Pro
   const { role } = await searchParams;
   return (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Create your free account</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Create your free account</h1>
       <p className="mt-2 text-ink-muted">
         Already have one?{" "}
         <Link href="/login" className="font-semibold text-sky hover:underline">

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { requireUser } from "@/lib/session";
 import { User } from "@/lib/models";
+import { PageHead, WRAP } from "@/components/site/blocks";
 import { AccountForm, PasswordForm, DeleteForm } from "./forms";
 
 export const metadata: Metadata = { title: "Settings" };
@@ -14,19 +15,23 @@ export default async function Settings() {
     emailInternshipAlerts: user.notificationPrefs?.emailInternshipAlerts ?? true,
     emailDeadlineReminders: user.notificationPrefs?.emailDeadlineReminders ?? true,
   };
-  const section = "border-t border-line pt-10";
+  const section = "rounded-panel border border-line bg-paper-raised p-5 sm:p-7";
   return (
-    <main id="main" className="mx-auto max-w-3xl space-y-10 px-4 py-10 sm:px-6">
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Settings</h1>
-      <AccountForm name={user.name} email={user.email} role={user.role ?? ""} prefs={prefs} />
+    <main id="main">
+      <PageHead narrow title="Settings" text="Your account, emails and password." />
+      <div className="bg-paper-sunk">
+      <div className={`${WRAP} max-w-[840px] space-y-5 pb-20 pt-8`}>
       <section className={section}>
-        <h2 className="mb-1 font-display text-xl font-semibold">Password</h2>
+        <AccountForm name={user.name} email={user.email} role={user.role ?? ""} prefs={prefs} />
+      </section>
+      <section className={section}>
+        <h2 className="mb-1 text-[19px] font-bold tracking-[-0.01em]">Password</h2>
         <p className="mb-5 text-sm text-ink-muted">Signed in with: {user.providers?.length ? user.providers.map((p) => (p === "google" ? "Google" : "Email and password")).join(", ") : "Email and password"}</p>
         <PasswordForm hasPassword={Boolean(withPw?.password)} />
       </section>
       {user.role !== "admin" && (
         <section className={section}>
-          <h2 className="mb-1 font-display text-xl font-semibold text-rose">Delete account</h2>
+          <h2 className="mb-1 text-[19px] font-bold tracking-[-0.01em] text-rose">Delete account</h2>
           <p className="mb-5 max-w-lg text-sm text-ink-muted">
             {user.role === "employer"
               ? "Deletes your company, all listings and every application you've received. This can't be undone."
@@ -35,6 +40,8 @@ export default async function Settings() {
           <DeleteForm email={user.email} />
         </section>
       )}
+      </div>
+      </div>
     </main>
   );
 }

@@ -21,7 +21,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const error = sp.error ? (ERRORS[sp.error] ?? "Sign-in failed. Try again.") : "";
   return (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Welcome back</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Welcome back</h1>
       <p className="mt-2 text-ink-muted">
         New here?{" "}
         <Link href="/register" className="font-semibold text-sky hover:underline">

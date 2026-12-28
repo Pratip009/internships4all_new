@@ -13,7 +13,7 @@ export default async function Registro({ searchParams }: { searchParams: Promise
   const { role } = await searchParams;
   return (
     <div lang="es">
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Cree su cuenta</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Cree su cuenta</h1>
       <p className="mt-2 text-ink-muted">
         ¿Ya tiene una?{" "}
         <Link href="/login" className="font-semibold text-sky underline">

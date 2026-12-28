@@ -39,7 +39,7 @@ export function CandidateTable({ rows }: { rows: Row[] }) {
     <div className="rounded-panel border border-line bg-paper-raised">
       <div className="flex flex-wrap items-center gap-3 border-b border-line px-4 py-3">
         <label className="flex items-center gap-2 text-sm font-medium">
-          <input type="checkbox" checked={allOn} onChange={() => setSel(allOn ? new Set() : new Set(selectable.map((r) => r.id)))} className="h-4 w-4 accent-ink" />
+          <input type="checkbox" checked={allOn} onChange={() => setSel(allOn ? new Set() : new Set(selectable.map((r) => r.id)))} className="h-4 w-4 accent-sky" />
           {sel.size ? `${sel.size} selected` : "Select all"}
         </label>
         {sel.size > 0 && (
@@ -56,12 +56,12 @@ export function CandidateTable({ rows }: { rows: Row[] }) {
       <ul className="divide-y divide-line">
         {rows.map((r) => (
           <li key={r.id} className="flex items-center gap-3 px-4 py-3.5 hover:bg-paper-sunk">
-            <input type="checkbox" aria-label={`Select ${r.name}`} checked={sel.has(r.id)} onChange={() => toggle(r.id)} disabled={r.status === "withdrawn"} className="h-4 w-4 shrink-0 accent-ink" />
+            <input type="checkbox" aria-label={`Select ${r.name}`} checked={sel.has(r.id)} onChange={() => toggle(r.id)} disabled={r.status === "withdrawn"} className="h-4 w-4 shrink-0 accent-sky" />
             <Avatar src={r.image} name={r.name} size={40} />
             <Link href={`/employer/applications/${r.id}`} className="min-w-0 flex-1">
               <span className="flex items-center gap-2">
                 <span className="truncate font-semibold hover:underline">{r.name}</span>
-                {r.unread > 0 && <span className="rounded-full bg-marigold px-1.5 text-[11px] font-bold">{r.unread} new</span>}
+                {r.unread > 0 && <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{r.unread} new</span>}
               </span>
               <span className="block truncate text-sm text-ink-muted">{[r.college, r.location].filter(Boolean).join(" · ") || "—"}</span>
             </Link>
@@ -71,7 +71,7 @@ export function CandidateTable({ rows }: { rows: Row[] }) {
                 {r.matched.length}/{r.skillCount} skills
               </span>
             </span>
-            <span className="hidden items-center gap-0.5 lg:flex" aria-label={`Rated ${r.rating} of 5`}>
+            <span className="hidden items-center gap-0.5 lg:flex" role="img" aria-label={`Rated ${r.rating} of 5`}>
               {[1, 2, 3, 4, 5].map((n) => (
                 <Star key={n} size={14} className={n <= r.rating ? "fill-marigold stroke-marigold" : "stroke-line"} />
               ))}

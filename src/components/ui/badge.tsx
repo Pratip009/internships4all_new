@@ -7,7 +7,7 @@ const tones = {
   good: "bg-moss-soft text-moss",
   warn: "bg-marigold-soft text-[#9A2A10]",
   bad: "bg-rose-soft text-rose",
-  dark: "bg-ink text-white",
+  dark: "bg-sky text-white",
 } as const;
 export type Tone = keyof typeof tones;
 

@@ -10,7 +10,7 @@ export function SearchBar({ placeholder, params, children }: { placeholder: stri
         <input name="q" defaultValue={params.q} placeholder={placeholder} aria-label={placeholder} className="w-full bg-transparent text-[15px] outline-none" />
       </label>
       {children}
-      <button className="h-10 rounded-field bg-ink px-4 text-[15px] font-semibold text-white">Search</button>
+      <button className="h-10 rounded-field bg-sky px-4 text-[15px] font-semibold text-white">Search</button>
     </form>
   );
 }
@@ -24,8 +24,8 @@ export function Tabs({ tabs, current, params, param = "status" }: { tabs: { key:
   return (
     <nav className="mb-4 flex gap-1 overflow-x-auto">
       {tabs.map((t) => (
-        <a key={t.key} href={href(t.key)} aria-current={t.key === current ? "page" : undefined} className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium ${t.key === current ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk"}`}>
-          {t.label} {t.n !== undefined && <span className={t.key === current ? "text-marigold" : "text-ink-muted"}>{t.n}</span>}
+        <a key={t.key} href={href(t.key)} aria-current={t.key === current ? "page" : undefined} className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium ${t.key === current ? "bg-sky text-white" : "text-ink-soft hover:bg-paper-sunk"}`}>
+          {t.label} {t.n !== undefined && <span className={t.key === current ? "text-white/80" : "text-ink-muted"}>{t.n}</span>}
         </a>
       ))}
     </nav>

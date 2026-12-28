@@ -4,7 +4,7 @@ import { Internship, StudentProfile, Application } from "@/lib/models";
 import { siteToday } from "@/lib/dates";
 import { LIST_FIELDS } from "@/lib/queries/internships";
 import { PageHeader } from "@/components/layout/dash-shell";
-import { InternshipRow, ListingList } from "@/components/internship-row";
+import { CardGrid, InternshipCard } from "@/components/internship-card";
 import { EmptyState } from "@/components/ui/empty";
 import { ButtonLink } from "@/components/ui/button";
 import { Bookmark } from "lucide-react";
@@ -28,26 +28,23 @@ export default async function Saved() {
     <>
       <PageHeader title="Saved internships" description="Sorted by deadline. We'll remind you two days before a saved listing closes." />
       {open.length ? (
-        <ListingList>
+        <CardGrid>
           {open.map((i) => (
-            <div key={String(i._id)} className="relative">
-              <InternshipRow item={i} saved signedInStudent />
-              {appliedSet.has(String(i._id)) && <span className="absolute bottom-5 right-4 rounded-full bg-moss-soft px-2.5 py-0.5 text-xs font-semibold text-moss">Applied</span>}
-            </div>
+            <InternshipCard key={String(i._id)} item={i} saved signedInStudent applied={appliedSet.has(String(i._id))} />
           ))}
-        </ListingList>
+        </CardGrid>
       ) : (
         <EmptyState icon={<Bookmark size={28} />} title="Nothing saved yet" body="Tap the bookmark on any listing to keep it here." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
       )}
       {closed.length > 0 && (
         <section className="mt-12">
-          <h2 className="mb-4 font-display text-lg font-semibold text-ink-muted">Closed</h2>
+          <h2 className="mb-4 text-lg font-bold text-ink-muted">Closed</h2>
           <div className="opacity-60">
-            <ListingList>
+            <CardGrid>
               {closed.map((i) => (
-                <InternshipRow key={String(i._id)} item={i} saved signedInStudent />
+                <InternshipCard key={String(i._id)} item={i} saved signedInStudent />
               ))}
-            </ListingList>
+            </CardGrid>
           </div>
         </section>
       )}

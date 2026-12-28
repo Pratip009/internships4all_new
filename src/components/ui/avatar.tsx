@@ -10,7 +10,7 @@ export function Avatar({ src, name, size = 40, className, square }: { src?: stri
   return (
     <span
       aria-hidden
-      className={cn("inline-flex shrink-0 items-center justify-center bg-ink font-display font-semibold text-marigold", radius, className)}
+      className={cn("inline-flex shrink-0 items-center justify-center bg-sky-soft font-extrabold text-sky", radius, className)}
       style={{ width: size, height: size, fontSize: size * 0.38 }}
     >
       {initials(name)}

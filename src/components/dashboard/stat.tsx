@@ -8,8 +8,8 @@ export function StatRow({ items }: { items: { label: string; value: number | str
         const inner = (
           <>
             <p className="text-sm text-ink-muted">{s.label}</p>
-            <p className={cn("mt-1 font-display text-[28px] font-bold leading-none tracking-tight", s.highlight && "text-ink")}>
-              {s.highlight ? <span className="mark">{s.value}</span> : s.value}
+            <p className={cn("mt-1 font-display text-[30px] font-extrabold leading-none tracking-tight", s.highlight && "text-sky")}>
+              {s.value}
             </p>
           </>
         );
@@ -32,7 +32,7 @@ export function Section({ title, action, children, className }: { title: string;
   return (
     <section className={cn("mt-12", className)}>
       <div className="mb-4 flex items-end justify-between gap-4">
-        <h2 className="font-display text-xl font-semibold tracking-[-0.01em]">{title}</h2>
+        <h2 className="text-[19px] font-bold tracking-[-0.01em] tracking-[-0.01em]">{title}</h2>
         {action}
       </div>
       {children}

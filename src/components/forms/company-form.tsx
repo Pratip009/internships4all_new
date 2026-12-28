@@ -24,8 +24,8 @@ export function CompanyForm({ company, industries, defaultEmail }: { company: C 
   const fe = state.fieldErrors ?? {};
   const c = company ?? {};
   return (
-    <div className="space-y-10">
-      <section className="flex items-center gap-5">
+    <div className="max-w-3xl space-y-5">
+      <section className="flex items-center gap-5 rounded-panel border border-line bg-paper-raised p-5 sm:p-7">
         <CompanyLogo company={{ name: c.name, logo: { url: logo } }} size={88} />
         <div className="space-y-2">
           {company ? (
@@ -37,7 +37,7 @@ export function CompanyForm({ company, industries, defaultEmail }: { company: C 
         </div>
       </section>
 
-      <form action={action} className="space-y-8">
+      <form action={action} className="space-y-8 rounded-panel border border-line bg-paper-raised p-5 sm:p-7">
         <div className="grid gap-5 sm:grid-cols-2">
           <Input name="name" label="Company name" required defaultValue={c.name} error={fe.name} maxLength={120} />
           <Input name="tagline" label="Tagline" optional defaultValue={c.tagline} maxLength={140} placeholder="Payments for small businesses" />
@@ -65,13 +65,13 @@ export function CompanyForm({ company, industries, defaultEmail }: { company: C 
         </div>
 
         <fieldset className="grid gap-5 sm:grid-cols-2">
-          <legend className="mb-4 font-display text-lg font-semibold">Contact</legend>
+          <legend className="mb-4 text-lg font-bold">Contact</legend>
           <Input name="contactEmail" type="email" label="Contact email" required defaultValue={c.contactEmail ?? defaultEmail} error={fe.contactEmail} hint="Used for verification. Not shown publicly." />
           <Input name="contactPhone" type="tel" label="Contact phone" optional defaultValue={c.contactPhone} error={fe.contactPhone} />
         </fieldset>
 
         <fieldset className="grid gap-5 sm:grid-cols-2">
-          <legend className="mb-4 font-display text-lg font-semibold">Web and social</legend>
+          <legend className="mb-4 text-lg font-bold">Web and social</legend>
           <Input name="website" type="url" label="Website" optional defaultValue={c.website} placeholder="https://" error={fe.website} />
           <Input name="linkedin" type="url" label="LinkedIn" optional defaultValue={c.socials?.linkedin} placeholder="https://linkedin.com/company/…" error={fe.linkedin} />
           <Input name="twitter" type="url" label="X / Twitter" optional defaultValue={c.socials?.twitter} placeholder="https://x.com/…" error={fe.twitter} />

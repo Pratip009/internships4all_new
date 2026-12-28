@@ -47,7 +47,7 @@ export default async function Content({ searchParams }: { searchParams: Promise<
       <PageHeader title="Website content" />
       <nav className="mb-4 flex gap-1 overflow-x-auto">
         {TABS.map((t) => (
-          <Link key={t.key} href={`?tab=${t.key}`} aria-current={t.key === tab.key ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", t.key === tab.key ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk")}>
+          <Link key={t.key} href={`?tab=${t.key}`} aria-current={t.key === tab.key ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", t.key === tab.key ? "bg-sky text-white" : "text-ink-soft hover:bg-paper-sunk")}>
             {t.label}
           </Link>
         ))}

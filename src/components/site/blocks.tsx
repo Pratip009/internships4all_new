@@ -4,35 +4,45 @@ import { BadgeCheck, Banknote, DollarSign, MapPin, ShieldCheck } from "lucide-re
 import { cn } from "@/lib/utils";
 import { GRANT_RULES_URL } from "@/lib/constants";
 import { PROMISES } from "@/lib/site-content";
+import { Stairs } from "./stairs";
+
+export { Stairs };
 
 export const WRAP = "mx-auto w-full max-w-[1200px] px-5";
 
-/** The rising steps from the brand, used on blue bands. */
-export function Stairs() {
-  return (
-    <div aria-hidden className="pointer-events-none absolute inset-0">
-      <i className="absolute bottom-0 right-0 h-[70%] w-[5%] bg-[#3361F0]" />
-      <i className="absolute bottom-0 right-[5%] h-1/2 w-[5%] bg-[#3361F0]" />
-      <i className="absolute bottom-0 right-[10%] h-[30%] w-[5%] bg-[#3361F0]" />
-    </div>
-  );
-}
+type Crumb = { label: string; href: string };
 
-export function PageHead({ title, text, crumb }: { title: ReactNode; text?: ReactNode; crumb?: string }) {
+/** Blue band at the top of every public page. `media` sits beside the title (a logo, say) and `children` below the text. */
+export function PageHead({ title, text, crumb, trail = [], media, narrow, home = "Home", children }: { title: ReactNode; text?: ReactNode; crumb?: string; trail?: Crumb[]; media?: ReactNode; narrow?: boolean; home?: string; children?: ReactNode }) {
   return (
     <div className="relative overflow-hidden bg-sky text-white">
       <Stairs />
-      <div className={cn(WRAP, "relative py-12")}>
+      <div className={cn(WRAP, "relative py-10 sm:py-12", narrow && "max-w-[840px]")}>
         {crumb && (
           <nav aria-label="Breadcrumb" className="mb-2.5 text-sm text-[#DCE4FF]">
             <Link href="/" className="text-white underline">
-              Home
-            </Link>{" "}
-            / {crumb}
+              {home}
+            </Link>
+            {trail.map((t) => (
+              <span key={t.href}>
+                {" / "}
+                <Link href={t.href} className="text-white underline">
+                  {t.label}
+                </Link>
+              </span>
+            ))}
+            {" / "}
+            {crumb}
           </nav>
         )}
-        <h1 className="max-w-[85%] text-[34px] font-extrabold leading-[1.1] tracking-[-0.02em] sm:text-[46px]">{title}</h1>
-        {text && <p className="mt-3 max-w-[680px] text-lg text-[#E3E9FF]">{text}</p>}
+        <div className="flex max-w-[88%] flex-col gap-4 sm:flex-row sm:items-center sm:gap-5">
+          {media && <div className="shrink-0">{media}</div>}
+          <div className="min-w-0">
+            <h1 className={cn("font-extrabold tracking-[-0.02em]", media || narrow ? "text-[30px]/[1.12] sm:text-[38px]/[1.12]" : "text-[34px]/[1.1] sm:text-[46px]/[1.1]")}>{title}</h1>
+            {text && <div className="mt-2.5 max-w-[680px] text-lg text-[#E3E9FF]">{text}</div>}
+          </div>
+        </div>
+        {children}
       </div>
     </div>
   );
@@ -148,3 +158,20 @@ export const Verified = ({ children = "Verified" }: { children?: ReactNode }) =>
     <BadgeCheck size={17} aria-hidden /> {children}
   </span>
 );
+
+/** Numbered step cards. */
+export function Steps({ items }: { items: string[][] }) {
+  return (
+    <ol className={cn("grid gap-[18px]", items.length === 4 ? "sm:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3")}>
+      {items.map(([title, body], i) => (
+        <li key={title} className="rounded-panel border border-line bg-paper-raised p-[22px]">
+          <span aria-hidden className="mb-4 grid h-9 w-9 place-items-center rounded-full bg-sky-soft font-extrabold text-sky">
+            {i + 1}
+          </span>
+          <h3 className="mb-1.5 text-[19px] font-bold">{title}</h3>
+          <p className="text-ink-muted">{body}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}

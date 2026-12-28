@@ -15,7 +15,7 @@ export function SaveSearchButton({ signedIn = true }: { signedIn?: boolean }) {
   params.delete("sort");
   const query = params.toString();
   if (!query) return null;
-  const style = "inline-flex h-9 items-center gap-1.5 rounded-field border border-line bg-paper-raised px-3 text-sm font-semibold hover:border-ink/40 disabled:opacity-60";
+  const style = "inline-flex h-9 items-center gap-1.5 rounded-field border border-line bg-paper-raised px-3 text-sm font-semibold hover:border-sky disabled:opacity-60";
   if (!signedIn)
     return (
       <Link href={`/login?next=${encodeURIComponent(`/internships?${query}`)}`} className={style}>

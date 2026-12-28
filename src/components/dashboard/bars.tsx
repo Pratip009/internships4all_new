@@ -12,9 +12,9 @@ export function DailyBars({ data, label }: { data: { day: string; n: number }[];
       </figcaption>
       <div className="mt-4 flex h-32 items-end gap-1" role="img" aria-label={`${label}: ${data.map((d) => `${d.day} ${d.n}`).join(", ")}`}>
         {data.map((d, i) => (
-          <div key={d.day} className="group relative flex flex-1 flex-col items-center justify-end">
-            <div className={i === data.length - 1 ? "w-full rounded-t-[4px] bg-marigold" : "w-full rounded-t-[4px] bg-ink/80 group-hover:bg-ink"} style={{ height: `${Math.max(2, (d.n / max) * 100)}%` }} />
-            <span className="pointer-events-none absolute -top-6 hidden rounded bg-ink px-1.5 py-0.5 text-xs text-white group-hover:block">{d.n}</span>
+          <div key={d.day} className="group relative flex h-full flex-1 flex-col items-center justify-end">
+            <div className={i === data.length - 1 ? "w-full rounded-t-[4px] bg-marigold" : "w-full rounded-t-[4px] bg-sky/80 group-hover:bg-sky"} style={{ height: `${Math.max(2, (d.n / max) * 100)}%` }} />
+            <span className="pointer-events-none absolute -top-6 hidden rounded bg-sky px-1.5 py-0.5 text-xs text-white group-hover:block">{d.n}</span>
           </div>
         ))}
       </div>

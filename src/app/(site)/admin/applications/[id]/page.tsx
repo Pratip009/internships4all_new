@@ -27,7 +27,7 @@ export default async function AdminApplication({ params }: { params: Promise<{ i
       <Link href="/admin/applications" className="mb-4 inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink">
         <ArrowLeft size={16} /> Applications
       </Link>
-      <h1 className="font-display text-3xl font-bold">{a.snapshot?.name}</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">{a.snapshot?.name}</h1>
       <p className="mt-1 flex flex-wrap items-center gap-2 text-ink-muted">
         applied to{" "}
         <Link href={`/admin/internships/${a.internship?._id}`} className="font-medium text-ink hover:underline">

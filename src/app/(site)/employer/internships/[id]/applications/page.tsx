@@ -80,7 +80,7 @@ export default async function Applicants({ params, searchParams }: { params: Pro
         title={listing.title}
         description="Ranked by how well each candidate fits this listing. Opening an application marks it as viewed."
         actions={
-          <a href={`/api/employer/export?internship=${listing._id}`} className="inline-flex h-10 items-center gap-2 rounded-field border border-line bg-paper-raised px-4 text-[15px] font-semibold hover:border-ink/40">
+          <a href={`/api/employer/export?internship=${listing._id}`} className="inline-flex h-10 items-center gap-2 rounded-field bg-white px-4 text-[15px] font-semibold text-sky hover:bg-sky-soft">
             <Download size={16} /> Export CSV
           </a>
         }
@@ -90,8 +90,8 @@ export default async function Applicants({ params, searchParams }: { params: Pro
           const n = t.match.reduce((s, k) => s + (countBy[k] ?? 0), 0);
           const active = t.key === tab.key;
           return (
-            <Link key={t.key} href={qs({ tab: t.key })} aria-current={active ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", active ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk")}>
-              {t.label} <span className={active ? "text-marigold" : "text-ink-muted"}>{n}</span>
+            <Link key={t.key} href={qs({ tab: t.key })} aria-current={active ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", active ? "bg-sky text-white" : "text-ink-soft hover:bg-paper-sunk")}>
+              {t.label} <span className={active ? "text-white/80" : "text-ink-muted"}>{n}</span>
             </Link>
           );
         })}
@@ -111,7 +111,7 @@ export default async function Applicants({ params, searchParams }: { params: Pro
           <option value="oldest">Oldest first</option>
           <option value="rating">Your rating</option>
         </select>
-        <button className="h-10 rounded-field bg-ink px-4 text-[15px] font-semibold text-white">Apply</button>
+        <button className="h-10 rounded-field bg-sky px-4 text-[15px] font-semibold text-white">Apply</button>
       </form>
       {rows.length ? <CandidateTable rows={serialize(rows)} /> : <EmptyState title="No applicants here" body={sp.q || sp.skill ? "Try clearing the search or skill filter." : "Applicants in this stage will show up here."} />}
     </>

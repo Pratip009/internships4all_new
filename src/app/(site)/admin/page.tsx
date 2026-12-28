@@ -98,7 +98,7 @@ export default async function AdminHome() {
                     <span className="tabular-nums text-ink-muted">{s.n}</span>
                   </div>
                   <div className="h-2 rounded-full bg-paper-sunk">
-                    <div className="h-2 rounded-full bg-ink" style={{ width: `${(s.n / totalApps) * 100}%` }} />
+                    <div className="h-2 rounded-full bg-sky" style={{ width: `${(s.n / totalApps) * 100}%` }} />
                   </div>
                 </li>
               ))}

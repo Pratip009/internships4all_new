@@ -10,7 +10,7 @@ export default async function Onboarding() {
   if (user.role) redirect(dashboardPath(user.role as never));
   return (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Welcome, {user.name.split(" ")[0]}</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Welcome, {user.name.split(" ")[0]}</h1>
       <p className="mt-3 text-ink-soft">How will you use Internships4all?</p>
       <div className="mt-8">
         <RoleForm />

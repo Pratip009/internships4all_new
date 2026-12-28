@@ -112,7 +112,7 @@ export function InternshipFilters({ categories, industries, locations }: Props) 
         {open && (
           <div className="fixed inset-0 z-50 flex flex-col bg-paper">
             <div className="flex items-center justify-between border-b border-line px-5 py-4">
-              <span className="font-display text-lg font-semibold">Filters</span>
+              <span className="text-lg font-bold">Filters</span>
               <button onClick={() => setOpen(false)} aria-label="Close filters" className="rounded-field p-1.5 hover:bg-paper-sunk">
                 <X size={20} />
               </button>
@@ -144,7 +144,7 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
 function Check({ label, checked, onChange, type = "checkbox" }: { label: string; checked: boolean; onChange: () => void; type?: "checkbox" | "radio" }) {
   return (
     <label className="flex cursor-pointer items-center gap-2.5 text-[15px] text-ink-soft hover:text-ink">
-      <input type={type} checked={checked} onChange={onChange} onClick={type === "radio" && checked ? onChange : undefined} className="h-4 w-4 accent-ink" />
+      <input type={type} checked={checked} onChange={onChange} onClick={type === "radio" && checked ? onChange : undefined} className="h-4 w-4 accent-sky" />
       {label}
     </label>
   );

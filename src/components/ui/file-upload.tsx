@@ -53,7 +53,7 @@ export function FileUpload({
 
   return (
     <>
-      <input ref={input} type="file" accept={accept} className="sr-only" tabIndex={-1} onChange={(e) => e.target.files?.[0] && upload(e.target.files[0])} />
+      <input ref={input} type="file" aria-hidden aria-label="Choose a file" accept={accept} className="sr-only" tabIndex={-1} onChange={(e) => e.target.files?.[0] && upload(e.target.files[0])} />
       {children ? (
         <button type="button" onClick={() => input.current?.click()} disabled={busy} className="relative block w-full text-left disabled:opacity-60">
           {children}

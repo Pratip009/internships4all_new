@@ -38,8 +38,8 @@ export default async function MyApplications({ searchParams }: { searchParams: P
         {TABS.map((t) => {
           const n = t.match ? all.filter((a) => (t.match as readonly string[]).includes(a.status)).length : all.length;
           return (
-            <Link key={t.key} href={t.key ? `?status=${t.key}` : "?"} aria-current={t.key === tab.key ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", t.key === tab.key ? "bg-ink text-white" : "text-ink-soft hover:bg-paper-sunk")}>
-              {t.label} <span className={t.key === tab.key ? "text-marigold" : "text-ink-muted"}>{n}</span>
+            <Link key={t.key} href={t.key ? `?status=${t.key}` : "?"} aria-current={t.key === tab.key ? "page" : undefined} className={cn("shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium", t.key === tab.key ? "bg-sky text-white" : "text-ink-soft hover:bg-paper-sunk")}>
+              {t.label} <span className={t.key === tab.key ? "text-white/80" : "text-ink-muted"}>{n}</span>
             </Link>
           );
         })}
@@ -55,7 +55,7 @@ export default async function MyApplications({ searchParams }: { searchParams: P
                     <p className="truncate font-semibold">{a.internship?.title ?? "Listing removed"}</p>
                     <p className="flex flex-wrap items-center gap-2 text-sm text-ink-muted">
                       {a.company?.name} · Applied {fmtDate(a.createdAt, "date")}
-                      {a.unreadForStudent > 0 && <span className="rounded-full bg-marigold px-1.5 text-[11px] font-bold text-ink">{a.unreadForStudent} new message{a.unreadForStudent > 1 ? "s" : ""}</span>}
+                      {a.unreadForStudent > 0 && <span className="rounded-full bg-accent px-1.5 text-[11px] font-bold text-white">{a.unreadForStudent} new message{a.unreadForStudent > 1 ? "s" : ""}</span>}
                     </p>
                   </div>
                 </div>

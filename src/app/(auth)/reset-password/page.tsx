@@ -13,7 +13,7 @@ export default async function ResetPassword({ searchParams }: { searchParams: Pr
   if (!valid)
     return (
       <>
-        <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">This reset link has expired</h1>
+        <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">This reset link has expired</h1>
         <p className="mt-3 text-ink-soft">Reset links last 1 hour and work once. Request a fresh one.</p>
         <ButtonLink href="/forgot-password" className="mt-8">
           Request a new link
@@ -22,7 +22,7 @@ export default async function ResetPassword({ searchParams }: { searchParams: Pr
     );
   return (
     <>
-      <h1 className="font-display text-3xl font-bold tracking-[-0.02em]">Choose a new password</h1>
+      <h1 className="text-[30px] leading-[1.12] font-extrabold tracking-[-0.02em]">Choose a new password</h1>
       <p className="mt-3 text-ink-soft">You'll use it the next time you sign in.</p>
       <div className="mt-8">
         <ResetForm token={token} />

@@ -32,7 +32,7 @@ export function RouteTracker({
       <div className={cn("relative mx-3", compact ? "h-6" : "h-8")}>
         <div className="absolute left-0 right-0 top-1/2 h-[3px] -translate-y-1/2 rounded-full bg-line" />
         <div
-          className={cn("absolute left-0 top-1/2 h-[3px] -translate-y-1/2 rounded-full", ended ? "bg-ink-muted" : "bg-ink")}
+          className={cn("absolute left-0 top-1/2 h-[3px] -translate-y-1/2 rounded-full", ended ? "bg-ink-muted" : "bg-sky")}
           style={{ width: `${pct}%` }}
         />
         {ROUTE_STOPS.map((stop, i) => {
@@ -44,13 +44,13 @@ export function RouteTracker({
               className={cn(
                 "absolute top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-[3px]",
                 compact ? "h-4 w-4" : "h-6 w-6",
-                i <= current ? "border-ink bg-ink" : "border-line bg-paper-raised",
-                here && !done && "border-ink bg-marigold",
+                i <= current ? "border-sky bg-sky" : "border-line bg-paper-raised",
+                here && !done && "border-sky bg-marigold",
                 ended && i === current && "border-ink-muted bg-ink-muted",
               )}
               style={{ left: `${(i / (ROUTE_STOPS.length - 1)) * 100}%` }}
             >
-              {!compact && done && <Check size={12} strokeWidth={3} className="text-marigold" />}
+              {!compact && done && <Check size={12} strokeWidth={3} className="text-white" />}
               {!compact && ended && i === current && <X size={12} strokeWidth={3} className="text-white" />}
             </span>
           );
@@ -58,7 +58,7 @@ export function RouteTracker({
         {animate && (
           <span
             aria-hidden
-            className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-marigold shadow-[0_0_0_6px_rgba(242,183,5,0.25)] motion-safe:animate-travel motion-reduce:hidden"
+            className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-marigold shadow-[0_0_0_6px_rgba(255,92,57,0.22)] motion-safe:animate-travel motion-reduce:hidden"
             style={{ ["--travel-to" as string]: `${pct}%` }}
           />
         )}
