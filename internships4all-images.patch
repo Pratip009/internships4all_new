@@ -1,0 +1,1080 @@
+diff --git a/public/illustrations/contact.svg b/public/illustrations/contact.svg
+new file mode 100644
+index 0000000..58d4ddd
+--- /dev/null
++++ b/public/illustrations/contact.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#EEF2FF" /><circle cx="410" cy="60" r="100" fill="#B9C7FB" opacity="0.5"/><g transform="translate(0 0) rotate(0) scale(1)"><rect x="250" y="70" width="190" height="190" rx="20" fill="#FFFFFF" /><path d="M250 150L330 120L440 170V200L330 150L250 182Z" fill="#B9C7FB" opacity=".7"/><path d="M330 70H352L372 260H346Z" fill="#ECEEF4" /><rect x="268" y="88" width="44" height="24" rx="6" fill="#DDF2E7" /><rect x="386" y="212" width="40" height="32" rx="6" fill="#DDF2E7" /></g><g transform="translate(362 176) rotate(0) scale(0.95)"><path d="M0 0C-14 -22 -30 -34 -30 -54A30 30 0 1 1 30 -54C30 -34 14 -22 0 0Z" fill="#FF5C39" /><circle cx="0" cy="-54" r="12" fill="#FFFFFF" /></g><g transform="translate(150 190) rotate(0) scale(1.0)"><path d="M-90 -10L0 -72L90 -10V62H-90Z" fill="#B9C7FB" /><rect x="-66" y="-84" width="132" height="120" rx="8" fill="#FFFFFF" /><rect x="-46" y="-64" width="60" height="8" rx="4.0" fill="#1A47E5" /><rect x="-46" y="-47" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-30" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-13" width="52" height="8" rx="4.0" fill="#DCE0EA" /><path d="M-90 -10L0 46L90 -10V60A12 12 0 0 1 78 72H-78A12 12 0 0 1 -90 60Z" fill="#1A47E5" /><path d="M-88 66L-22 32L0 46L22 32L88 66C86 70 82 72 78 72H-78C-82 72 -86 70 -88 66Z" fill="#1236B8" /></g></svg>
+diff --git a/public/illustrations/cover-guide.svg b/public/illustrations/cover-guide.svg
+new file mode 100644
+index 0000000..ef5d285
+--- /dev/null
++++ b/public/illustrations/cover-guide.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#EEF2FF" /><circle cx="790" cy="150" r="110" fill="#FFC2B3" opacity="1"/><path d="M0 470C200 380 360 430 520 380S800 300 960 340V600H0Z" fill="#B8E3CC" /><g transform="translate(170 400) scale(1.45 1.45)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#D89A72" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#D89A72" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M0 530C240 450 460 520 640 460S860 430 960 440V600H0Z" fill="#17734A" /><path d="M330 500L450 450L560 440L670 370L790 300" fill="none" stroke="#0B1220" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><circle cx="330" cy="500" r="20.9" fill="#0B1220" stroke="#0B1220" stroke-width="7.7"/><circle cx="450" cy="450" r="20.9" fill="#0B1220" stroke="#0B1220" stroke-width="7.7"/><circle cx="560" cy="440" r="20.9" fill="#0B1220" stroke="#0B1220" stroke-width="7.7"/><circle cx="670" cy="370" r="20.9" fill="#FF5C39" stroke="#0B1220" stroke-width="7.7"/><circle cx="790" cy="300" r="20.9" fill="#FFFFFF" stroke="#0B1220" stroke-width="7.7"/><path d="M790 278V110" fill="none" stroke="#0B1220" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><path d="M794 108L900 142L794 178Z" fill="#FF5C39" /></svg>
+diff --git a/public/illustrations/cover-healthcare.svg b/public/illustrations/cover-healthcare.svg
+new file mode 100644
+index 0000000..ef3d3aa
+--- /dev/null
++++ b/public/illustrations/cover-healthcare.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#DDF2E7" /><circle cx="180" cy="120" r="180" fill="#B8E3CC" opacity="0.7"/><circle cx="840" cy="520" r="200" fill="#FFFFFF" opacity="0.6"/><g transform="translate(470 350) scale(2.2 2.2)"><circle cx="0" cy="-82" r="15" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#6B4028" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-15 23L0 48L15 23C6 32 -6 32 -15 23Z" fill="#6B4028" /><path d="M-24 27C-28 60 -14 74 0 74S28 60 24 27" fill="none" stroke="#0B1220" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 74V90" fill="none" stroke="#0B1220" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="95" r="7" fill="#FF5C39" /><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#6B4028" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(760 330) rotate(0) scale(1.7)"><rect x="-58" y="-62" width="116" height="146" rx="12" fill="#0B1220" opacity=".09"/><rect x="-58" y="-70" width="116" height="146" rx="12" fill="#1A47E5" /><rect x="-47" y="-56" width="94" height="122" rx="6" fill="#FFFFFF" /><rect x="-24" y="-82" width="48" height="22" rx="7" fill="#0B1220" /><path d="M-38 4H-20L-11 -20L4 28L14 -4L20 4H38" fill="none" stroke="#FF5C39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="-36" y="34" width="72" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-36" y="48" width="48" height="7" rx="3.5" fill="#DCE0EA" /></g><g transform="translate(180 330) rotate(-10) scale(1.9)"><path d="M-14 -50H14V36A14 14 0 0 1 -14 36Z" fill="#FFFFFF" stroke="#0B1220" stroke-width="5"/><path d="M-11 -8H11V36A11 11 0 0 1 -11 36Z" fill="#FF5C39" /><rect x="-20" y="-60" width="40" height="14" rx="5" fill="#0B1220" /></g><g transform="translate(270 340) rotate(8) scale(1.9)"><path d="M-14 -50H14V36A14 14 0 0 1 -14 36Z" fill="#FFFFFF" stroke="#0B1220" stroke-width="5"/><path d="M-11 -8H11V36A11 11 0 0 1 -11 36Z" fill="#17734A" /><rect x="-20" y="-60" width="40" height="14" rx="5" fill="#0B1220" /></g><rect x="649.3333333333334" y="58" width="21.333333333333332" height="64" rx="5.333333333333333" fill="#1A47E5" /><rect x="628" y="79.33333333333333" width="64" height="21.333333333333332" rx="5.333333333333333" fill="#1A47E5" /><rect x="122.0" y="106" width="16.0" height="48" rx="4.0" fill="#17734A" /><rect x="106" y="122.0" width="48" height="16.0" rx="4.0" fill="#17734A" /></svg>
+diff --git a/public/illustrations/cover-interview.svg b/public/illustrations/cover-interview.svg
+new file mode 100644
+index 0000000..9538c5f
+--- /dev/null
++++ b/public/illustrations/cover-interview.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#FFE7E0" /><circle cx="480" cy="290" r="290" fill="#FFC2B3" opacity="0.45"/><g transform="translate(480 130) rotate(0) scale(1.25)"><rect x="-70" y="-52" width="140" height="130" rx="14" fill="#0B1220" opacity=".09"/><rect x="-70" y="-60" width="140" height="130" rx="14" fill="#FFFFFF" /><path d="M-70 -28V-46A14 14 0 0 1 -56 -60H56A14 14 0 0 1 70 -46V-28Z" fill="#1A47E5" /><rect x="-42" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="33" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="-54" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="12" width="21" height="18" rx="5" fill="#FF5C39" /><rect x="33" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><path d="M10 21L14 25L21 16" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(480 416) rotate(0) scale(1.8)"><g transform="translate(-112 -60) scale(1.05 1.05)"><circle cx="-28" cy="-52" r="17" fill="#0B1220" /><circle cx="-12" cy="-68" r="18" fill="#0B1220" /><circle cx="12" cy="-68" r="18" fill="#0B1220" /><circle cx="28" cy="-52" r="17" fill="#0B1220" /><circle cx="-34" cy="-34" r="13" fill="#0B1220" /><circle cx="34" cy="-34" r="13" fill="#0B1220" /><circle cx="0" cy="-60" r="22" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-31 -34C-36 -84 36 -84 31 -34C26 -50 16 -55 0 -55S-26 -50 -31 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(112 -60) scale(1.05 1.05)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#2B3A5E" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#F2C4A2" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#F2C4A2" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 -4 -57C-18 -56 -28 -48 -32 -34Z" fill="#7A4A2B" /><g fill="none" stroke="#0B1220" stroke-width="2.6"><circle cx="-11" cy="-30" r="8.5"/><circle cx="11" cy="-30" r="8.5"/><path d="M-2.5 -30H2.5"/></g><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="-210" y="52" width="420" height="22" rx="8" fill="#0B1220" /><rect x="-190" y="74" width="16" height="90" rx="4" fill="#2B3A5E" /><rect x="174" y="74" width="16" height="90" rx="4" fill="#2B3A5E" /><path d="M-40 52L-30 14H34L26 52Z" fill="#FFFFFF" /><rect x="-20" y="24" width="42" height="6" rx="3.0" fill="#1A47E5" /><rect x="-22" y="36" width="42" height="6" rx="3.0" fill="#DCE0EA" /><path d="M78 52V28H104V52Z" fill="#FF5C39" /><path d="M104 33C116 33 116 46 104 46" fill="none" stroke="#FF5C39" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+diff --git a/public/illustrations/cover-offer.svg b/public/illustrations/cover-offer.svg
+new file mode 100644
+index 0000000..cc6dbe9
+--- /dev/null
++++ b/public/illustrations/cover-offer.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#FFE7E0" /><circle cx="480" cy="300" r="270" fill="#FFC2B3" opacity="0.45"/><g transform="translate(480 370) rotate(0) scale(2.5)"><path d="M-90 -10L0 -72L90 -10V62H-90Z" fill="#B9C7FB" /><rect x="-66" y="-84" width="132" height="120" rx="8" fill="#FFFFFF" /><rect x="-46" y="-64" width="60" height="8" rx="4.0" fill="#1A47E5" /><rect x="-46" y="-47" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-30" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-13" width="52" height="8" rx="4.0" fill="#DCE0EA" /><path d="M-90 -10L0 46L90 -10V60A12 12 0 0 1 78 72H-78A12 12 0 0 1 -90 60Z" fill="#1A47E5" /><path d="M-88 66L-22 32L0 46L22 32L88 66C86 70 82 72 78 72H-78C-82 72 -86 70 -88 66Z" fill="#1236B8" /></g><circle cx="690" cy="150" r="58" fill="#FF5C39" /><path d="M665.64 151.16L684.2 169.72L715.52 131.44" fill="none" stroke="#FFFFFF" stroke-width="13.9" stroke-linecap="round" stroke-linejoin="round" /><path d="M190.0 138.0L198.5 158.4L220.4 160.1L203.7 174.4L208.8 195.9L190.0 184.4L171.2 195.9L176.3 174.4L159.6 160.1L181.5 158.4Z" fill="#1A47E5" stroke="#1A47E5" stroke-width="2" stroke-linejoin="round"/><path d="M800.0 384.0L806.9 400.5L824.7 402.0L811.1 413.6L815.3 431.0L800.0 421.7L784.7 431.0L788.9 413.6L775.3 402.0L793.1 400.5Z" fill="#17734A" stroke="#17734A" stroke-width="2" stroke-linejoin="round"/><path d="M150.0 478.0L155.8 492.0L170.9 493.2L159.4 503.1L162.9 517.8L150.0 509.9L137.1 517.8L140.6 503.1L129.1 493.2L144.2 492.0Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><circle cx="150" cy="330" r="12" fill="#17734A" /><circle cx="840" cy="240" r="12" fill="#1A47E5" /><circle cx="330" cy="90" r="12" fill="#FF5C39" /></svg>
+diff --git a/public/illustrations/cover-resume.svg b/public/illustrations/cover-resume.svg
+new file mode 100644
+index 0000000..b4c8ad2
+--- /dev/null
++++ b/public/illustrations/cover-resume.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#EEF2FF" /><circle cx="800" cy="120" r="220" fill="#B9C7FB" opacity="0.5"/><circle cx="100" cy="560" r="200" fill="#FFFFFF" opacity="0.7"/><g transform="translate(620 310) rotate(0) scale(1.75)"><g transform="translate(0 0) rotate(9) scale(1)"><rect x="-80" y="-100" width="160" height="216" rx="12" fill="#0B1220" opacity=".09"/><rect x="-80" y="-108" width="160" height="216" rx="12" fill="#FFFFFF" /><rect x="-66" y="-92" width="40" height="40" rx="8" fill="#FFE7E0" /><rect x="-16" y="-86" width="68" height="9" rx="4.5" fill="#0B1220" /><rect x="-16" y="-68" width="44" height="9" rx="4.5" fill="#DCE0EA" /><rect x="-60" y="-34" width="42" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="-16" width="120" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="-1" width="104" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="14" width="114" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="36" width="52" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="54" width="116" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="69" width="88" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="84" width="106" height="7" rx="3.5" fill="#DCE0EA" /></g></g><g transform="translate(390 300) rotate(-5) scale(2.05)"><rect x="-80" y="-100" width="160" height="216" rx="12" fill="#0B1220" opacity=".09"/><rect x="-80" y="-108" width="160" height="216" rx="12" fill="#FFFFFF" /><clipPath id="a1"><circle cx="-46" cy="-72" r="20"/></clipPath><circle cx="-46" cy="-72" r="20" fill="#FFE7E0" /><g clip-path="url(#a1)"><g transform="translate(-46 -63.6) scale(0.3225806451612903 0.3225806451612903)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="-16" y="-86" width="68" height="9" rx="4.5" fill="#0B1220" /><rect x="-16" y="-68" width="44" height="9" rx="4.5" fill="#DCE0EA" /><rect x="-60" y="-34" width="42" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="-16" width="120" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="-1" width="104" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="14" width="114" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="36" width="52" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="54" width="116" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="69" width="88" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="84" width="106" height="7" rx="3.5" fill="#DCE0EA" /></g><g transform="translate(600 470) rotate(-38) scale(2.2)"><rect x="-62" y="-8" width="100" height="16" rx="4" fill="#FF5C39" /><path d="M-62 -8L-84 0L-62 8Z" fill="#FFC2B3" /><path d="M-76 -3L-84 0L-76 3Z" fill="#0B1220" /><rect x="38" y="-8" width="14" height="16" rx="4" fill="#0B1220" /></g><circle cx="560" cy="110" r="40" fill="#17734A" /><path d="M543.2 110.8L556.0 123.6L577.6 97.2" fill="none" stroke="#FFFFFF" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/cover-search.svg b/public/illustrations/cover-search.svg
+new file mode 100644
+index 0000000..5b5883c
+--- /dev/null
++++ b/public/illustrations/cover-search.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600"><rect x="0" y="0" width="960" height="600" rx="0" fill="#EEF2FF" /><circle cx="140" cy="500" r="190" fill="#FFFFFF" opacity="0.6"/><circle cx="850" cy="110" r="170" fill="#B9C7FB" opacity="0.5"/><rect x="170" y="98" width="520" height="122" rx="22" fill="#0B1220" opacity=".09"/><rect x="170" y="90" width="520" height="122" rx="22" fill="#FFFFFF" /><rect x="194" y="114" width="74" height="74" rx="16" fill="#1A47E5" /><rect x="292" y="124" width="210" height="13" rx="6.5" fill="#0B1220" /><rect x="292" y="156" width="150" height="13" rx="6.5" fill="#DCE0EA" /><rect x="570" y="134" width="92" height="30" rx="15" fill="#DDF2E7" /><rect x="588" y="145" width="56" height="8" rx="4.0" fill="#17734A" /><rect x="170" y="244" width="520" height="122" rx="22" fill="#0B1220" opacity=".09"/><rect x="170" y="236" width="520" height="122" rx="22" fill="#FFFFFF" /><rect x="194" y="260" width="74" height="74" rx="16" fill="#FF5C39" /><rect x="292" y="270" width="210" height="13" rx="6.5" fill="#0B1220" /><rect x="292" y="302" width="150" height="13" rx="6.5" fill="#DCE0EA" /><rect x="570" y="280" width="92" height="30" rx="15" fill="#DDF2E7" /><rect x="588" y="291" width="56" height="8" rx="4.0" fill="#17734A" /><rect x="170" y="390" width="520" height="122" rx="22" fill="#0B1220" opacity=".09"/><rect x="170" y="382" width="520" height="122" rx="22" fill="#FFFFFF" /><rect x="194" y="406" width="74" height="74" rx="16" fill="#17734A" /><rect x="292" y="416" width="210" height="13" rx="6.5" fill="#0B1220" /><rect x="292" y="448" width="150" height="13" rx="6.5" fill="#DCE0EA" /><rect x="570" y="426" width="92" height="30" rx="15" fill="#DDF2E7" /><rect x="588" y="437" width="56" height="8" rx="4.0" fill="#17734A" /><g transform="translate(690 350) rotate(0) scale(2.0)"><path d="M34 34L66 66" fill="none" stroke="#0B1220" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="0" r="48" fill="#FFFFFFCC" stroke="#0B1220" stroke-width="11"/><path d="M-26 -8A27 27 0 0 1 -6 -27" fill="none" stroke="#B9C7FB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+diff --git a/public/illustrations/desk.svg b/public/illustrations/desk.svg
+new file mode 100644
+index 0000000..fefd54a
+--- /dev/null
++++ b/public/illustrations/desk.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340"><circle cx="290" cy="160" r="150" fill="#2B3A5E" opacity="0.6"/><g transform="translate(92 96) rotate(0) scale(0.7)"><rect x="-70" y="-52" width="140" height="130" rx="14" fill="#0B1220" opacity=".09"/><rect x="-70" y="-60" width="140" height="130" rx="14" fill="#FFFFFF" /><path d="M-70 -28V-46A14 14 0 0 1 -56 -60H56A14 14 0 0 1 70 -46V-28Z" fill="#1A47E5" /><rect x="-42" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="33" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="-54" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="12" width="21" height="18" rx="5" fill="#FF5C39" /><rect x="33" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><path d="M10 21L14 25L21 16" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="400" y="40" width="124" height="62" rx="18" fill="#FF5C39" /><path d="M420 98H448L414 122Z" fill="#FF5C39" /><rect x="420" y="60" width="84" height="8" rx="4.0" fill="#FFFFFF" /><rect x="420" y="77" width="54" height="8" rx="4.0" fill="#FFFFFF" /><g transform="translate(280 190) scale(1.28 1.28)"><circle cx="-28" cy="-52" r="17" fill="#24160F" /><circle cx="-12" cy="-68" r="18" fill="#24160F" /><circle cx="12" cy="-68" r="18" fill="#24160F" /><circle cx="28" cy="-52" r="17" fill="#24160F" /><circle cx="-34" cy="-34" r="13" fill="#24160F" /><circle cx="34" cy="-34" r="13" fill="#24160F" /><circle cx="0" cy="-60" r="22" fill="#24160F" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#5B78EE" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-31 -34C-36 -84 36 -84 31 -34C26 -50 16 -55 0 -55S-26 -50 -31 -34Z" fill="#24160F" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(280 304) rotate(0) scale(1.0)"><rect x="-92" y="-120" width="184" height="118" rx="10" fill="#B9C7FB" /><circle cx="0" cy="-60" r="12" fill="#FFFFFF" /><path d="M-116 -2H116L108 12H-108Z" fill="#2B3A5E" /><rect x="-22" y="-2" width="44" height="5" rx="2.5" fill="#B9C7FB" /></g><rect x="20" y="312" width="520" height="14" rx="7" fill="#FFFFFF" /><g transform="translate(470 284) rotate(0) scale(0.72)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g><path d="M96 312V276H134V312Z" fill="#FFFFFF" /><path d="M134 283C152 283 152 303 134 303" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/empty-alerts.svg b/public/illustrations/empty-alerts.svg
+new file mode 100644
+index 0000000..c2e4837
+--- /dev/null
++++ b/public/illustrations/empty-alerts.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><g transform="translate(120 88) rotate(0) scale(0.98)"><path d="M-34 22C-24 12 -26 -4 -24 -18C-22 -40 -10 -48 0 -48S22 -40 24 -18C26 -4 24 12 34 22Z" fill="#FF5C39" /><rect x="-40" y="18" width="80" height="11" rx="5.5" fill="#0B1220" /><path d="M-10 32A10 10 0 0 0 10 32Z" fill="#0B1220" /><circle cx="0" cy="-50" r="6" fill="#FF5C39" /></g><circle cx="152" cy="46" r="14" fill="#1A47E5" /><path d="M178 70C186 82 186 96 180 108M62 70C54 82 54 96 60 108" fill="none" stroke="#B9C7FB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/empty-applications.svg b/public/illustrations/empty-applications.svg
+new file mode 100644
+index 0000000..4630727
+--- /dev/null
++++ b/public/illustrations/empty-applications.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><g transform="translate(108 80) rotate(0) scale(0.56)"><g transform="translate(0 0) rotate(-6) scale(1)"><rect x="-80" y="-100" width="160" height="216" rx="12" fill="#0B1220" opacity=".09"/><rect x="-80" y="-108" width="160" height="216" rx="12" fill="#FFFFFF" /><clipPath id="a1"><circle cx="-46" cy="-72" r="20"/></clipPath><circle cx="-46" cy="-72" r="20" fill="#FFE7E0" /><g clip-path="url(#a1)"><g transform="translate(-46 -63.6) scale(0.3225806451612903 0.3225806451612903)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="-16" y="-86" width="68" height="9" rx="4.5" fill="#0B1220" /><rect x="-16" y="-68" width="44" height="9" rx="4.5" fill="#DCE0EA" /><rect x="-60" y="-34" width="42" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="-16" width="120" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="-1" width="104" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="14" width="114" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="36" width="52" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="54" width="116" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="69" width="88" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="84" width="106" height="7" rx="3.5" fill="#DCE0EA" /></g></g><g transform="translate(172 100) rotate(0) scale(1)"><path d="M-34 4L36 -26L10 32L0 12Z" fill="#1A47E5" /><path d="M0 12L36 -26L-12 6Z" fill="#1236B8" /></g></svg>
+diff --git a/public/illustrations/empty-company.svg b/public/illustrations/empty-company.svg
+new file mode 100644
+index 0000000..054b9f4
+--- /dev/null
++++ b/public/illustrations/empty-company.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><g transform="translate(120 134) rotate(0) scale(0.68)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFFFFF" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#0B1220" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#1A47E5" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#1A47E5" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#1A47E5" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-3.6666666666666665" y="-154" width="7.333333333333333" height="22" rx="1.8333333333333333" fill="#1A47E5" /><rect x="-11" y="-146.66666666666666" width="22" height="7.333333333333333" rx="1.8333333333333333" fill="#1A47E5" /></g></svg>
+diff --git a/public/illustrations/empty-guides.svg b/public/illustrations/empty-guides.svg
+new file mode 100644
+index 0000000..4a2b163
+--- /dev/null
++++ b/public/illustrations/empty-guides.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><path d="M120 52C100 38 72 38 52 44V122C72 116 100 116 120 130C140 116 168 116 188 122V44C168 38 140 38 120 52Z" fill="#FFFFFF" stroke="#0B1220" stroke-width="5" stroke-linejoin="round"/><path d="M120 52V128" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="66" y="62" width="38" height="6" rx="3.0" fill="#1A47E5" /><rect x="66" y="77" width="38" height="6" rx="3.0" fill="#DCE0EA" /><rect x="66" y="92" width="26" height="6" rx="3.0" fill="#DCE0EA" /><rect x="136" y="62" width="38" height="6" rx="3.0" fill="#FF5C39" /><rect x="136" y="77" width="38" height="6" rx="3.0" fill="#DCE0EA" /><rect x="136" y="92" width="26" height="6" rx="3.0" fill="#DCE0EA" /><path d="M156 34H172V66L164 59L156 66Z" fill="#FF5C39" /></svg>
+diff --git a/public/illustrations/empty-interviews.svg b/public/illustrations/empty-interviews.svg
+new file mode 100644
+index 0000000..df1dad8
+--- /dev/null
++++ b/public/illustrations/empty-interviews.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><g transform="translate(120 86) rotate(0) scale(0.78)"><rect x="-70" y="-52" width="140" height="130" rx="14" fill="#0B1220" opacity=".09"/><rect x="-70" y="-60" width="140" height="130" rx="14" fill="#FFFFFF" /><path d="M-70 -28V-46A14 14 0 0 1 -56 -60H56A14 14 0 0 1 70 -46V-28Z" fill="#1A47E5" /><rect x="-42" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="33" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="-54" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="12" width="21" height="18" rx="5" fill="#FF5C39" /><rect x="33" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><path d="M10 21L14 25L21 16" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></g><circle cx="176" cy="40" r="14" fill="#17734A" /><path d="M170.12 40.28L174.6 44.76L182.16 35.519999999999996" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/empty-listings.svg b/public/illustrations/empty-listings.svg
+new file mode 100644
+index 0000000..c604f93
+--- /dev/null
++++ b/public/illustrations/empty-listings.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><rect x="76" y="26" width="96" height="24" rx="10" fill="#FFFFFF" stroke="#DCE0EA" stroke-width="2"/><rect x="56" y="48" width="136" height="86" rx="12" fill="#0B1220" opacity=".09"/><rect x="56" y="40" width="136" height="86" rx="12" fill="#FFFFFF" /><rect x="70" y="54" width="30" height="30" rx="8" fill="#FF5C39" /><rect x="110" y="58" width="62" height="7" rx="3.5" fill="#0B1220" /><rect x="110" y="73" width="42" height="7" rx="3.5" fill="#DCE0EA" /><rect x="70" y="98" width="40" height="14" rx="7" fill="#DDF2E7" /><rect x="116" y="98" width="32" height="14" rx="7" fill="#EEF2FF" /><circle cx="192" cy="42" r="13" fill="#1A47E5" /><path d="M186.54 42.26L190.7 46.42L197.72 37.84" fill="none" stroke="#FFFFFF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/empty-people.svg b/public/illustrations/empty-people.svg
+new file mode 100644
+index 0000000..2f1e463
+--- /dev/null
++++ b/public/illustrations/empty-people.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><clipPath id="a1"><circle cx="74" cy="84" r="28"/></clipPath><circle cx="74" cy="84" r="28" fill="#EEF2FF" /><g clip-path="url(#a1)"><g transform="translate(74 95.76) scale(0.45161290322580644 0.45161290322580644)"><path d="M-40 -34C-42 -84 42 -84 40 -34L43 26C30 38 -30 38 -43 26Z" fill="#7A4A2B" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#17734A" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#F2C4A2" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#F2C4A2" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#7A4A2B" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><clipPath id="a2"><circle cx="166" cy="84" r="28"/></clipPath><circle cx="166" cy="84" r="28" fill="#DDF2E7" /><g clip-path="url(#a2)"><g transform="translate(166 95.76) scale(0.45161290322580644 0.45161290322580644)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#2B3A5E" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#6B4028" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#6B4028" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><circle cx="120" cy="78" r="41" fill="#F5F6FA" /><clipPath id="a3"><circle cx="120" cy="78" r="37"/></clipPath><circle cx="120" cy="78" r="37" fill="#FFE7E0" /><g clip-path="url(#a3)"><g transform="translate(120 93.53999999999999) scale(0.5967741935483871 0.5967741935483871)"><circle cx="-28" cy="-52" r="17" fill="#0B1220" /><circle cx="-12" cy="-68" r="18" fill="#0B1220" /><circle cx="12" cy="-68" r="18" fill="#0B1220" /><circle cx="28" cy="-52" r="17" fill="#0B1220" /><circle cx="-34" cy="-34" r="13" fill="#0B1220" /><circle cx="34" cy="-34" r="13" fill="#0B1220" /><circle cx="0" cy="-60" r="22" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-31 -34C-36 -84 36 -84 31 -34C26 -50 16 -55 0 -55S-26 -50 -31 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g></svg>
+diff --git a/public/illustrations/empty-saved.svg b/public/illustrations/empty-saved.svg
+new file mode 100644
+index 0000000..f7fe372
+--- /dev/null
++++ b/public/illustrations/empty-saved.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><rect x="58" y="44" width="124" height="92" rx="12" fill="#0B1220" opacity=".09"/><rect x="58" y="36" width="124" height="92" rx="12" fill="#FFFFFF" /><rect x="72" y="54" width="56" height="7" rx="3.5" fill="#0B1220" /><rect x="72" y="71" width="78" height="7" rx="3.5" fill="#DCE0EA" /><rect x="72" y="88" width="62" height="7" rx="3.5" fill="#DCE0EA" /><path d="M146 26H180V90L163 76L146 90Z" fill="#FF5C39" /></svg>
+diff --git a/public/illustrations/empty-search.svg b/public/illustrations/empty-search.svg
+new file mode 100644
+index 0000000..c236f32
+--- /dev/null
++++ b/public/illustrations/empty-search.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160"><circle cx="120" cy="82" r="72" fill="#ECEEF4" /><rect x="52" y="42" width="116" height="84" rx="12" fill="#0B1220" opacity=".09"/><rect x="52" y="34" width="116" height="84" rx="12" fill="#FFFFFF" /><rect x="64" y="46" width="26" height="26" rx="7" fill="#1A47E5" /><rect x="98" y="50" width="56" height="7" rx="3.5" fill="#0B1220" /><rect x="98" y="64" width="38" height="7" rx="3.5" fill="#DCE0EA" /><rect x="64" y="86" width="92" height="6" rx="3.0" fill="#DCE0EA" /><rect x="64" y="99" width="68" height="6" rx="3.0" fill="#DCE0EA" /><g transform="translate(160 96) rotate(0) scale(0.6)"><path d="M34 34L66 66" fill="none" stroke="#0B1220" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="0" r="48" fill="#FFFFFFD9" stroke="#0B1220" stroke-width="11"/><path d="M-26 -8A27 27 0 0 1 -6 -27" fill="none" stroke="#B9C7FB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+diff --git a/public/illustrations/fields.svg b/public/illustrations/fields.svg
+new file mode 100644
+index 0000000..f0fc195
+--- /dev/null
++++ b/public/illustrations/fields.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 362" width="554" height="362"><g transform="translate(0 0) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#EEF2FF" /><g transform="translate(88 92) rotate(0) scale(1.15)"><path d="M-34 -46H-42V-14A26 26 0 0 0 10 -14V-46H2" fill="none" stroke="#0B1220" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-16 12V30A24 24 0 0 0 36 30V14" fill="none" stroke="#0B1220" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="36" cy="4" r="14" fill="#FF5C39" /><circle cx="36" cy="4" r="5.5" fill="#FFFFFF" /></g></g><g transform="translate(192 0) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#FF5C39" /><g transform="translate(66 88) rotate(-12) scale(0.95)"><path d="M-14 -50H14V36A14 14 0 0 1 -14 36Z" fill="#FFFFFF" stroke="#0B1220" stroke-width="5"/><path d="M-11 -8H11V36A11 11 0 0 1 -11 36Z" fill="#FF5C39" /><rect x="-20" y="-60" width="40" height="14" rx="5" fill="#0B1220" /></g><g transform="translate(112 88) rotate(12) scale(0.95)"><path d="M-14 -50H14V36A14 14 0 0 1 -14 36Z" fill="#FFFFFF" stroke="#0B1220" stroke-width="5"/><path d="M-11 -8H11V36A11 11 0 0 1 -11 36Z" fill="#1A47E5" /><rect x="-20" y="-60" width="40" height="14" rx="5" fill="#0B1220" /></g></g><g transform="translate(384 0) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#0B1220" /><g transform="translate(85 122) rotate(0) scale(0.66)"><rect x="-92" y="-120" width="184" height="118" rx="10" fill="#2B3A5E" /><rect x="-83" y="-111" width="166" height="100" rx="4" fill="#FFFFFF" /><rect x="-68" y="-94" width="40" height="8" rx="4.0" fill="#1A47E5" /><rect x="-54" y="-77" width="74" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-54" y="-60" width="46" height="8" rx="4.0" fill="#FF5C39" /><rect x="-54" y="-43" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-68" y="-27" width="30" height="8" rx="4.0" fill="#1A47E5" /><path d="M-116 -2H116L108 12H-108Z" fill="#2B3A5E" /><rect x="-22" y="-2" width="44" height="5" rx="2.5" fill="#B9C7FB" /></g></g><g transform="translate(0 192) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#DDF2E7" /><rect x="34" y="100" width="20" height="36" rx="6" fill="#17734A" /><rect x="62" y="80" width="20" height="56" rx="6" fill="#17734A" /><rect x="90" y="64" width="20" height="72" rx="6" fill="#17734A" /><rect x="118" y="36" width="20" height="100" rx="6" fill="#FF5C39" /><path d="M30 140H142" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(192 192) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#B9C7FB" /><g transform="translate(85 88) rotate(0) scale(0.86)"><rect x="-58" y="-62" width="116" height="146" rx="12" fill="#0B1220" opacity=".09"/><rect x="-58" y="-70" width="116" height="146" rx="12" fill="#1A47E5" /><rect x="-47" y="-56" width="94" height="122" rx="6" fill="#FFFFFF" /><rect x="-24" y="-82" width="48" height="22" rx="7" fill="#0B1220" /><path d="M-38 4H-20L-11 -20L4 28L14 -4L20 4H38" fill="none" stroke="#FF5C39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="-36" y="34" width="72" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-36" y="48" width="48" height="7" rx="3.5" fill="#DCE0EA" /></g></g><g transform="translate(384 192) rotate(0) scale(1)"><rect x="0" y="0" width="170" height="170" rx="26" fill="#FFE7E0" /><g transform="translate(85 88) rotate(0) scale(1.05)"><path d="M-46 -14H-18L34 -44V44L-18 14H-46Z" fill="#FF5C39" /><rect x="28" y="-50" width="12" height="100" rx="6" fill="#0B1220" /><path d="M-34 14H-12L-4 46H-26Z" fill="#0B1220" /><path d="M52 -20L66 -28M54 0H70M52 20L66 28" fill="none" stroke="#0B1220" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g></svg>
+diff --git a/public/illustrations/grant.svg b/public/illustrations/grant.svg
+new file mode 100644
+index 0000000..10cb9e3
+--- /dev/null
++++ b/public/illustrations/grant.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#DDF2E7" /><circle cx="80" cy="60" r="90" fill="#FFFFFF" opacity="0.6"/><rect x="120" y="42" width="190" height="250" rx="16" fill="#0B1220" opacity=".09"/><rect x="120" y="34" width="190" height="250" rx="16" fill="#FFFFFF" /><rect x="144" y="58" width="142" height="30" rx="8" fill="#EEF2FF" /><rect x="158" y="69" width="88" height="8" rx="4.0" fill="#1A47E5" /><rect x="144" y="110" width="142" height="8" rx="4.0" fill="#DCE0EA" /><rect x="144" y="130" width="118" height="8" rx="4.0" fill="#DCE0EA" /><rect x="144" y="150" width="132" height="8" rx="4.0" fill="#DCE0EA" /><rect x="144" y="170" width="96" height="8" rx="4.0" fill="#DCE0EA" /><circle cx="176" cy="232" r="24" fill="#DDF2E7" /><circle cx="176" cy="232" r="17" fill="#17734A" /><path d="M168.86 232.34L174.3 237.78L183.48 226.56" fill="none" stroke="#FFFFFF" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M222 244C234 226 240 250 252 236S270 240 280 234" fill="none" stroke="#0B1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="362" cy="262" rx="48" ry="17" fill="#E34C2B"/><ellipse cx="362" cy="242" rx="48" ry="17" fill="#FF5C39"/><ellipse cx="362" cy="222" rx="48" ry="17" fill="#E34C2B"/><ellipse cx="362" cy="202" rx="48" ry="17" fill="#FF5C39"/><ellipse cx="362" cy="182" rx="48" ry="17" fill="#E34C2B"/><circle cx="362" cy="136" r="34" fill="#FF5C39" /><circle cx="362" cy="136" r="25.84" fill="none" stroke="#FFFFFF" stroke-width="2.7" opacity=".7"/><path d="M370.16 128.52C365.4 121.72 351.8 124.44 353.16 131.92C355.2 138.72 370.84 134.64 371.18 142.12C370.84 148.92 357.24 150.28 352.82 143.48M362 119.0V153.68" fill="none" stroke="#FFFFFF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/hire-company.svg b/public/illustrations/hire-company.svg
+new file mode 100644
+index 0000000..750fa55
+--- /dev/null
++++ b/public/illustrations/hire-company.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#EEF2FF" /><circle cx="400" cy="70" r="90" fill="#B9C7FB" opacity="0.5"/><rect x="0" y="262" width="480" height="58" rx="0" fill="#B9C7FB" opacity=".5"/><g transform="translate(226 264) rotate(0) scale(1.28)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFFFFF" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#0B1220" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#1A47E5" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#1A47E5" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#1A47E5" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-4.0" y="-155" width="8.0" height="24" rx="2.0" fill="#1A47E5" /><rect x="-12" y="-147.0" width="24" height="8.0" rx="2.0" fill="#1A47E5" /></g><g transform="translate(376 226) rotate(0) scale(0.85)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g><circle cx="362" cy="96" r="34" fill="#1A47E5" /><path d="M347 96L358 108L378 84" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/hire-cta.svg b/public/illustrations/hire-cta.svg
+new file mode 100644
+index 0000000..66853bb
+--- /dev/null
++++ b/public/illustrations/hire-cta.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300"><circle cx="240" cy="160" r="140" fill="#2B3A5E" opacity="0.7"/><g transform="translate(118 166) rotate(-8) scale(0.92)"><rect x="-62" y="-78" width="124" height="172" rx="16" fill="#0B1220" opacity=".09"/><rect x="-62" y="-86" width="124" height="172" rx="16" fill="#FFFFFF" /><clipPath id="a1"><circle cx="0" cy="-36" r="31"/></clipPath><circle cx="0" cy="-36" r="31" fill="#EEF2FF" /><g clip-path="url(#a1)"><g transform="translate(0 -22.98) scale(0.5 0.5)"><path d="M-40 -34C-42 -84 42 -84 40 -34L43 26C30 38 -30 38 -43 26Z" fill="#7A4A2B" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#17734A" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#F2C4A2" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#F2C4A2" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#7A4A2B" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="-32" y="10" width="64" height="9" rx="4.5" fill="#0B1220" /><rect x="-24" y="27" width="48" height="7" rx="3.5" fill="#DCE0EA" /><path d="M-26.0 48.0L-23.6 53.7L-17.4 54.2L-22.1 58.3L-20.7 64.3L-26.0 61.0L-31.3 64.3L-29.9 58.3L-34.6 54.2L-28.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M0.0 48.0L2.4 53.7L8.6 54.2L3.9 58.3L5.3 64.3L0.0 61.0L-5.3 64.3L-3.9 58.3L-8.6 54.2L-2.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M26.0 48.0L28.4 53.7L34.6 54.2L29.9 58.3L31.3 64.3L26.0 61.0L20.7 64.3L22.1 58.3L17.4 54.2L23.6 53.7Z" fill="#DCE0EA" stroke="#DCE0EA" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(362 166) rotate(8) scale(0.92)"><rect x="-62" y="-78" width="124" height="172" rx="16" fill="#0B1220" opacity=".09"/><rect x="-62" y="-86" width="124" height="172" rx="16" fill="#FFFFFF" /><clipPath id="a2"><circle cx="0" cy="-36" r="31"/></clipPath><circle cx="0" cy="-36" r="31" fill="#DDF2E7" /><g clip-path="url(#a2)"><g transform="translate(0 -22.98) scale(0.5 0.5)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#6B4028" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#6B4028" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="-32" y="10" width="64" height="9" rx="4.5" fill="#0B1220" /><rect x="-24" y="27" width="48" height="7" rx="3.5" fill="#DCE0EA" /><path d="M-26.0 48.0L-23.6 53.7L-17.4 54.2L-22.1 58.3L-20.7 64.3L-26.0 61.0L-31.3 64.3L-29.9 58.3L-34.6 54.2L-28.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M0.0 48.0L2.4 53.7L8.6 54.2L3.9 58.3L5.3 64.3L0.0 61.0L-5.3 64.3L-3.9 58.3L-8.6 54.2L-2.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M26.0 48.0L28.4 53.7L34.6 54.2L29.9 58.3L31.3 64.3L26.0 61.0L20.7 64.3L22.1 58.3L17.4 54.2L23.6 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(240 150) rotate(0) scale(1.1)"><rect x="-62" y="-78" width="124" height="172" rx="16" fill="#0B1220" opacity=".09"/><rect x="-62" y="-86" width="124" height="172" rx="16" fill="#FFFFFF" /><clipPath id="a3"><circle cx="0" cy="-36" r="31"/></clipPath><circle cx="0" cy="-36" r="31" fill="#FFE7E0" /><g clip-path="url(#a3)"><g transform="translate(0 -22.98) scale(0.5 0.5)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#FF5C39" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#D89A72" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#D89A72" /><path d="M-37 -30C-40 -84 40 -84 37 -30C38 -4 44 20 34 38C16 50 -16 50 -34 38C-44 20 -38 -4 -37 -30ZM-24 -34C-24 -8 -10 2 0 2S24 -8 24 -34C22 -58 -22 -58 -24 -34Z" fill="#1A47E5" fill-rule="evenodd"/><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="-32" y="10" width="64" height="9" rx="4.5" fill="#0B1220" /><rect x="-24" y="27" width="48" height="7" rx="3.5" fill="#DCE0EA" /><path d="M-26.0 48.0L-23.6 53.7L-17.4 54.2L-22.1 58.3L-20.7 64.3L-26.0 61.0L-31.3 64.3L-29.9 58.3L-34.6 54.2L-28.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M0.0 48.0L2.4 53.7L8.6 54.2L3.9 58.3L5.3 64.3L0.0 61.0L-5.3 64.3L-3.9 58.3L-8.6 54.2L-2.4 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M26.0 48.0L28.4 53.7L34.6 54.2L29.9 58.3L31.3 64.3L26.0 61.0L20.7 64.3L22.1 58.3L17.4 54.2L23.6 53.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/></g><circle cx="306" cy="58" r="20" fill="#FF5C39" /><path d="M297.6 58.4L304.0 64.8L314.8 51.6" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/hire-interview.svg b/public/illustrations/hire-interview.svg
+new file mode 100644
+index 0000000..555d483
+--- /dev/null
++++ b/public/illustrations/hire-interview.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#EEF2FF" /><circle cx="240" cy="150" r="150" fill="#B9C7FB" opacity="0.4"/><g transform="translate(240 78) rotate(0) scale(0.72)"><rect x="-70" y="-52" width="140" height="130" rx="14" fill="#0B1220" opacity=".09"/><rect x="-70" y="-60" width="140" height="130" rx="14" fill="#FFFFFF" /><path d="M-70 -28V-46A14 14 0 0 1 -56 -60H56A14 14 0 0 1 70 -46V-28Z" fill="#1A47E5" /><rect x="-42" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="33" y="-72" width="9" height="24" rx="4.5" fill="#0B1220" /><rect x="-54" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="-14" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="12" width="21" height="18" rx="5" fill="#FF5C39" /><rect x="33" y="12" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-54" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="-25" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="4" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><rect x="33" y="38" width="21" height="18" rx="5" fill="#ECEEF4" /><path d="M10 21L14 25L21 16" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(240 216) rotate(0) scale(0.92)"><g transform="translate(-112 -60) scale(1.05 1.05)"><circle cx="-28" cy="-52" r="17" fill="#0B1220" /><circle cx="-12" cy="-68" r="18" fill="#0B1220" /><circle cx="12" cy="-68" r="18" fill="#0B1220" /><circle cx="28" cy="-52" r="17" fill="#0B1220" /><circle cx="-34" cy="-34" r="13" fill="#0B1220" /><circle cx="34" cy="-34" r="13" fill="#0B1220" /><circle cx="0" cy="-60" r="22" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-31 -34C-36 -84 36 -84 31 -34C26 -50 16 -55 0 -55S-26 -50 -31 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(112 -60) scale(1.05 1.05)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#2B3A5E" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#F2C4A2" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#F2C4A2" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 -4 -57C-18 -56 -28 -48 -32 -34Z" fill="#7A4A2B" /><g fill="none" stroke="#0B1220" stroke-width="2.6"><circle cx="-11" cy="-30" r="8.5"/><circle cx="11" cy="-30" r="8.5"/><path d="M-2.5 -30H2.5"/></g><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="-210" y="52" width="420" height="22" rx="8" fill="#0B1220" /><rect x="-190" y="74" width="16" height="90" rx="4" fill="#2B3A5E" /><rect x="174" y="74" width="16" height="90" rx="4" fill="#2B3A5E" /><path d="M-40 52L-30 14H34L26 52Z" fill="#FFFFFF" /><rect x="-20" y="24" width="42" height="6" rx="3.0" fill="#1A47E5" /><rect x="-22" y="36" width="42" height="6" rx="3.0" fill="#DCE0EA" /><path d="M78 52V28H104V52Z" fill="#FF5C39" /><path d="M104 33C116 33 116 46 104 46" fill="none" stroke="#FF5C39" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+diff --git a/public/illustrations/hire-post.svg b/public/illustrations/hire-post.svg
+new file mode 100644
+index 0000000..fc5ebdf
+--- /dev/null
++++ b/public/illustrations/hire-post.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#FFE7E0" /><circle cx="60" cy="60" r="90" fill="#FFC2B3" opacity="0.6"/><rect x="70" y="48" width="256" height="240" rx="20" fill="#0B1220" opacity=".09"/><rect x="70" y="40" width="256" height="240" rx="20" fill="#FFFFFF" /><rect x="94" y="64" width="48" height="48" rx="12" fill="#1A47E5" /><g transform="translate(118 96) rotate(0) scale(0.17)"><rect x="-92" y="-120" width="184" height="118" rx="10" fill="#FFFFFF" /><rect x="-83" y="-111" width="166" height="100" rx="4" fill="#FFFFFF" /><path d="M-116 -2H116L108 12H-108Z" fill="#2B3A5E" /><rect x="-22" y="-2" width="44" height="5" rx="2.5" fill="#B9C7FB" /></g><rect x="156" y="72" width="128" height="10" rx="5.0" fill="#0B1220" /><rect x="156" y="94" width="84" height="10" rx="5.0" fill="#DCE0EA" /><rect x="94" y="134" width="206" height="8" rx="4.0" fill="#DCE0EA" /><rect x="94" y="153" width="176" height="8" rx="4.0" fill="#DCE0EA" /><rect x="94" y="172" width="194" height="8" rx="4.0" fill="#DCE0EA" /><rect x="94" y="204" width="112" height="30" rx="15" fill="#DDF2E7" /><rect x="112" y="215" width="76" height="8" rx="4.0" fill="#17734A" /><rect x="94" y="248" width="60" height="14" rx="7" fill="#ECEEF4" /><rect x="162" y="248" width="44" height="14" rx="7" fill="#ECEEF4" /><circle cx="306" cy="214" r="36" fill="#FF5C39" /><circle cx="306" cy="214" r="27.36" fill="none" stroke="#FFFFFF" stroke-width="2.9" opacity=".7"/><path d="M314.64 206.08C309.6 198.88 295.2 201.76 296.64 209.68C298.8 216.88 315.36 212.56 315.72 220.48C315.36 227.68 300.96 229.12 296.28 221.92M306 196.0V232.72" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(380 122) rotate(0) scale(1.0)"><path d="M-34 22C-24 12 -26 -4 -24 -18C-22 -40 -10 -48 0 -48S22 -40 24 -18C26 -4 24 12 34 22Z" fill="#FF5C39" /><rect x="-40" y="18" width="80" height="11" rx="5.5" fill="#0B1220" /><path d="M-10 32A10 10 0 0 0 10 32Z" fill="#0B1220" /><circle cx="0" cy="-50" r="6" fill="#FF5C39" /></g><path d="M430 82C442 98 444 116 438 134" fill="none" stroke="#FF5C39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M330 82C318 98 316 116 322 134" fill="none" stroke="#FF5C39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/hire-review.svg b/public/illustrations/hire-review.svg
+new file mode 100644
+index 0000000..e209f98
+--- /dev/null
++++ b/public/illustrations/hire-review.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#DDF2E7" /><circle cx="420" cy="280" r="100" fill="#FFFFFF" opacity="0.6"/><circle cx="60" cy="50" r="80" fill="#B8E3CC" opacity="0.6"/><rect x="34" y="92" width="124" height="172" rx="16" fill="#0B1220" opacity=".09"/><rect x="34" y="84" width="124" height="172" rx="16" fill="#FFFFFF" /><clipPath id="a1"><circle cx="96" cy="134" r="31"/></clipPath><circle cx="96" cy="134" r="31" fill="#EEF2FF" /><g clip-path="url(#a1)"><g transform="translate(96 147.02) scale(0.5 0.5)"><path d="M-40 -34C-42 -84 42 -84 40 -34L43 26C30 38 -30 38 -43 26Z" fill="#7A4A2B" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#17734A" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#F2C4A2" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#F2C4A2" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#7A4A2B" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="64" y="180" width="64" height="9" rx="4.5" fill="#0B1220" /><rect x="72" y="197" width="48" height="7" rx="3.5" fill="#DCE0EA" /><path d="M70.0 218.0L72.4 223.7L78.6 224.2L73.9 228.3L75.3 234.3L70.0 231.1L64.7 234.3L66.1 228.3L61.4 224.2L67.6 223.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M96.0 218.0L98.4 223.7L104.6 224.2L99.9 228.3L101.3 234.3L96.0 231.1L90.7 234.3L92.1 228.3L87.4 224.2L93.6 223.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M122.0 218.0L124.4 223.7L130.6 224.2L125.9 228.3L127.3 234.3L122.0 231.1L116.7 234.3L118.1 228.3L113.4 224.2L119.6 223.7Z" fill="#DCE0EA" stroke="#DCE0EA" stroke-width="2" stroke-linejoin="round"/><rect x="322" y="92" width="124" height="172" rx="16" fill="#0B1220" opacity=".09"/><rect x="322" y="84" width="124" height="172" rx="16" fill="#FFFFFF" /><clipPath id="a2"><circle cx="384" cy="134" r="31"/></clipPath><circle cx="384" cy="134" r="31" fill="#DDF2E7" /><g clip-path="url(#a2)"><g transform="translate(384 147.02) scale(0.5 0.5)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#2B3A5E" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#6B4028" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#6B4028" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="352" y="180" width="64" height="9" rx="4.5" fill="#0B1220" /><rect x="360" y="197" width="48" height="7" rx="3.5" fill="#DCE0EA" /><path d="M358.0 218.0L360.4 223.7L366.6 224.2L361.9 228.3L363.3 234.3L358.0 231.1L352.7 234.3L354.1 228.3L349.4 224.2L355.6 223.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M384.0 218.0L386.4 223.7L392.6 224.2L387.9 228.3L389.3 234.3L384.0 231.1L378.7 234.3L380.1 228.3L375.4 224.2L381.6 223.7Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M410.0 218.0L412.4 223.7L418.6 224.2L413.9 228.3L415.3 234.3L410.0 231.1L404.7 234.3L406.1 228.3L401.4 224.2L407.6 223.7Z" fill="#DCE0EA" stroke="#DCE0EA" stroke-width="2" stroke-linejoin="round"/><rect x="174" y="56" width="132" height="196" rx="18" fill="#0B1220" opacity=".09"/><rect x="174" y="48" width="132" height="196" rx="18" fill="#FFFFFF" /><rect x="174" y="48" width="132" height="196" rx="18" fill="none" stroke="#1A47E5" stroke-width="5"/><clipPath id="a3"><circle cx="240" cy="106" r="36"/></clipPath><circle cx="240" cy="106" r="36" fill="#FFE7E0" /><g clip-path="url(#a3)"><g transform="translate(240 121.12) scale(0.5806451612903226 0.5806451612903226)"><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#FF5C39" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#D89A72" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#D89A72" /><path d="M-37 -30C-40 -84 40 -84 37 -30C38 -4 44 20 34 38C16 50 -16 50 -34 38C-44 20 -38 -4 -37 -30ZM-24 -34C-24 -8 -10 2 0 2S24 -8 24 -34C22 -58 -22 -58 -24 -34Z" fill="#1A47E5" fill-rule="evenodd"/><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="206" y="158" width="68" height="10" rx="5.0" fill="#0B1220" /><rect x="214" y="177" width="52" height="7" rx="3.5" fill="#DCE0EA" /><path d="M212.0 199.0L214.9 206.0L222.5 206.6L216.7 211.5L218.5 218.9L212.0 214.9L205.5 218.9L207.3 211.5L201.5 206.6L209.1 206.0Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M240.0 199.0L242.9 206.0L250.5 206.6L244.7 211.5L246.5 218.9L240.0 214.9L233.5 218.9L235.3 211.5L229.5 206.6L237.1 206.0Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><path d="M268.0 199.0L270.9 206.0L278.5 206.6L272.7 211.5L274.5 218.9L268.0 214.9L261.5 218.9L263.3 211.5L257.5 206.6L265.1 206.0Z" fill="#FF5C39" stroke="#FF5C39" stroke-width="2" stroke-linejoin="round"/><circle cx="306" cy="52" r="20" fill="#17734A" /><path d="M297.6 52.4L304.0 58.8L314.8 45.6" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/jersey-city.svg b/public/illustrations/jersey-city.svg
+new file mode 100644
+index 0000000..c0fcf55
+--- /dev/null
++++ b/public/illustrations/jersey-city.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520"><rect x="0" y="0" width="640" height="520" rx="0" fill="#EEF2FF" /><circle cx="486.4" cy="120" r="58" fill="#FF5C39" /><g transform="translate(96 96) rotate(0) scale(1)"><rect x="0" y="0" width="96" height="24" rx="12" fill="#FFFFFF" /><rect x="26" y="-16" width="48" height="30" rx="15" fill="#FFFFFF" /></g><g transform="translate(470 62) rotate(0) scale(0.8)"><rect x="0" y="0" width="96" height="24" rx="12" fill="#FFFFFF" /><rect x="26" y="-16" width="48" height="30" rx="15" fill="#FFFFFF" /></g><rect x="10" y="210" width="50" height="120" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="76" y="170" width="44" height="160" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="150" y="196" width="60" height="134" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="238" y="150" width="40" height="180" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="330" y="186" width="56" height="144" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="420" y="160" width="48" height="170" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="500" y="200" width="60" height="130" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="580" y="176" width="50" height="154" rx="4" fill="#B9C7FB" opacity=".55"/><rect x="48" y="176" width="74" height="160" rx="5" fill="#2B3A5E" /><rect x="62.5" y="192" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="62.5" y="218" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="62.5" y="244" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="62.5" y="270" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="62.5" y="296" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="81.0" y="192" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="81.0" y="218" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="81.0" y="244" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="81.0" y="270" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="99.5" y="192" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="99.5" y="218" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="99.5" y="270" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="99.5" y="296" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="136" y="112" width="66" height="224" rx="5" fill="#1A47E5" /><rect x="148.5" y="128" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="148.5" y="154" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="148.5" y="180" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="148.5" y="206" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="148.5" y="232" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="148.5" y="258" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="128" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="154" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="180" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="206" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="258" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="165.0" y="284" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="128" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="154" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="206" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="232" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="258" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="181.5" y="284" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><path d="M136 114L169 80L202 114Z" fill="#1A47E5" /><rect x="214" y="196" width="84" height="140" rx="5" fill="#5B78EE" /><rect x="226.8" y="212" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="226.8" y="238" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="226.8" y="264" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="226.8" y="290" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="243.6" y="212" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="243.6" y="238" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="243.6" y="264" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="243.6" y="290" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="260.4" y="212" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="260.4" y="238" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="260.4" y="290" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="277.2" y="238" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="277.2" y="264" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="277.2" y="290" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="318" y="90" width="60" height="246" rx="5" fill="#0B1220" /><rect x="329.0" y="106" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="132" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="158" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="184" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="210" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="236" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="329.0" y="288" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="106" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="132" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="158" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="184" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="236" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="262" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="344.0" y="288" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="106" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="132" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="184" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="210" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="236" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="262" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="359.0" y="288" width="8" height="11" rx="2" fill="#FFC2B3" opacity="0.85"/><rect x="345" y="58" width="6" height="36" rx="3" fill="#0B1220" /><rect x="392" y="168" width="86" height="168" rx="5" fill="#1A47E5" /><rect x="405.2" y="184" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="405.2" y="210" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="405.2" y="236" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="405.2" y="262" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="405.2" y="288" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="422.4" y="184" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="422.4" y="210" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="422.4" y="236" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="422.4" y="262" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="439.6" y="184" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="439.6" y="210" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="439.6" y="262" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="439.6" y="288" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="456.8" y="210" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="456.8" y="236" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="456.8" y="262" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="456.8" y="288" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.75"/><rect x="494" y="136" width="62" height="200" rx="5" fill="#2B3A5E" /><rect x="505.5" y="152" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="505.5" y="178" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="505.5" y="204" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="505.5" y="230" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="505.5" y="256" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="505.5" y="282" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="521.0" y="152" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="521.0" y="178" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="521.0" y="204" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="521.0" y="230" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="521.0" y="282" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="536.5" y="152" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="536.5" y="178" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="536.5" y="230" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="536.5" y="256" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="536.5" y="282" width="8" height="11" rx="2" fill="#B9C7FB" opacity="0.9"/><rect x="568" y="206" width="56" height="130" rx="5" fill="#5B78EE" /><rect x="582.7" y="222" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="582.7" y="248" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="582.7" y="274" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="582.7" y="300" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="601.3" y="222" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="601.3" y="248" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="601.3" y="274" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="601.3" y="300" width="8" height="11" rx="2" fill="#FFFFFF" opacity="0.7"/><rect x="0" y="330" width="640" height="190" rx="0" fill="#D8E0FD" /><rect x="0" y="410" width="640" height="110" rx="0" fill="#0B1220" /><rect x="20" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="108" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="196" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="284" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="372" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="460" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="548" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="636" y="456" width="44" height="7" rx="3.5" fill="#FFFFFF" opacity=".35"/><rect x="0" y="398" width="640" height="14" rx="0" fill="#FFFFFF" /><g transform="translate(150 400) rotate(0) scale(1.12)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFFFFF" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#0B1220" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#1A47E5" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#1A47E5" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#1A47E5" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-4.0" y="-155" width="8.0" height="24" rx="2.0" fill="#1A47E5" /><rect x="-12" y="-147.0" width="24" height="8.0" rx="2.0" fill="#1A47E5" /></g><g transform="translate(486 400) rotate(0) scale(1.02)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFE7E0" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#2B3A5E" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#FF5C39" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#FF5C39" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#FF5C39" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-24" y="-147" width="48" height="8" rx="4.0" fill="#0B1220" /></g><path d="M150 486C240 486 250 486 320 486S420 486 486 486" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="150" cy="486" r="11" fill="#FFFFFF" /><circle cx="486" cy="486" r="13" fill="#FF5C39" stroke="#FFFFFF" stroke-width="5"/><g transform="translate(486 214) rotate(0) scale(0.72)"><path d="M0 0C-14 -22 -30 -34 -30 -54A30 30 0 1 1 30 -54C30 -34 14 -22 0 0Z" fill="#FF5C39" /><circle cx="0" cy="-54" r="12" fill="#FFFFFF" /></g><g transform="translate(318 404) scale(1.05 1.05)"><circle cx="0" cy="-82" r="15" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#17734A" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#D89A72" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-15 23L0 48L15 23C6 32 -6 32 -15 23Z" fill="#D89A72" /><path d="M-24 27C-28 60 -14 74 0 74S28 60 24 27" fill="none" stroke="#0B1220" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 74V90" fill="none" stroke="#0B1220" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="95" r="7" fill="#FF5C39" /><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#D89A72" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+diff --git a/public/illustrations/questions.svg b/public/illustrations/questions.svg
+new file mode 100644
+index 0000000..e4b6f7c
+--- /dev/null
++++ b/public/illustrations/questions.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400"><circle cx="90" cy="330" r="120" fill="#FFE7E0" opacity="1"/><circle cx="400" cy="90" r="100" fill="#EEF2FF" opacity="1"/><g transform="translate(240 290) scale(1.35 1.35)"><path d="M-40 -34C-42 -84 42 -84 40 -34L43 26C30 38 -30 38 -43 26Z" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-32 -34C-38 -84 38 -84 32 -34C29 -48 20 -56 8 -57C-8 -58 -26 -54 -32 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="0" y="392" width="480" height="8" rx="0" fill="#FFFFFF" opacity="0"/><rect x="20" y="60" width="130" height="92" rx="18" fill="#FF5C39" /><path d="M102 148H130L136 172Z" fill="#FF5C39" /><path d="M70 92C70 74 100 74 100 92C100 104 85 104 85 116" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="85" cy="131" r="5.5" fill="#FFFFFF" /><rect x="322" y="40" width="138" height="86" rx="18" fill="#0B1220" /><path d="M342 122H370L336 146Z" fill="#0B1220" /><rect x="344" y="62" width="94" height="8" rx="4.0" fill="#FFFFFF" /><rect x="344" y="80" width="94" height="8" rx="4.0" fill="#FFFFFF" /><rect x="344" y="98" width="60" height="8" rx="4.0" fill="#FFFFFF" /><circle cx="454" cy="44" r="20" fill="#17734A" /><path d="M445.6 44.4L452.0 50.8L462.8 37.6" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/step-apply.svg b/public/illustrations/step-apply.svg
+new file mode 100644
+index 0000000..ee2874c
+--- /dev/null
++++ b/public/illustrations/step-apply.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#FFE7E0" /><circle cx="70" cy="60" r="100" fill="#FFC2B3" opacity="0.55"/><circle cx="440" cy="290" r="110" fill="#FFFFFF" opacity="0.6"/><rect x="116" y="36" width="248" height="60" rx="18" fill="#FFFFFF" opacity=".55"/><rect x="98" y="54" width="284" height="80" rx="18" fill="#FFFFFF" opacity=".8"/><rect x="80" y="84" width="320" height="190" rx="20" fill="#0B1220" opacity=".09"/><rect x="80" y="76" width="320" height="190" rx="20" fill="#FFFFFF" /><rect x="104" y="100" width="60" height="60" rx="14" fill="#1A47E5" /><rect x="128.33333333333334" y="113" width="11.333333333333334" height="34" rx="2.8333333333333335" fill="#FFFFFF" /><rect x="117" y="124.33333333333333" width="34" height="11.333333333333334" rx="2.8333333333333335" fill="#FFFFFF" /><rect x="180" y="108" width="128" height="11" rx="5.5" fill="#0B1220" /><rect x="180" y="134" width="86" height="11" rx="5.5" fill="#DCE0EA" /><circle cx="326" cy="113" r="13" fill="#1A47E5" /><path d="M320 113L325 118L333 108" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><rect x="104" y="180" width="262" height="8" rx="4.0" fill="#DCE0EA" /><rect x="104" y="198" width="206" height="8" rx="4.0" fill="#DCE0EA" /><rect x="104" y="224" width="64" height="22" rx="11" fill="#DDF2E7" /><rect x="116" y="232" width="40" height="6" rx="3" fill="#17734A" /><rect x="272" y="214" width="104" height="36" rx="12" fill="#FF5C39" /><rect x="298" y="228" width="52" height="8" rx="4.0" fill="#FFFFFF" /><g transform="translate(346 234) rotate(0) scale(1.05)"><path d="M0 0L0 46L11 36L19 54L29 49L21 32L36 31Z" fill="#0B1220" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/></g></svg>
+diff --git a/public/illustrations/step-hear-back.svg b/public/illustrations/step-hear-back.svg
+new file mode 100644
+index 0000000..9ae8974
+--- /dev/null
++++ b/public/illustrations/step-hear-back.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#DDF2E7" /><circle cx="90" cy="280" r="110" fill="#FFFFFF" opacity="0.6"/><circle cx="410" cy="70" r="90" fill="#B8E3CC" opacity="0.7"/><path d="M60 70L150 70L240 70L330 70L420 70" fill="none" stroke="#0B1220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="70" r="13.299999999999999" fill="#0B1220" stroke="#0B1220" stroke-width="4.9"/><circle cx="150" cy="70" r="13.299999999999999" fill="#0B1220" stroke="#0B1220" stroke-width="4.9"/><circle cx="240" cy="70" r="13.299999999999999" fill="#0B1220" stroke="#0B1220" stroke-width="4.9"/><circle cx="330" cy="70" r="13.299999999999999" fill="#FF5C39" stroke="#0B1220" stroke-width="4.9"/><circle cx="420" cy="70" r="13.299999999999999" fill="#FFFFFF" stroke="#0B1220" stroke-width="4.9"/><g transform="translate(206 214) rotate(0) scale(1.0)"><path d="M-90 -10L0 -72L90 -10V62H-90Z" fill="#B9C7FB" /><rect x="-66" y="-84" width="132" height="120" rx="8" fill="#FFFFFF" /><rect x="-46" y="-64" width="60" height="8" rx="4.0" fill="#1A47E5" /><rect x="-46" y="-47" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-30" width="92" height="8" rx="4.0" fill="#DCE0EA" /><rect x="-46" y="-13" width="52" height="8" rx="4.0" fill="#DCE0EA" /><path d="M-90 -10L0 46L90 -10V60A12 12 0 0 1 78 72H-78A12 12 0 0 1 -90 60Z" fill="#1A47E5" /><path d="M-88 66L-22 32L0 46L22 32L88 66C86 70 82 72 78 72H-78C-82 72 -86 70 -88 66Z" fill="#1236B8" /></g><rect x="318" y="132" width="122" height="58" rx="18" fill="#0B1220" /><path d="M338 186H366L332 210Z" fill="#0B1220" /><rect x="336" y="150" width="86" height="8" rx="4.0" fill="#FFFFFF" /><rect x="336" y="166" width="56" height="8" rx="4.0" fill="#FFFFFF" /><circle cx="436" cy="132" r="17" fill="#FF5C39" /><path d="M428.86 132.34L434.3 137.78L443.48 126.56" fill="none" stroke="#FFFFFF" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/step-profile.svg b/public/illustrations/step-profile.svg
+new file mode 100644
+index 0000000..58a126e
+--- /dev/null
++++ b/public/illustrations/step-profile.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320"><rect x="0" y="0" width="480" height="320" rx="0" fill="#EEF2FF" /><circle cx="400" cy="60" r="110" fill="#B9C7FB" opacity="0.45"/><circle cx="40" cy="300" r="90" fill="#FFFFFF" opacity="0.7"/><g transform="translate(352 166) rotate(0) scale(0.92)"><g transform="translate(0 0) rotate(8) scale(1)"><rect x="-80" y="-100" width="160" height="216" rx="12" fill="#0B1220" opacity=".09"/><rect x="-80" y="-108" width="160" height="216" rx="12" fill="#FFFFFF" /><rect x="-66" y="-92" width="40" height="40" rx="8" fill="#FFE7E0" /><rect x="-16" y="-86" width="68" height="9" rx="4.5" fill="#0B1220" /><rect x="-16" y="-68" width="44" height="9" rx="4.5" fill="#DCE0EA" /><rect x="-60" y="-34" width="42" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="-16" width="120" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="-1" width="104" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="14" width="114" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="36" width="52" height="8" rx="4.0" fill="#1A47E5" /><rect x="-60" y="54" width="116" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="69" width="88" height="7" rx="3.5" fill="#DCE0EA" /><rect x="-60" y="84" width="106" height="7" rx="3.5" fill="#DCE0EA" /></g></g><rect x="66" y="52" width="216" height="232" rx="20" fill="#0B1220" opacity=".09"/><rect x="66" y="44" width="216" height="232" rx="20" fill="#FFFFFF" /><clipPath id="a1"><circle cx="126" cy="104" r="38"/></clipPath><circle cx="126" cy="104" r="38" fill="#FFE7E0" /><g clip-path="url(#a1)"><g transform="translate(126 119.96) scale(0.6129032258064516 0.6129032258064516)"><circle cx="-28" cy="-52" r="17" fill="#0B1220" /><circle cx="-12" cy="-68" r="18" fill="#0B1220" /><circle cx="12" cy="-68" r="18" fill="#0B1220" /><circle cx="28" cy="-52" r="17" fill="#0B1220" /><circle cx="-34" cy="-34" r="13" fill="#0B1220" /><circle cx="34" cy="-34" r="13" fill="#0B1220" /><circle cx="0" cy="-60" r="22" fill="#0B1220" /><path d="M-66 118C-66 46 -44 24 0 24C44 24 66 46 66 118Z" fill="#1A47E5" /><path d="M-13 -10H13V24C13 36 -13 36 -13 24Z" fill="#A86B45" /><path d="M-13 -4C-6 6 6 6 13 -4V6C6 14 -6 14 -13 6Z" fill="#0B1220" opacity=".14"/><path d="M-29 -40C-29 -74 29 -74 29 -40V-28C29 -8 14 4 0 4S-29 -8 -29 -28Z" fill="#A86B45" /><path d="M-31 -34C-36 -84 36 -84 31 -34C26 -50 16 -55 0 -55S-26 -50 -31 -34Z" fill="#0B1220" /><circle cx="-11" cy="-30" r="2.7" fill="#0B1220" /><circle cx="11" cy="-30" r="2.7" fill="#0B1220" /><path d="M-8 -15Q0 -8 8 -15" fill="none" stroke="#0B1220" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g><rect x="178" y="84" width="80" height="10" rx="5.0" fill="#0B1220" /><rect x="178" y="106" width="56" height="10" rx="5.0" fill="#DCE0EA" /><rect x="90" y="164" width="62" height="24" rx="12" fill="#EEF2FF" /><rect x="160" y="164" width="48" height="24" rx="12" fill="#FFE7E0" /><rect x="216" y="164" width="44" height="24" rx="12" fill="#DDF2E7" /><rect x="102" y="173" width="38" height="6" rx="3" fill="#1A47E5" /><rect x="171" y="173" width="26" height="6" rx="3" fill="#FF5C39" /><rect x="226" y="173" width="24" height="6" rx="3" fill="#17734A" /><rect x="90" y="206" width="168" height="8" rx="4.0" fill="#DCE0EA" /><rect x="90" y="232" width="168" height="12" rx="6" fill="#ECEEF4" /><rect x="90" y="232" width="128" height="12" rx="6" fill="#FF5C39" /><circle cx="282" cy="60" r="20" fill="#17734A" /><path d="M273.6 60.4L280.0 66.8L290.8 53.6" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+diff --git a/public/illustrations/street.svg b/public/illustrations/street.svg
+new file mode 100644
+index 0000000..e3ed5a1
+--- /dev/null
++++ b/public/illustrations/street.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260"><rect x="0" y="0" width="720" height="260" rx="0" fill="#EEF2FF" /><rect x="0" y="226" width="720" height="34" rx="0" fill="#B9C7FB" opacity=".6"/><circle cx="630" cy="60" r="36" fill="#FF5C39" opacity="1"/><rect x="20" y="90" width="70" height="136" rx="4" fill="#B9C7FB" opacity=".5"/><rect x="330" y="60" width="60" height="166" rx="4" fill="#B9C7FB" opacity=".5"/><rect x="640" y="110" width="70" height="116" rx="4" fill="#B9C7FB" opacity=".5"/><g transform="translate(150 228) rotate(0) scale(1.0)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFFFFF" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#0B1220" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#1A47E5" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#1A47E5" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#1A47E5" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-3.6666666666666665" y="-154" width="7.333333333333333" height="22" rx="1.8333333333333333" fill="#1A47E5" /><rect x="-11" y="-146.66666666666666" width="22" height="7.333333333333333" rx="1.8333333333333333" fill="#1A47E5" /></g><g transform="translate(340 228) rotate(0) scale(1.08)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#FFE7E0" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#2B3A5E" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#FF5C39" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#FF5C39" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#FF5C39" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-24" y="-147" width="48" height="8" rx="4.0" fill="#0B1220" /></g><g transform="translate(536 228) rotate(0) scale(1.0)"><rect x="-75" y="-130" width="150" height="130" rx="8" fill="#DDF2E7" /><rect x="-60" y="-72" width="68" height="52" rx="6" fill="#B9C7FB" /><path d="M-52 -20L-22 -72H-6L-36 -20Z" fill="#FFFFFF" opacity=".45"/><rect x="20" y="-76" width="40" height="76" rx="6" fill="#0B1220" /><circle cx="52" cy="-36" r="3.4" fill="#FF5C39" /><path d="M-84 -108H-56V-86A14 14 0 0 1 -84 -86Z" fill="#17734A" /><path d="M-56 -108H-28V-86A14 14 0 0 1 -56 -86Z" fill="#DCE3FD" /><path d="M-28 -108H0V-86A14 14 0 0 1 -28 -86Z" fill="#17734A" /><path d="M0 -108H28V-86A14 14 0 0 1 0 -86Z" fill="#DCE3FD" /><path d="M28 -108H56V-86A14 14 0 0 1 28 -86Z" fill="#17734A" /><path d="M56 -108H84V-86A14 14 0 0 1 56 -86Z" fill="#DCE3FD" /><rect x="-84" y="-116" width="168" height="11" rx="4" fill="#0B1220" /><rect x="-40" y="-160" width="80" height="34" rx="8" fill="#FFFFFF" /><rect x="-24" y="-147" width="48" height="8" rx="4.0" fill="#0B1220" /></g><g transform="translate(440 206) rotate(0) scale(0.5)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g><g transform="translate(244 206) rotate(0) scale(0.5)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g><g transform="translate(640 206) rotate(0) scale(0.5)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g></svg>
+diff --git a/public/illustrations/wrong-turn.svg b/public/illustrations/wrong-turn.svg
+new file mode 100644
+index 0000000..602f559
+--- /dev/null
++++ b/public/illustrations/wrong-turn.svg
+@@ -0,0 +1 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300"><circle cx="110" cy="90" r="80" fill="#EEF2FF" opacity="1"/><circle cx="380" cy="210" r="90" fill="#FFE7E0" opacity="1"/><path d="M40 262H180" fill="none" stroke="#0B1220" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M196 262H440" fill="none" stroke="#DCE0EA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 18"/><circle cx="40" cy="262" r="14" fill="#0B1220" /><circle cx="180" cy="262" r="15" fill="#FF5C39" stroke="#0B1220" stroke-width="6"/><rect x="288" y="60" width="14" height="202" rx="5" fill="#0B1220" /><path d="M210 78H360L386 104L360 130H210Z" fill="#1A47E5" /><rect x="232" y="100" width="104" height="9" rx="4.5" fill="#FFFFFF" /><path d="M380 146H244L218 170L244 194H380Z" fill="#FF5C39" /><rect x="262" y="166" width="94" height="9" rx="4.5" fill="#FFFFFF" /><g transform="translate(400 240) rotate(0) scale(0.5)"><path d="M0 0C-6 -30 -34 -40 -44 -66C-14 -66 2 -44 2 -18Z" fill="#17734A" /><path d="M0 0C4 -34 26 -48 44 -80C48 -44 32 -18 4 -4Z" fill="#2A9365" /><path d="M-2 0C-8 -40 0 -66 -6 -98C16 -74 14 -34 6 0Z" fill="#1F8557" /><path d="M-26 -4H28L22 40H-20Z" fill="#FF5C39" /><rect x="-30" y="-8" width="62" height="13" rx="5" fill="#E34C2B" /></g></svg>
+diff --git a/src/app/(auth)/layout.tsx b/src/app/(auth)/layout.tsx
+index 7c510b4..deaacaf 100644
+--- a/src/app/(auth)/layout.tsx
++++ b/src/app/(auth)/layout.tsx
+@@ -1,4 +1,5 @@
+ import { Brand } from "@/components/layout/brand";
++import { Illustration } from "@/components/ui/illustration";
+ import { RouteTracker } from "@/components/ui/route-tracker";
+ 
+ export default function AuthLayout({ children }: { children: React.ReactNode }) {
+@@ -13,6 +14,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode })
+       <aside className="relative hidden overflow-hidden bg-ink p-12 text-white lg:flex lg:flex-col lg:justify-between">
+         <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-marigold/20 blur-3xl" aria-hidden />
+         <p className="relative max-w-md font-display text-[40px] font-bold leading-[1.05] tracking-[-0.03em]">Know where every application stands.</p>
++        <Illustration name="desk" className="relative mx-auto my-8 max-w-[480px]" />
+         <div className="relative rounded-panel bg-white/[0.06] p-6 ring-1 ring-white/10 [&_*]:!text-white/90 [&_.bg-line]:!bg-white/20 [&_.bg-paper-raised]:!bg-ink">
+           <p className="mb-5 text-sm text-white/70">Product Design Intern · Shortlisted</p>
+           <RouteTracker status="shortlisted" timeline={[{ status: "submitted" }, { status: "viewed" }, { status: "shortlisted" }]} />
+diff --git a/src/app/(site)/blog/[slug]/page.tsx b/src/app/(site)/blog/[slug]/page.tsx
+index 26cc207..06a7d00 100644
+--- a/src/app/(site)/blog/[slug]/page.tsx
++++ b/src/app/(site)/blog/[slug]/page.tsx
+@@ -8,6 +8,8 @@ import { connectDB } from "@/lib/db";
+ import { Post } from "@/lib/models";
+ import { Markdown } from "@/components/ui/markdown";
+ import { ButtonLink } from "@/components/ui/button";
++import { Illustration } from "@/components/ui/illustration";
++import { postCover } from "@/lib/post-cover";
+ 
+ async function load(slug: string) {
+   await connectDB();
+@@ -31,7 +33,11 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
+       <p className="mt-4 text-sm text-ink-muted">
+         {p.publishedAt && fmtDate(p.publishedAt, "long")} · {p.readMinutes} min read
+       </p>
+-      {p.cover?.url && <Image src={p.cover.url} alt="" width={1200} height={700} className="mt-8 w-full rounded-panel" priority />}
++      {p.cover?.url ? (
++        <Image src={p.cover.url} alt="" width={1200} height={700} className="mt-8 w-full rounded-panel" priority />
++      ) : (
++        <Illustration name={postCover(p)} priority className="mt-8 rounded-panel" />
++      )}
+       <Markdown source={p.body} className="mt-10" />
+       <div className="mt-16 rounded-panel bg-ink p-8 text-white">
+         <p className="font-display text-2xl font-bold">Ready to put this into practice?</p>
+diff --git a/src/app/(site)/blog/page.tsx b/src/app/(site)/blog/page.tsx
+index a880a53..2df891c 100644
+--- a/src/app/(site)/blog/page.tsx
++++ b/src/app/(site)/blog/page.tsx
+@@ -5,6 +5,8 @@ import { fmtDate } from "@/lib/dates";
+ import { connectDB } from "@/lib/db";
+ import { Post } from "@/lib/models";
+ import { EmptyState } from "@/components/ui/empty";
++import { Illustration } from "@/components/ui/illustration";
++import { postCover } from "@/lib/post-cover";
+ 
+ export const metadata: Metadata = { title: "Career guides", description: "Practical advice on resumes, interviews and landing your first internship." };
+ 
+@@ -18,7 +20,7 @@ export default async function Blog() {
+       <p className="mt-2 max-w-xl text-ink-muted">Straight answers on resumes, interviews and getting your first offer.</p>
+       {!lead ? (
+         <div className="mt-10">
+-          <EmptyState title="Guides are on the way" body="Our first articles will be here soon." />
++          <EmptyState art="empty-guides" title="Guides are on the way" body="Our first articles will be here soon." />
+         </div>
+       ) : (
+         <>
+@@ -26,9 +28,7 @@ export default async function Blog() {
+             {lead.cover?.url ? (
+               <Image src={lead.cover.url} alt="" width={900} height={560} className="aspect-[16/10] w-full rounded-panel object-cover" />
+             ) : (
+-              <div className="flex aspect-[16/10] items-end rounded-panel bg-ink p-8">
+-                <span className="font-display text-3xl font-bold text-marigold">{lead.tags?.[0] ?? "Guide"}</span>
+-              </div>
++              <Illustration name={postCover(lead)} priority className="rounded-panel" />
+             )}
+             <div>
+               <h2 className="font-display text-3xl font-bold leading-tight tracking-[-0.02em] group-hover:underline group-hover:decoration-marigold group-hover:decoration-4 group-hover:underline-offset-4">{lead.title}</h2>
+@@ -42,6 +42,11 @@ export default async function Blog() {
+             {rest.map((p) => (
+               <li key={String(p._id)}>
+                 <Link href={`/blog/${p.slug}`} className="group block">
++                  {p.cover?.url ? (
++                    <Image src={p.cover.url} alt="" width={600} height={375} className="mb-4 aspect-[16/10] w-full rounded-panel object-cover" />
++                  ) : (
++                    <Illustration name={postCover(p)} className="mb-4 rounded-panel" />
++                  )}
+                   <h3 className="font-display text-xl font-semibold leading-snug group-hover:underline group-hover:decoration-marigold group-hover:decoration-[3px] group-hover:underline-offset-4">{p.title}</h3>
+                   <p className="mt-2 line-clamp-3 text-[15px] text-ink-muted">{p.excerpt}</p>
+                   <p className="mt-3 text-sm text-ink-muted">{p.readMinutes} min read</p>
+diff --git a/src/app/(site)/companies/[slug]/page.tsx b/src/app/(site)/companies/[slug]/page.tsx
+index 2a3b41c..9552cfd 100644
+--- a/src/app/(site)/companies/[slug]/page.tsx
++++ b/src/app/(site)/companies/[slug]/page.tsx
+@@ -91,7 +91,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug:
+             ))}
+           </ListingList>
+         ) : (
+-          <EmptyState title="No open internships right now" body="Check back soon — new roles are posted every week." />
++          <EmptyState art="empty-listings" title="No open internships right now" body="Check back soon — new roles are posted every week." />
+         )}
+       </section>
+       <div className="mt-10">
+diff --git a/src/app/(site)/companies/page.tsx b/src/app/(site)/companies/page.tsx
+index e69feb5..dbf8e18 100644
+--- a/src/app/(site)/companies/page.tsx
++++ b/src/app/(site)/companies/page.tsx
+@@ -7,6 +7,7 @@ import { liveFilter } from "@/lib/queries/internships";
+ import { CompanyLogo } from "@/components/ui/avatar";
+ import { Pagination } from "@/components/ui/pagination";
+ import { EmptyState } from "@/components/ui/empty";
++import { Illustration } from "@/components/ui/illustration";
+ import { escapeRegex, toInt } from "@/lib/utils";
+ 
+ export const metadata: Metadata = { title: "Companies hiring interns" };
+@@ -24,12 +25,17 @@ export default async function Companies({ searchParams }: { searchParams: Promis
+   const countBy = new Map(counts.map((c) => [String(c._id), c.n]));
+   return (
+     <main id="main" className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+-      <h1 className="font-display text-4xl font-bold tracking-[-0.03em]">Companies</h1>
+-      <p className="mt-2 text-ink-muted">Every company here has been verified by our team.</p>
+-      <form className="mt-6 flex max-w-md items-center gap-2 rounded-field border border-line bg-paper-raised px-3.5 focus-within:border-sky" role="search">
+-        <Search size={18} className="text-ink-muted" />
+-        <input name="q" defaultValue={sp.q} placeholder="Search companies" aria-label="Search companies" className="h-11 w-full bg-transparent outline-none" />
+-      </form>
++      <div className="grid gap-8 md:grid-cols-2 md:items-center">
++        <div>
++          <h1 className="font-display text-4xl font-bold tracking-[-0.03em]">Companies</h1>
++          <p className="mt-2 text-ink-muted">Every company here has been verified by our team.</p>
++          <form className="mt-6 flex max-w-md items-center gap-2 rounded-field border border-line bg-paper-raised px-3.5 focus-within:border-sky" role="search">
++            <Search size={18} className="text-ink-muted" />
++            <input name="q" defaultValue={sp.q} placeholder="Search companies" aria-label="Search companies" className="h-11 w-full bg-transparent outline-none" />
++          </form>
++        </div>
++        <Illustration name="street" priority className="hidden rounded-panel md:block" />
++      </div>
+       {companies.length ? (
+         <ul className="mt-8 grid gap-x-8 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+           {companies.map((c) => (
+@@ -49,7 +55,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
+         </ul>
+       ) : (
+         <div className="mt-8">
+-          <EmptyState title="No companies found" body="Try a different name." />
++          <EmptyState art="empty-search" title="No companies found" body="Try a different name." />
+         </div>
+       )}
+       <Pagination page={page} pages={Math.ceil(total / 24)} basePath="/companies" params={sp} />
+diff --git a/src/app/(site)/employer/internships/[id]/applications/page.tsx b/src/app/(site)/employer/internships/[id]/applications/page.tsx
+index 33ffa47..709af0c 100644
+--- a/src/app/(site)/employer/internships/[id]/applications/page.tsx
++++ b/src/app/(site)/employer/internships/[id]/applications/page.tsx
+@@ -113,7 +113,7 @@ export default async function Applicants({ params, searchParams }: { params: Pro
+         </select>
+         <button className="h-10 rounded-field bg-ink px-4 text-[15px] font-semibold text-white">Apply</button>
+       </form>
+-      {rows.length ? <CandidateTable rows={serialize(rows)} /> : <EmptyState title="No applicants here" body={sp.q || sp.skill ? "Try clearing the search or skill filter." : "Applicants in this stage will show up here."} />}
++      {rows.length ? <CandidateTable rows={serialize(rows)} /> : <EmptyState art="empty-people" title="No applicants here" body={sp.q || sp.skill ? "Try clearing the search or skill filter." : "Applicants in this stage will show up here."} />}
+     </>
+   );
+ }
+diff --git a/src/app/(site)/employer/internships/new/page.tsx b/src/app/(site)/employer/internships/new/page.tsx
+index 9e4e794..f9e209a 100644
+--- a/src/app/(site)/employer/internships/new/page.tsx
++++ b/src/app/(site)/employer/internships/new/page.tsx
+@@ -15,7 +15,7 @@ export default async function NewInternship() {
+   const user = await requireRole("employer");
+   const [company, categories, locations] = await Promise.all([Company.findOne({ owner: user.id }).select("verificationStatus suspended").lean(), getTaxonomy("category"), getTaxonomy("location")]);
+   if (!company)
+-    return <EmptyState title="Set up your company first" body="Listings show your company details, so add those before posting." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />;
++    return <EmptyState art="empty-company" title="Set up your company first" body="Listings show your company details, so add those before posting." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />;
+   return (
+     <>
+       <PageHeader title="Post an internship" description="Clear, specific listings get more relevant applicants." />
+diff --git a/src/app/(site)/employer/internships/page.tsx b/src/app/(site)/employer/internships/page.tsx
+index cc2a134..19ef932 100644
+--- a/src/app/(site)/employer/internships/page.tsx
++++ b/src/app/(site)/employer/internships/page.tsx
+@@ -54,7 +54,7 @@ export default async function MyInternships() {
+           ))}
+         </ul>
+       ) : (
+-        <EmptyState title="No internships yet" body="Post your first listing — it takes about ten minutes." action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
++        <EmptyState art="empty-listings" title="No internships yet" body="Post your first listing — it takes about ten minutes." action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
+       )}
+     </>
+   );
+diff --git a/src/app/(site)/employer/interviews/page.tsx b/src/app/(site)/employer/interviews/page.tsx
+index fc7410e..1892443 100644
+--- a/src/app/(site)/employer/interviews/page.tsx
++++ b/src/app/(site)/employer/interviews/page.tsx
+@@ -59,7 +59,7 @@ export default async function Interviews() {
+           ))}
+         </div>
+       ) : (
+-        <EmptyState title="No upcoming interviews" body="Open a candidate and choose Schedule interview to send an invitation with date, time and meeting link." />
++        <EmptyState art="empty-interviews" title="No upcoming interviews" body="Open a candidate and choose Schedule interview to send an invitation with date, time and meeting link." />
+       )}
+     </>
+   );
+diff --git a/src/app/(site)/employer/page.tsx b/src/app/(site)/employer/page.tsx
+index 33f4997..f193da5 100644
+--- a/src/app/(site)/employer/page.tsx
++++ b/src/app/(site)/employer/page.tsx
+@@ -10,7 +10,6 @@ import { Avatar } from "@/components/ui/avatar";
+ import { StatusPill, ListingStatus } from "@/components/ui/status";
+ import { ButtonLink } from "@/components/ui/button";
+ import { EmptyState } from "@/components/ui/empty";
+-import { Briefcase } from "lucide-react";
+ 
+ export const metadata: Metadata = { title: "Employer dashboard" };
+ 
+@@ -21,7 +20,7 @@ export default async function EmployerHome() {
+     return (
+       <>
+         <PageHeader title={`Welcome, ${user.name.split(" ")[0]}`} />
+-        <EmptyState icon={<Briefcase size={28} />} title="Start with your company profile" body="Students trust listings from complete, verified companies. It takes about five minutes." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />
++        <EmptyState art="empty-company" title="Start with your company profile" body="Students trust listings from complete, verified companies. It takes about five minutes." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />
+       </>
+     );
+ 
+@@ -80,7 +79,7 @@ export default async function EmployerHome() {
+             ))}
+           </ul>
+         ) : (
+-          <EmptyState title="No applicants yet" body={live.length ? "Share your listing link to reach more students." : "Publish an internship to start receiving applications."} />
++          <EmptyState art="empty-people" title="No applicants yet" body={live.length ? "Share your listing link to reach more students." : "Publish an internship to start receiving applications."} />
+         )}
+       </Section>
+ 
+@@ -119,7 +118,7 @@ export default async function EmployerHome() {
+             </table>
+           </div>
+         ) : (
+-          <EmptyState title="No listings yet" action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
++          <EmptyState art="empty-listings" title="No listings yet" action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
+         )}
+       </Section>
+     </>
+diff --git a/src/app/(site)/es/empleadores/page.tsx b/src/app/(site)/es/empleadores/page.tsx
+index 961a9af..e2109b8 100644
+--- a/src/app/(site)/es/empleadores/page.tsx
++++ b/src/app/(site)/es/empleadores/page.tsx
+@@ -1,5 +1,6 @@
+ import type { Metadata } from "next";
+ import { ButtonLink } from "@/components/ui/button";
++import { Illustration } from "@/components/ui/illustration";
+ import { GRANT_RULES_URL } from "@/lib/constants";
+ 
+ export const metadata: Metadata = {
+@@ -9,36 +10,47 @@ export const metadata: Metadata = {
+ };
+ 
+ const STEPS = [
+-  ["Cree la página de su empresa", "Verificamos cada empresa, normalmente en un día hábil."],
+-  ["Publique el puesto", "Describa el trabajo, el pago por hora y los requisitos."],
+-  ["Revise a los candidatos", "Vea perfiles, currículums y respuestas en un solo lugar."],
+-  ["Entreviste y contrate", "Envíe invitaciones con fecha, hora y enlace."],
+-];
++  ["hire-company", "Cree la página de su empresa", "Verificamos cada empresa, normalmente en un día hábil."],
++  ["hire-post", "Publique el puesto", "Describa el trabajo, el pago por hora y los requisitos."],
++  ["hire-review", "Revise a los candidatos", "Vea perfiles, currículums y respuestas en un solo lugar."],
++  ["hire-interview", "Entreviste y contrate", "Envíe invitaciones con fecha, hora y enlace."],
++] as const;
+ 
+ export default function Empleadores() {
+   return (
+     <main id="main" lang="es" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-24">
+-      <h1 className="max-w-3xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre pasantes cerca de su negocio.</h1>
+-      <p className="mt-6 max-w-xl text-lg text-ink-soft">Publique gratis y llegue a estudiantes y graduados de programas de capacitación en Jersey City y el condado de Hudson.</p>
+-      <div className="mt-8">
+-        <ButtonLink href="/es/registro?role=employer" size="lg">Crear cuenta de empleador</ButtonLink>
++      <div className="grid gap-12 lg:grid-cols-[1.15fr_1fr] lg:items-center">
++        <div>
++          <h1 className="max-w-3xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre pasantes cerca de su negocio.</h1>
++          <p className="mt-6 max-w-xl text-lg text-ink-soft">Publique gratis y llegue a estudiantes y graduados de programas de capacitación en Jersey City y el condado de Hudson.</p>
++          <div className="mt-8">
++            <ButtonLink href="/es/registro?role=employer" size="lg">Crear cuenta de empleador</ButtonLink>
++          </div>
++        </div>
++        <div className="rounded-[28px] bg-ink p-6 sm:p-10">
++          <Illustration name="hire-cta" priority />
++        </div>
+       </div>
+       <h2 className="mt-20 font-display text-3xl font-bold tracking-[-0.02em]">Cómo funciona</h2>
+       <ol className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+-        {STEPS.map(([title, body], i) => (
++        {STEPS.map(([art, title, body], i) => (
+           <li key={title}>
+-            <span className="font-display text-5xl font-extrabold text-marigold-deep">{i + 1}</span>
++            <Illustration name={art} className="rounded-panel" />
++            <span className="mt-5 block font-display text-5xl font-extrabold text-marigold-deep">{i + 1}</span>
+             <h3 className="mt-2 font-display text-lg font-semibold">{title}</h3>
+             <p className="mt-1.5 text-[15px] text-ink-muted">{body}</p>
+           </li>
+         ))}
+       </ol>
+-      <section className="mt-16 max-w-2xl rounded-panel border border-line bg-paper-raised p-6">
+-        <h2 className="font-display text-xl font-semibold">Subvención de Nueva Jersey para pasantías</h2>
+-        <p className="mt-2 text-[15px] text-ink-soft">
+-          Es posible que su empresa pueda recibir ayuda del estado para pagar a pasantes universitarios. Usted mismo presenta la solicitud al estado; las agencias de personal no pueden participar.{" "}
+-          <a href={GRANT_RULES_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-sky underline">Lea las reglas (en inglés)</a>
+-        </p>
++      <section className="mt-16 grid gap-6 rounded-panel border border-line bg-paper-raised p-6 md:grid-cols-[260px_1fr] md:items-center md:gap-10">
++        <Illustration name="grant" className="rounded-field" />
++        <div>
++          <h2 className="font-display text-xl font-semibold">Subvención de Nueva Jersey para pasantías</h2>
++          <p className="mt-2 text-[15px] text-ink-soft">
++            Es posible que su empresa pueda recibir ayuda del estado para pagar a pasantes universitarios. Usted mismo presenta la solicitud al estado; las agencias de personal no pueden participar.{" "}
++            <a href={GRANT_RULES_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-sky underline">Lea las reglas (en inglés)</a>
++          </p>
++        </div>
+       </section>
+     </main>
+   );
+diff --git a/src/app/(site)/es/page.tsx b/src/app/(site)/es/page.tsx
+index 592d586..cb290d4 100644
+--- a/src/app/(site)/es/page.tsx
++++ b/src/app/(site)/es/page.tsx
+@@ -1,5 +1,6 @@
+ import type { Metadata } from "next";
+ import { ButtonLink } from "@/components/ui/button";
++import { Illustration } from "@/components/ui/illustration";
+ 
+ export const metadata: Metadata = {
+   title: "Pasantías en Jersey City y el condado de Hudson",
+@@ -12,21 +13,24 @@ const FIELDS = [
+   ["Facturación y codificación médica", "Medical Billing and Coding"], ["Recepción", "Front Desk"], ["Marketing", "Marketing"], ["Finanzas", "Finance"],
+ ];
+ const STEPS = [
+-  ["Cree su perfil", "Agregue sus habilidades, estudios y un currículum en PDF. Solo se hace una vez."],
+-  ["Solicite puestos verificados", "Nuestro equipo revisa cada empresa antes de que pueda publicar."],
+-  ["Siga cada solicitud", "Vea si la empresa la recibió, la revisó o quiere entrevistarle."],
+-];
++  ["step-profile", "Cree su perfil", "Agregue sus habilidades, estudios y un currículum en PDF. Solo se hace una vez."],
++  ["step-apply", "Solicite puestos verificados", "Nuestro equipo revisa cada empresa antes de que pueda publicar."],
++  ["step-hear-back", "Siga cada solicitud", "Vea si la empresa la recibió, la revisó o quiere entrevistarle."],
++] as const;
+ 
+ export default function Inicio() {
+   return (
+     <main id="main" lang="es" className="mx-auto max-w-7xl px-4 sm:px-6">
+-      <section className="py-16 lg:py-24">
+-        <h1 className="max-w-4xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre la pasantía que lo empieza todo.</h1>
+-        <p className="mt-6 max-w-xl text-lg text-ink-soft">Pasantías pagadas y prácticas clínicas en Jersey City y el condado de Hudson, con empresas verificadas. Solicitar siempre es gratis.</p>
+-        <div className="mt-8 flex flex-wrap gap-3">
+-          <ButtonLink href="/es/registro" size="lg">Crear cuenta gratis</ButtonLink>
+-          <ButtonLink href="/internships" size="lg" variant="outline">Ver vacantes (en inglés)</ButtonLink>
++      <section className="grid gap-12 py-16 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:py-24">
++        <div>
++          <h1 className="max-w-4xl font-display text-[40px] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-[60px]">Encuentre la pasantía que lo empieza todo.</h1>
++          <p className="mt-6 max-w-xl text-lg text-ink-soft">Pasantías pagadas y prácticas clínicas en Jersey City y el condado de Hudson, con empresas verificadas. Solicitar siempre es gratis.</p>
++          <div className="mt-8 flex flex-wrap gap-3">
++            <ButtonLink href="/es/registro" size="lg">Crear cuenta gratis</ButtonLink>
++            <ButtonLink href="/internships" size="lg" variant="outline">Ver vacantes (en inglés)</ButtonLink>
++          </div>
+         </div>
++        <Illustration name="jersey-city" priority className="rounded-[28px]" />
+       </section>
+       <section>
+         <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Áreas</h2>
+@@ -43,19 +47,23 @@ export default function Inicio() {
+       <section className="pt-20">
+         <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Cómo funciona</h2>
+         <ol className="mt-8 grid gap-8 sm:grid-cols-3">
+-          {STEPS.map(([title, body], i) => (
++          {STEPS.map(([art, title, body], i) => (
+             <li key={title}>
+-              <span className="font-display text-5xl font-extrabold text-marigold-deep">{i + 1}</span>
++              <Illustration name={art} className="rounded-panel" />
++              <span className="mt-5 block font-display text-5xl font-extrabold text-marigold-deep">{i + 1}</span>
+               <h3 className="mt-2 font-display text-lg font-semibold">{title}</h3>
+               <p className="mt-1.5 text-[15px] text-ink-muted">{body}</p>
+             </li>
+           ))}
+         </ol>
+       </section>
+-      <section className="mt-20 rounded-[28px] bg-ink p-8 text-white sm:p-12">
+-        <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">¿Busca pasantes?</h2>
+-        <p className="mt-3 max-w-lg text-white/75">Publique su primer puesto gratis y reciba candidatos de la zona.</p>
+-        <ButtonLink href="/es/empleadores" size="lg" className="mt-6">Información para empleadores</ButtonLink>
++      <section className="mt-20 grid gap-8 rounded-[28px] bg-ink p-8 text-white sm:p-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
++        <div>
++          <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">¿Busca pasantes?</h2>
++          <p className="mt-3 max-w-lg text-white/75">Publique su primer puesto gratis y reciba candidatos de la zona.</p>
++          <ButtonLink href="/es/empleadores" size="lg" className="mt-6">Información para empleadores</ButtonLink>
++        </div>
++        <Illustration name="hire-cta" className="mx-auto max-w-[440px] sm:-my-4" />
+       </section>
+     </main>
+   );
+diff --git a/src/app/(site)/faq/page.tsx b/src/app/(site)/faq/page.tsx
+index 8ca31d0..90b1679 100644
+--- a/src/app/(site)/faq/page.tsx
++++ b/src/app/(site)/faq/page.tsx
+@@ -2,6 +2,7 @@ import type { Metadata } from "next";
+ import { connectDB } from "@/lib/db";
+ import { Faq } from "@/lib/models";
+ import { EmptyState } from "@/components/ui/empty";
++import { Illustration } from "@/components/ui/illustration";
+ 
+ export const metadata: Metadata = { title: "Frequently asked questions" };
+ 
+@@ -15,7 +16,10 @@ export default async function FaqPage() {
+   ];
+   return (
+     <main id="main" className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+-      <h1 className="font-display text-4xl font-bold tracking-[-0.03em]">Questions, answered</h1>
++      <div className="flex items-end justify-between gap-6 border-b border-line">
++        <h1 className="pb-6 font-display text-4xl font-bold tracking-[-0.03em]">Questions, answered</h1>
++        <Illustration name="questions" priority className="w-[150px] shrink-0 sm:w-[260px]" />
++      </div>
+       {!faqs.length && (
+         <div className="mt-8">
+           <EmptyState title="No FAQs yet" />
+diff --git a/src/app/(site)/for-employers/page.tsx b/src/app/(site)/for-employers/page.tsx
+index b054629..d730d58 100644
+--- a/src/app/(site)/for-employers/page.tsx
++++ b/src/app/(site)/for-employers/page.tsx
+@@ -1,15 +1,16 @@
+ import type { Metadata } from "next";
+ import { ButtonLink } from "@/components/ui/button";
++import { Illustration } from "@/components/ui/illustration";
+ import { RouteTracker } from "@/components/ui/route-tracker";
+ 
+ export const metadata: Metadata = { title: "Hire interns", description: "Post internships, review complete student profiles and manage your hiring pipeline." };
+ 
+ const steps = [
+-  { title: "Create your company page", body: "Add your details and logo. Our team verifies every company, usually within a business day." },
+-  { title: "Post an internship", body: "Describe the role, set the hourly pay, add screening questions. Matching students are alerted right away." },
+-  { title: "Review and shortlist", body: "See complete profiles, tailored resumes and answers side by side. Rate, add notes, filter by skills." },
+-  { title: "Interview and hire", body: "Send interview invitations with date, time and link. Candidates are emailed and notified at every step." },
+-];
++  { art: "hire-company", title: "Create your company page", body: "Add your details and logo. Our team verifies every company, usually within a business day." },
++  { art: "hire-post", title: "Post an internship", body: "Describe the role, set the hourly pay, add screening questions. Matching students are alerted right away." },
++  { art: "hire-review", title: "Review and shortlist", body: "See complete profiles, tailored resumes and answers side by side. Rate, add notes, filter by skills." },
++  { art: "hire-interview", title: "Interview and hire", body: "Send interview invitations with date, time and link. Candidates are emailed and notified at every step." },
++] as const;
+ 
+ export default function ForEmployers() {
+   return (
+@@ -48,7 +49,8 @@ export default function ForEmployers() {
+         <ol className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+           {steps.map((s, i) => (
+             <li key={s.title}>
+-              <span className="font-display text-5xl font-extrabold text-marigold">{i + 1}</span>
++              <Illustration name={s.art} className="rounded-panel" />
++              <span className="mt-5 block font-display text-5xl font-extrabold text-marigold">{i + 1}</span>
+               <h3 className="mt-2 font-display text-lg font-semibold">{s.title}</h3>
+               <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{s.body}</p>
+             </li>
+diff --git a/src/app/(site)/internships/page.tsx b/src/app/(site)/internships/page.tsx
+index 9917772..489193d 100644
+--- a/src/app/(site)/internships/page.tsx
++++ b/src/app/(site)/internships/page.tsx
+@@ -70,6 +70,7 @@ export default async function InternshipsPage({ searchParams }: { searchParams:
+             </ListingList>
+           ) : (
+             <EmptyState
++              art="empty-search"
+               title="No internships match these filters"
+               body="Remove a filter or two, or search for a broader skill. Or set an alert and we'll email you when a match is posted."
+               action={
+diff --git a/src/app/(site)/notifications/page.tsx b/src/app/(site)/notifications/page.tsx
+index 1ba98fd..6e69009 100644
+--- a/src/app/(site)/notifications/page.tsx
++++ b/src/app/(site)/notifications/page.tsx
+@@ -7,7 +7,6 @@ import { EmptyState } from "@/components/ui/empty";
+ import { Pagination } from "@/components/ui/pagination";
+ import { NotificationActions, MarkAllRead } from "./actions";
+ import { cn, toInt } from "@/lib/utils";
+-import { Bell } from "lucide-react";
+ 
+ export const metadata: Metadata = { title: "Notifications" };
+ 
+@@ -70,7 +69,7 @@ export default async function Notifications({ searchParams }: { searchParams: Pr
+           ))}
+         </div>
+       ) : (
+-        <EmptyState icon={<Bell size={28} />} title={sp.filter === "unread" ? "No unread notifications" : "No notifications yet"} body="Application updates, messages and new matches will show up here." />
++        <EmptyState art="empty-alerts" title={sp.filter === "unread" ? "No unread notifications" : "No notifications yet"} body="Application updates, messages and new matches will show up here." />
+       )}
+       <Pagination page={page} pages={Math.ceil(total / 30)} basePath="/notifications" params={sp} />
+     </main>
+diff --git a/src/app/(site)/p/[slug]/page.tsx b/src/app/(site)/p/[slug]/page.tsx
+index 05e3614..5809316 100644
+--- a/src/app/(site)/p/[slug]/page.tsx
++++ b/src/app/(site)/p/[slug]/page.tsx
+@@ -4,6 +4,10 @@ import { notFound } from "next/navigation";
+ import { connectDB } from "@/lib/db";
+ import { Page } from "@/lib/models";
+ import { Markdown } from "@/components/ui/markdown";
++import { Illustration, type IllustrationName } from "@/components/ui/illustration";
++
++/** Pages with a picture at the top. Legal pages stay plain. */
++const ART: Record<string, IllustrationName> = { about: "jersey-city", contact: "contact" };
+ 
+ async function load(slug: string) {
+   await connectDB();
+@@ -18,10 +22,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
+ export default async function StaticPage({ params }: { params: Promise<{ slug: string }> }) {
+   const p = await load((await params).slug);
+   if (!p) notFound();
++  const art = ART[p.slug];
+   return (
+     <main id="main" className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+       <h1 className="font-display text-4xl font-bold tracking-[-0.03em]">{p.title}</h1>
+       <p className="mt-2 text-sm text-ink-muted">Last updated {fmtDate(p.updatedAt, "long")}</p>
++      {art && <Illustration name={art} priority className="mt-8 aspect-[16/10] rounded-panel object-cover object-bottom" />}
+       <Markdown source={p.body} className="mt-8" />
+     </main>
+   );
+diff --git a/src/app/(site)/page.tsx b/src/app/(site)/page.tsx
+index aa14ae4..32bb267 100644
+--- a/src/app/(site)/page.tsx
++++ b/src/app/(site)/page.tsx
+@@ -1,5 +1,5 @@
+ import Link from "next/link";
+-import { Search, MapPin, BadgeCheck, ShieldCheck, MessageSquareText, Sparkles } from "lucide-react";
++import { Search, MapPin, BadgeCheck, ShieldCheck } from "lucide-react";
+ import { connectDB } from "@/lib/db";
+ import { Internship, Company, Testimonial, Faq } from "@/lib/models";
+ import { studentMatcher } from "@/lib/queries/match-context";
+@@ -11,6 +11,7 @@ import { RouteTracker } from "@/components/ui/route-tracker";
+ import { ButtonLink, buttonClass } from "@/components/ui/button";
+ import { CompanyLogo, Avatar } from "@/components/ui/avatar";
+ import { EmptyState } from "@/components/ui/empty";
++import { Illustration } from "@/components/ui/illustration";
+ import { MIN_ROLES_TO_SHOW_COUNT } from "@/lib/constants";
+ import { expandFields } from "@/lib/taxonomy-defaults";
+ import { SearchSuggest } from "@/components/search-suggest";
+@@ -140,42 +141,48 @@ export default async function Home() {
+             ))}
+           </ListingList>
+         ) : (
+-          <EmptyState title="New listings are on their way" body="Companies are setting up right now. Create your profile so we can alert you the moment a match is posted." action={<ButtonLink href="/register">Create a profile</ButtonLink>} />
++          <EmptyState art="empty-listings" title="New listings are on their way" body="Companies are setting up right now. Create your profile so we can alert you the moment a match is posted." action={<ButtonLink href="/register">Create a profile</ButtonLink>} />
+         )}
+       </section>
+ 
+       {/* Categories */}
+       <section className="mx-auto max-w-7xl px-4 pt-20 sm:px-6">
+-        <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Explore by field</h2>
+-        <div className="mt-6 flex flex-wrap gap-2.5">
+-          {categories.map((c) => (
+-            <Link
+-              key={c}
+-              href={`/internships?category=${encodeURIComponent(c)}`}
+-              className="group inline-flex items-center gap-2 rounded-full border border-line bg-paper-raised px-4 py-2 text-[15px] font-medium text-ink transition-colors hover:border-ink hover:bg-ink hover:text-white"
+-            >
+-              {c}
+-              {showCounts && <span className="ml-1 rounded-full bg-paper-sunk px-2 py-0.5 text-xs font-semibold text-ink-soft group-hover:bg-marigold group-hover:text-ink">{countBy.get(c) ?? 0}</span>}
+-            </Link>
+-          ))}
++        <div className="grid gap-10 lg:grid-cols-[1fr_400px] lg:items-center lg:gap-16">
++          <div>
++            <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Explore by field</h2>
++            <div className="mt-6 flex flex-wrap gap-2.5">
++              {categories.map((c) => (
++                <Link
++                  key={c}
++                  href={`/internships?category=${encodeURIComponent(c)}`}
++                  className="group inline-flex items-center gap-2 rounded-full border border-line bg-paper-raised px-4 py-2 text-[15px] font-medium text-ink transition-colors hover:border-ink hover:bg-ink hover:text-white"
++                >
++                  {c}
++                  {showCounts && <span className="ml-1 rounded-full bg-paper-sunk px-2 py-0.5 text-xs font-semibold text-ink-soft group-hover:bg-marigold group-hover:text-ink">{countBy.get(c) ?? 0}</span>}
++                </Link>
++              ))}
++            </div>
++          </div>
++          <Illustration name="fields" className="hidden lg:block" />
+         </div>
+       </section>
+ 
+       {/* How it works — a real sequence */}
+       <section className="mx-auto max-w-7xl px-4 pt-24 sm:px-6">
+-        <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
++        <div className="grid gap-10">
+           <div>
+             <h2 className="font-display text-3xl font-bold tracking-[-0.02em] sm:text-4xl">From profile to offer in three steps</h2>
+             <p className="mt-3 text-ink-muted">Build your profile once. Every application after that takes about two minutes.</p>
+           </div>
+           <ol className="grid gap-8 sm:grid-cols-3">
+-            {[
+-              { icon: Sparkles, title: "Build your profile", body: "Add skills, projects and a PDF resume. Your profile strength shows exactly what to add next." },
+-              { icon: BadgeCheck, title: "Apply to verified roles", body: "Every company is checked by our team. Apply with your saved profile or a tailored resume." },
+-              { icon: MessageSquareText, title: "Hear back, every time", body: "Track each application stop by stop, message employers and get interview invites by email." },
+-            ].map((s, i) => (
+-              <li key={s.title} className="relative">
+-                <span className="font-display text-5xl font-extrabold text-marigold">{i + 1}</span>
++            {([
++              { art: "step-profile", title: "Build your profile", body: "Add skills, projects and a PDF resume. Your profile strength shows exactly what to add next." },
++              { art: "step-apply", title: "Apply to verified roles", body: "Every company is checked by our team. Apply with your saved profile or a tailored resume." },
++              { art: "step-hear-back", title: "Hear back, every time", body: "Track each application stop by stop, message employers and get interview invites by email." },
++            ] as const).map((s, i) => (
++              <li key={s.title}>
++                <Illustration name={s.art} className="rounded-panel" />
++                <span className="mt-5 block font-display text-5xl font-extrabold text-marigold">{i + 1}</span>
+                 <h3 className="mt-2 font-display text-lg font-semibold">{s.title}</h3>
+                 <p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{s.body}</p>
+               </li>
+@@ -230,40 +237,44 @@ export default async function Home() {
+ 
+       {/* Employer CTA */}
+       <section className="mx-auto max-w-7xl px-4 pt-24 sm:px-6">
+-        <div className="grid gap-8 overflow-hidden rounded-[28px] bg-ink p-8 text-white sm:p-12 lg:grid-cols-[1.3fr_1fr] lg:items-center">
++        <div className="grid gap-8 overflow-hidden rounded-[28px] bg-ink p-8 text-white sm:p-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+           <div>
+             <h2 className="font-display text-3xl font-bold tracking-[-0.02em] sm:text-4xl">Hiring interns? Post your first role free.</h2>
+             <p className="mt-3 max-w-lg text-white/70">Reach students who've already built complete profiles. Shortlist, schedule interviews and message candidates from one pipeline.</p>
++            <div className="mt-8 flex flex-wrap gap-3">
++              <ButtonLink href="/register?role=employer" size="lg">
++                Start hiring
++              </ButtonLink>
++              <ButtonLink href="/for-employers" size="lg" variant="ghost" className="text-white hover:bg-white/10">
++                How it works
++              </ButtonLink>
++            </div>
+           </div>
+-          <div className="flex flex-wrap gap-3 lg:justify-end">
+-            <ButtonLink href="/register?role=employer" size="lg">
+-              Start hiring
+-            </ButtonLink>
+-            <ButtonLink href="/for-employers" size="lg" variant="ghost" className="text-white hover:bg-white/10">
+-              How it works
+-            </ButtonLink>
+-          </div>
++          <Illustration name="hire-cta" className="mx-auto max-w-[440px] sm:-my-4" />
+         </div>
+       </section>
+ 
+       {/* FAQ teaser */}
+       {faqs.length > 0 && (
+-        <section className="mx-auto max-w-3xl px-4 pt-24 sm:px-6">
+-          <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Questions, answered</h2>
+-          <div className="mt-6 divide-y divide-line border-y border-line">
+-            {faqs.map((f) => (
+-              <details key={String(f._id)} className="group py-4">
+-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink">
+-                  {f.question}
+-                  <span className="text-xl leading-none text-ink-muted transition-transform group-open:rotate-45">+</span>
+-                </summary>
+-                <p className="mt-3 whitespace-pre-line text-[15px] leading-relaxed text-ink-muted">{f.answer}</p>
+-              </details>
+-            ))}
++        <section className="mx-auto grid max-w-7xl gap-12 px-4 pt-24 sm:px-6 lg:grid-cols-[400px_1fr] lg:items-center lg:gap-20">
++          <Illustration name="questions" className="hidden lg:block" />
++          <div>
++            <h2 className="font-display text-3xl font-bold tracking-[-0.02em]">Questions, answered</h2>
++            <div className="mt-6 divide-y divide-line border-y border-line">
++              {faqs.map((f) => (
++                <details key={String(f._id)} className="group py-4">
++                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink">
++                    {f.question}
++                    <span className="text-xl leading-none text-ink-muted transition-transform group-open:rotate-45">+</span>
++                  </summary>
++                  <p className="mt-3 whitespace-pre-line text-[15px] leading-relaxed text-ink-muted">{f.answer}</p>
++                </details>
++              ))}
++            </div>
++            <Link href="/faq" className="mt-4 inline-block text-[15px] font-semibold text-sky hover:underline">
++              Read all FAQs
++            </Link>
+           </div>
+-          <Link href="/faq" className="mt-4 inline-block text-[15px] font-semibold text-sky hover:underline">
+-            Read all FAQs
+-          </Link>
+         </section>
+       )}
+     </main>
+diff --git a/src/app/(site)/student/alerts/page.tsx b/src/app/(site)/student/alerts/page.tsx
+index baea124..c40e89e 100644
+--- a/src/app/(site)/student/alerts/page.tsx
++++ b/src/app/(site)/student/alerts/page.tsx
+@@ -42,7 +42,7 @@ export default async function Alerts() {
+           ))}
+         </ul>
+       ) : (
+-        <EmptyState icon={<BellRing size={28} />} title="No alerts yet" body="Search or filter internships, then tap “Alert me” to get new matches by email." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
++        <EmptyState art="empty-alerts" title="No alerts yet" body="Search or filter internships, then tap “Alert me” to get new matches by email." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
+       )}
+     </>
+   );
+diff --git a/src/app/(site)/student/applications/page.tsx b/src/app/(site)/student/applications/page.tsx
+index 6fbea1b..ef5a0d8 100644
+--- a/src/app/(site)/student/applications/page.tsx
++++ b/src/app/(site)/student/applications/page.tsx
+@@ -70,7 +70,7 @@ export default async function MyApplications({ searchParams }: { searchParams: P
+           ))}
+         </ul>
+       ) : (
+-        <EmptyState title={all.length ? "Nothing in this group" : "You haven't applied yet"} body={all.length ? "Try another tab." : "Find a role that fits and apply in a couple of minutes."} action={!all.length && <ButtonLink href="/internships">Browse internships</ButtonLink>} />
++        <EmptyState art="empty-applications" title={all.length ? "Nothing in this group" : "You haven't applied yet"} body={all.length ? "Try another tab." : "Find a role that fits and apply in a couple of minutes."} action={!all.length && <ButtonLink href="/internships">Browse internships</ButtonLink>} />
+       )}
+     </>
+   );
+diff --git a/src/app/(site)/student/page.tsx b/src/app/(site)/student/page.tsx
+index 949bdff..a838395 100644
+--- a/src/app/(site)/student/page.tsx
++++ b/src/app/(site)/student/page.tsx
+@@ -2,7 +2,7 @@ import type { Metadata } from "next";
+ import Link from "next/link";
+ import { formatDistanceToNowStrict } from "date-fns";
+ import { fmtDate } from "@/lib/dates";
+-import { CalendarClock, Video, Phone, MapPin } from "lucide-react";
++import { Video, Phone, MapPin } from "lucide-react";
+ import { requireRole } from "@/lib/session";
+ import { Application, StudentProfile, Internship } from "@/lib/models";
+ import { profileCompletion } from "@/lib/profile";
+@@ -145,7 +145,7 @@ export default async function StudentHome() {
+           </ul>
+         ) : (
+           <EmptyState
+-            icon={<CalendarClock size={28} />}
++            art="empty-applications"
+             title="No active applications"
+             body="Applications you send show up here with a live status, so you always know where you stand."
+             action={<ButtonLink href="/internships">Browse internships</ButtonLink>}
+@@ -168,7 +168,7 @@ export default async function StudentHome() {
+             ))}
+           </ListingList>
+         ) : (
+-          <EmptyState title="Add skills to get matches" body="We recommend internships based on your skills and preferences." action={<ButtonLink href="/student/profile#skills" variant="outline">Add skills</ButtonLink>} />
++          <EmptyState art="empty-listings" title="Add skills to get matches" body="We recommend internships based on your skills and preferences." action={<ButtonLink href="/student/profile#skills" variant="outline">Add skills</ButtonLink>} />
+         )}
+       </Section>
+ 
+diff --git a/src/app/(site)/student/saved/page.tsx b/src/app/(site)/student/saved/page.tsx
+index 80eedf8..27107c1 100644
+--- a/src/app/(site)/student/saved/page.tsx
++++ b/src/app/(site)/student/saved/page.tsx
+@@ -7,7 +7,6 @@ import { PageHeader } from "@/components/layout/dash-shell";
+ import { InternshipRow, ListingList } from "@/components/internship-row";
+ import { EmptyState } from "@/components/ui/empty";
+ import { ButtonLink } from "@/components/ui/button";
+-import { Bookmark } from "lucide-react";
+ 
+ export const metadata: Metadata = { title: "Saved internships" };
+ 
+@@ -37,7 +36,7 @@ export default async function Saved() {
+           ))}
+         </ListingList>
+       ) : (
+-        <EmptyState icon={<Bookmark size={28} />} title="Nothing saved yet" body="Tap the bookmark on any listing to keep it here." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
++        <EmptyState art="empty-saved" title="Nothing saved yet" body="Tap the bookmark on any listing to keep it here." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
+       )}
+       {closed.length > 0 && (
+         <section className="mt-12">
+diff --git a/src/app/not-found.tsx b/src/app/not-found.tsx
+index ae5154a..68bca4b 100644
+--- a/src/app/not-found.tsx
++++ b/src/app/not-found.tsx
+@@ -1,16 +1,14 @@
+ import { ButtonLink } from "@/components/ui/button";
+-import { RouteTracker } from "@/components/ui/route-tracker";
++import { Illustration } from "@/components/ui/illustration";
+ 
+ export default function NotFound() {
+   return (
+     <main id="main" className="mx-auto flex min-h-screen max-w-xl flex-col justify-center px-6">
++      <Illustration name="wrong-turn" priority className="mb-6 max-w-[380px]" />
+       <p className="font-display text-7xl font-extrabold tracking-tight text-ink">404</p>
+       <h1 className="mt-3 font-display text-2xl font-bold">This page took a different route</h1>
+       <p className="mt-2 text-ink-muted">The link may be old, or the listing may have closed.</p>
+-      <div className="my-8 max-w-sm opacity-70">
+-        <RouteTracker status="withdrawn" timeline={[{ status: "viewed" }]} compact />
+-      </div>
+-      <div className="flex gap-2">
++      <div className="mt-8 flex gap-2">
+         <ButtonLink href="/internships">Browse internships</ButtonLink>
+         <ButtonLink href="/" variant="ghost">
+           Go home
+diff --git a/src/components/ui/empty.tsx b/src/components/ui/empty.tsx
+index 2ff4a0b..12a8946 100644
+--- a/src/components/ui/empty.tsx
++++ b/src/components/ui/empty.tsx
+@@ -1,8 +1,10 @@
+ import type { ReactNode } from "react";
++import { Illustration, type IllustrationName } from "@/components/ui/illustration";
+ 
+-export function EmptyState({ title, body, action, icon }: { title: string; body?: ReactNode; action?: ReactNode; icon?: ReactNode }) {
++export function EmptyState({ title, body, action, icon, art }: { title: string; body?: ReactNode; action?: ReactNode; icon?: ReactNode; art?: IllustrationName }) {
+   return (
+     <div className="flex flex-col items-start gap-3 rounded-panel border border-dashed border-line bg-paper-raised/60 px-6 py-10 sm:items-center sm:text-center">
++      {art && <Illustration name={art} className="w-[180px]" />}
+       {icon && <div className="text-ink-muted">{icon}</div>}
+       <h3 className="font-display text-lg font-semibold text-ink">{title}</h3>
+       {body && <p className="max-w-md text-[15px] text-ink-muted">{body}</p>}
+diff --git a/src/components/ui/illustration.tsx b/src/components/ui/illustration.tsx
+new file mode 100644
+index 0000000..bb7ce8e
+--- /dev/null
++++ b/src/components/ui/illustration.tsx
+@@ -0,0 +1,45 @@
++import Image from "next/image";
++import { cn } from "@/lib/utils";
++
++/** Width and height of every file in public/illustrations, so the page keeps its shape while they load. */
++const SIZES = {
++  "step-profile": [480, 320],
++  "step-apply": [480, 320],
++  "step-hear-back": [480, 320],
++  "hire-company": [480, 320],
++  "hire-post": [480, 320],
++  "hire-review": [480, 320],
++  "hire-interview": [480, 320],
++  "hire-cta": [480, 300],
++  fields: [554, 362],
++  "jersey-city": [640, 520],
++  street: [720, 260],
++  questions: [480, 400],
++  contact: [480, 320],
++  grant: [480, 320],
++  desk: [560, 340],
++  "wrong-turn": [480, 300],
++  "cover-resume": [960, 600],
++  "cover-interview": [960, 600],
++  "cover-healthcare": [960, 600],
++  "cover-search": [960, 600],
++  "cover-guide": [960, 600],
++  "cover-offer": [960, 600],
++  "empty-search": [240, 160],
++  "empty-listings": [240, 160],
++  "empty-applications": [240, 160],
++  "empty-interviews": [240, 160],
++  "empty-saved": [240, 160],
++  "empty-alerts": [240, 160],
++  "empty-guides": [240, 160],
++  "empty-people": [240, 160],
++  "empty-company": [240, 160],
++} as const;
++
++export type IllustrationName = keyof typeof SIZES;
++
++/** A drawing from public/illustrations. Decorative: the text beside it says the same thing, so screen readers skip it. */
++export function Illustration({ name, className, priority }: { name: IllustrationName; className?: string; priority?: boolean }) {
++  const [width, height] = SIZES[name];
++  return <Image src={`/illustrations/${name}.svg`} alt="" width={width} height={height} priority={priority} className={cn("h-auto w-full", className)} />;
++}
+diff --git a/src/lib/post-cover.ts b/src/lib/post-cover.ts
+new file mode 100644
+index 0000000..ad182dc
+--- /dev/null
++++ b/src/lib/post-cover.ts
+@@ -0,0 +1,19 @@
++import type { IllustrationName } from "@/components/ui/illustration";
++
++/** First match wins, so the more specific topics come first. */
++const TOPICS: [RegExp, IllustrationName][] = [
++  [/\b(resumes?|résumés?|cv|cover letters?|portfolios?)\b/i, "cover-resume"],
++  [/\binterview/i, "cover-interview"],
++  [/\b(offers?|salary|pay|paid|negotiat\w*|hired)\b/i, "cover-offer"],
++  [/\b(health\w*|medical|clinic\w*|phlebotom\w*|patients?|ekg|externships?|nurs\w*)\b/i, "cover-healthcare"],
++  [/\b(search\w*|find\w*|apply\w*|applications?|listings?)\b/i, "cover-search"],
++];
++
++/** The drawing to show when an article has no cover photo of its own. The title counts before the tags. */
++export function postCover(post: { title?: string | null; tags?: string[] | null }): IllustrationName {
++  for (const text of [post.title ?? "", (post.tags ?? []).join(" ")]) {
++    const hit = TOPICS.find(([re]) => re.test(text));
++    if (hit) return hit[1];
++  }
++  return "cover-guide";
++}
