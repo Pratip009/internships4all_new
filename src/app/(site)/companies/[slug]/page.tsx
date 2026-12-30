@@ -97,7 +97,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             ))}
           </CardGrid>
         ) : (
-          <EmptyState title="No open internships right now" body="Check back soon — new roles are posted every week." />
+          <EmptyState art="empty-listings" title="No open internships right now" body="Check back soon — new roles are posted every week." />
         )}
       </section>
       <div className="mt-10">

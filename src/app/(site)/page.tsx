@@ -62,7 +62,7 @@ export default async function Home() {
             </div>
           </div>
           <div className="relative max-[899px]:-order-1">
-            <div className="relative aspect-[4/3.4] overflow-hidden rounded-3xl shadow-[0_30px_60px_rgba(11,18,32,.18)] max-[899px]:aspect-[16/10]">
+            <div className="relative aspect-[4/3.4] overflow-hidden rounded-3xl shadow-[0_30px_60px_rgba(11,18,32,.18)] max-[899px]:aspect-[16/10] max-[599px]:aspect-square">
               <Photo name="applicant-at-laptop" alt="Young professional smiling while working on a laptop at an office desk" priority />
             </div>
             <div className="absolute bottom-3 left-3 w-[min(300px,80%)] rounded-panel border border-line bg-paper-raised px-4 py-3.5 shadow-[0_18px_40px_rgba(11,18,32,.18)] min-[1240px]:-left-7 min-[900px]:bottom-7">
@@ -104,7 +104,7 @@ export default async function Home() {
             ))}
           </CardGrid>
         ) : (
-          <EmptyState title="New roles are on their way" body="Local employers are setting up now. Create your profile and we'll email you when a match is posted." action={<ButtonLink href={resumeHref}>Create a profile</ButtonLink>} />
+          <EmptyState art="empty-listings" title="New roles are on their way" body="Local employers are setting up now. Create your profile and we'll email you when a match is posted." action={<ButtonLink href={resumeHref}>Create a profile</ButtonLink>} />
         )}
       </Section>
 
@@ -169,7 +169,7 @@ export default async function Home() {
 
       <section className="relative flex min-h-[520px] items-end overflow-hidden text-white">
         <Photo name="jersey-city-liberty-state-park" alt="View of the Hudson River and skyline from Liberty State Park, Jersey City" sizes="100vw" plain />
-        <div aria-hidden className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,18,32,.9),rgba(11,18,32,.62)_60%,rgba(11,18,32,.25))]" />
+        <div aria-hidden className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,18,32,.94),rgba(11,18,32,.82)_45%,rgba(11,18,32,.2))] max-[899px]:bg-ink/80 max-[899px]:bg-none" />
         <div className={`${WRAP} relative py-16`}>
           <div className="max-w-[600px]">
             <p className="mb-3 text-sm font-bold">Where we work</p>

@@ -7,6 +7,8 @@ import { Post } from "@/lib/models";
 import { Markdown } from "@/components/ui/markdown";
 import { PageHead, WRAP } from "@/components/site/blocks";
 import { ButtonLink } from "@/components/ui/button";
+import { Illustration } from "@/components/ui/illustration";
+import { postCover } from "@/lib/post-cover";
 
 async function load(slug: string) {
   await connectDB();
@@ -35,7 +37,11 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
         }
       />
       <div className={`${WRAP} max-w-[840px] pb-20 pt-10`}>
-      {p.cover?.url && <Image src={p.cover.url} alt="" width={1200} height={700} className="mb-10 w-full rounded-panel" priority />}
+      {p.cover?.url ? (
+        <Image src={p.cover.url} alt="" width={1200} height={700} className="mb-10 w-full rounded-panel" priority />
+      ) : (
+        <Illustration name={postCover(p)} priority className="mb-10 aspect-[16/10] rounded-panel object-cover" />
+      )}
       <Markdown source={p.body} />
       <div className="mt-16 rounded-panel bg-sky p-8 text-white">
         <p className="text-2xl font-extrabold">Ready to put this into practice?</p>

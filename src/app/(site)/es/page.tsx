@@ -58,7 +58,7 @@ export default function Inicio() {
       </section>
       <Section>
         <SecHead eyebrow="Cómo funciona" title="Tres pasos sencillos" />
-        <Steps items={STEPS} />
+        <Steps items={STEPS} art={["step-profile", "step-apply", "step-hear-back"]} />
       </Section>
       <Section alt>
         <SecHead eyebrow="Áreas" title="Busque puestos en su área" />

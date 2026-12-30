@@ -42,7 +42,7 @@ export default async function Alerts() {
           ))}
         </ul>
       ) : (
-        <EmptyState icon={<BellRing size={28} />} title="No alerts yet" body="Search or filter internships, then tap “Alert me” to get new matches by email." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
+        <EmptyState art="empty-alerts" title="No alerts yet" body="Search or filter internships, then tap “Alert me” to get new matches by email." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
       )}
     </>
   );

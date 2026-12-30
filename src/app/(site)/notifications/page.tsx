@@ -8,7 +8,6 @@ import { EmptyState } from "@/components/ui/empty";
 import { Pagination } from "@/components/ui/pagination";
 import { NotificationActions, MarkAllRead } from "./actions";
 import { cn, toInt } from "@/lib/utils";
-import { Bell } from "lucide-react";
 
 export const metadata: Metadata = { title: "Notifications" };
 
@@ -70,7 +69,7 @@ export default async function Notifications({ searchParams }: { searchParams: Pr
           ))}
         </div>
       ) : (
-        <EmptyState icon={<Bell size={28} />} title={sp.filter === "unread" ? "No unread notifications" : "No notifications yet"} body="Application updates, messages and new matches will show up here." />
+        <EmptyState art="empty-alerts" title={sp.filter === "unread" ? "No unread notifications" : "No notifications yet"} body="Application updates, messages and new matches will show up here." />
       )}
       <Pagination page={page} pages={Math.ceil(total / 30)} basePath="/notifications" params={sp} />
       </div>

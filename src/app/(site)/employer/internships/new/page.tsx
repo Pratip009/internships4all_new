@@ -15,7 +15,7 @@ export default async function NewInternship() {
   const user = await requireRole("employer");
   const [company, categories, locations] = await Promise.all([Company.findOne({ owner: user.id }).select("verificationStatus suspended").lean(), getTaxonomy("category"), getTaxonomy("location")]);
   if (!company)
-    return <EmptyState title="Set up your company first" body="Listings show your company details, so add those before posting." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />;
+    return <EmptyState art="empty-company" title="Set up your company first" body="Listings show your company details, so add those before posting." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />;
   return (
     <>
       <PageHeader title="Post an internship" description="Clear, specific listings get more relevant applicants." />

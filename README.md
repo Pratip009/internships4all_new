@@ -50,7 +50,7 @@ Pay rules are in `src/lib/constants.ts` (`MIN_HOURLY_PAY`): review the minimum e
 
 ## Design
 
-- **Photos:** add them to `public/photos` using the names in the README there, then restart or redeploy. Until then a blue brand panel shows instead.
+- **Photos:** add them to `public/photos` using the names in the README there, then restart or redeploy. Until then a matching drawing from `public/illustrations` shows instead.
 - **Words on public pages:** `src/lib/site-content.ts`. The About page and FAQs are edited in Admin → Content.
 - **Shared pieces** (blue page header, cards, sections): `src/components/site/`. Colors: `tailwind.config.ts`.
 - **Contact form:** sends to the support email in Admin → Settings, and is hidden until that is set. It needs `RESEND_API_KEY`.

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { formatDistanceToNowStrict } from "date-fns";
 import { fmtDate } from "@/lib/dates";
-import { CalendarClock, Video, Phone, MapPin } from "lucide-react";
+import { Video, Phone, MapPin } from "lucide-react";
 import { requireRole } from "@/lib/session";
 import { Application, StudentProfile, Internship } from "@/lib/models";
 import { profileCompletion } from "@/lib/profile";
@@ -145,7 +145,7 @@ export default async function StudentHome() {
           </ul>
         ) : (
           <EmptyState
-            icon={<CalendarClock size={28} />}
+            art="empty-applications"
             title="No active applications"
             body="Applications you send show up here with a live status, so you always know where you stand."
             action={<ButtonLink href="/internships">Browse internships</ButtonLink>}
@@ -168,7 +168,7 @@ export default async function StudentHome() {
             ))}
           </CardGrid>
         ) : (
-          <EmptyState title="Add skills to get matches" body="We recommend internships based on your skills and preferences." action={<ButtonLink href="/student/profile#skills" variant="outline">Add skills</ButtonLink>} />
+          <EmptyState art="empty-listings" title="Add skills to get matches" body="We recommend internships based on your skills and preferences." action={<ButtonLink href="/student/profile#skills" variant="outline">Add skills</ButtonLink>} />
         )}
       </Section>
 

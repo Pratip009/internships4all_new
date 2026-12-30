@@ -72,6 +72,7 @@ export default async function InternshipsPage({ searchParams }: { searchParams: 
             </CardGrid>
           ) : (
             <EmptyState
+              art="empty-search"
               title="No roles match these filters"
               body="Remove a filter or two, or search for a broader skill. Or set an alert and we'll email you when a match is posted."
               action={

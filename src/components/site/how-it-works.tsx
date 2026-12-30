@@ -3,8 +3,13 @@
 import { useId, useState, type KeyboardEvent } from "react";
 import { cn } from "@/lib/utils";
 import { HOW_IT_WORKS } from "@/lib/site-content";
+import { Illustration } from "@/components/ui/illustration";
 
 const TABS = [["applicants", "For applicants"], ["employers", "For employers"]] as const;
+const ART = {
+  applicants: ["step-profile", "step-apply", "step-hear-back"],
+  employers: ["hire-company", "hire-post", "hire-review"],
+} as const;
 
 export function HowItWorks() {
   const [tab, setTab] = useState<"applicants" | "employers">("applicants");
@@ -27,12 +32,15 @@ export function HowItWorks() {
       <div id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-${tab}`}>
       <ol className="grid gap-[18px] md:grid-cols-3">
         {HOW_IT_WORKS[tab].map((s, i) => (
-          <li key={s.title} className="rounded-panel border border-line bg-paper-raised p-[22px]">
-            <span aria-hidden className="mb-4 grid h-9 w-9 place-items-center rounded-full bg-sky-soft font-extrabold text-sky">
-              {i + 1}
-            </span>
-            <h3 className="mb-1.5 text-[19px] font-bold">{s.title}</h3>
-            <p className="text-ink-muted">{s.text}</p>
+          <li key={s.title} className="overflow-hidden rounded-panel border border-line bg-paper-raised">
+            {ART[tab][i] && <Illustration name={ART[tab][i]} />}
+            <div className="p-[22px]">
+              <span aria-hidden className="mb-4 grid h-9 w-9 place-items-center rounded-full bg-sky-soft font-extrabold text-sky">
+                {i + 1}
+              </span>
+              <h3 className="mb-1.5 text-[19px] font-bold">{s.title}</h3>
+              <p className="text-ink-muted">{s.text}</p>
+            </div>
           </li>
         ))}
       </ol>

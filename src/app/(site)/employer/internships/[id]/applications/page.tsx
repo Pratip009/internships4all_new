@@ -113,7 +113,7 @@ export default async function Applicants({ params, searchParams }: { params: Pro
         </select>
         <button className="h-10 rounded-field bg-sky px-4 text-[15px] font-semibold text-white">Apply</button>
       </form>
-      {rows.length ? <CandidateTable rows={serialize(rows)} /> : <EmptyState title="No applicants here" body={sp.q || sp.skill ? "Try clearing the search or skill filter." : "Applicants in this stage will show up here."} />}
+      {rows.length ? <CandidateTable rows={serialize(rows)} /> : <EmptyState art="empty-people" title="No applicants here" body={sp.q || sp.skill ? "Try clearing the search or skill filter." : "Applicants in this stage will show up here."} />}
     </>
   );
 }

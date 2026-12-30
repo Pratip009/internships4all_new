@@ -10,7 +10,6 @@ import { Avatar } from "@/components/ui/avatar";
 import { StatusPill, ListingStatus } from "@/components/ui/status";
 import { ButtonLink } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty";
-import { Briefcase } from "lucide-react";
 
 export const metadata: Metadata = { title: "Employer dashboard" };
 
@@ -21,7 +20,7 @@ export default async function EmployerHome() {
     return (
       <>
         <PageHeader title={`Welcome, ${user.name.split(" ")[0]}`} />
-        <EmptyState icon={<Briefcase size={28} />} title="Start with your company profile" body="Students trust listings from complete, verified companies. It takes about five minutes." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />
+        <EmptyState art="empty-company" title="Start with your company profile" body="Students trust listings from complete, verified companies. It takes about five minutes." action={<ButtonLink href="/employer/company">Set up company</ButtonLink>} />
       </>
     );
 
@@ -80,7 +79,7 @@ export default async function EmployerHome() {
             ))}
           </ul>
         ) : (
-          <EmptyState title="No applicants yet" body={live.length ? "Share your listing link to reach more students." : "Publish an internship to start receiving applications."} />
+          <EmptyState art="empty-people" title="No applicants yet" body={live.length ? "Share your listing link to reach more students." : "Publish an internship to start receiving applications."} />
         )}
       </Section>
 
@@ -119,7 +118,7 @@ export default async function EmployerHome() {
             </table>
           </div>
         ) : (
-          <EmptyState title="No listings yet" action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
+          <EmptyState art="empty-listings" title="No listings yet" action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
         )}
       </Section>
     </>

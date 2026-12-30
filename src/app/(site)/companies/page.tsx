@@ -56,7 +56,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
         </ul>
       ) : (
         <div className="mt-8">
-          <EmptyState title="No companies found" body="Try a different name." />
+          <EmptyState art="empty-search" title="No companies found" body="Try a different name." />
         </div>
       )}
       <Pagination page={page} pages={Math.ceil(total / 24)} basePath="/companies" params={sp} />

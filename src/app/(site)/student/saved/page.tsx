@@ -7,7 +7,6 @@ import { PageHeader } from "@/components/layout/dash-shell";
 import { CardGrid, InternshipCard } from "@/components/internship-card";
 import { EmptyState } from "@/components/ui/empty";
 import { ButtonLink } from "@/components/ui/button";
-import { Bookmark } from "lucide-react";
 
 export const metadata: Metadata = { title: "Saved internships" };
 
@@ -34,7 +33,7 @@ export default async function Saved() {
           ))}
         </CardGrid>
       ) : (
-        <EmptyState icon={<Bookmark size={28} />} title="Nothing saved yet" body="Tap the bookmark on any listing to keep it here." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
+        <EmptyState art="empty-saved" title="Nothing saved yet" body="Tap the bookmark on any listing to keep it here." action={<ButtonLink href="/internships">Browse internships</ButtonLink>} />
       )}
       {closed.length > 0 && (
         <section className="mt-12">

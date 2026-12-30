@@ -59,7 +59,7 @@ export default async function Interviews() {
           ))}
         </div>
       ) : (
-        <EmptyState title="No upcoming interviews" body="Open a candidate and choose Schedule interview to send an invitation with date, time and meeting link." />
+        <EmptyState art="empty-interviews" title="No upcoming interviews" body="Open a candidate and choose Schedule interview to send an invitation with date, time and meeting link." />
       )}
     </>
   );

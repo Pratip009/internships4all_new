@@ -70,7 +70,7 @@ export default async function MyApplications({ searchParams }: { searchParams: P
           ))}
         </ul>
       ) : (
-        <EmptyState title={all.length ? "Nothing in this group" : "You haven't applied yet"} body={all.length ? "Try another tab." : "Find a role that fits and apply in a couple of minutes."} action={!all.length && <ButtonLink href="/internships">Browse internships</ButtonLink>} />
+        <EmptyState art="empty-applications" title={all.length ? "Nothing in this group" : "You haven't applied yet"} body={all.length ? "Try another tab." : "Find a role that fits and apply in a couple of minutes."} action={!all.length && <ButtonLink href="/internships">Browse internships</ButtonLink>} />
       )}
     </>
   );

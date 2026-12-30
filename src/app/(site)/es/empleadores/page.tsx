@@ -23,7 +23,7 @@ export default function Empleadores() {
       <PageHead home="Inicio" crumb="Para empleadores" title="Encuentre pasantes cerca de su negocio" text="Publique gratis y llegue a estudiantes y graduados de programas de capacitación en Jersey City y el condado de Hudson." />
       <Section>
         <SecHead eyebrow="Cómo funciona" title="De la publicación a la contratación" action={<ButtonLink href="/es/registro?role=employer" variant="accent" size="lg">Crear cuenta de empleador</ButtonLink>} />
-        <Steps items={STEPS} />
+        <Steps items={STEPS} art={["hire-company", "hire-post", "hire-review", "hire-interview"]} />
       </Section>
       <Section alt wrap="grid items-center gap-8 min-[900px]:grid-cols-2 min-[900px]:gap-14">
         <div className="relative aspect-[5/4] w-full overflow-hidden rounded-[22px]">

@@ -4,6 +4,7 @@ import { BadgeCheck, Banknote, DollarSign, MapPin, ShieldCheck } from "lucide-re
 import { cn } from "@/lib/utils";
 import { GRANT_RULES_URL } from "@/lib/constants";
 import { PROMISES } from "@/lib/site-content";
+import { Illustration, type IllustrationName } from "@/components/ui/illustration";
 import { Stairs } from "./stairs";
 
 export { Stairs };
@@ -159,17 +160,20 @@ export const Verified = ({ children = "Verified" }: { children?: ReactNode }) =>
   </span>
 );
 
-/** Numbered step cards. */
-export function Steps({ items }: { items: string[][] }) {
+/** Numbered step cards, each with a drawing on top when `art` lists one. */
+export function Steps({ items, art = [] }: { items: string[][]; art?: readonly IllustrationName[] }) {
   return (
     <ol className={cn("grid gap-[18px]", items.length === 4 ? "sm:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3")}>
       {items.map(([title, body], i) => (
-        <li key={title} className="rounded-panel border border-line bg-paper-raised p-[22px]">
-          <span aria-hidden className="mb-4 grid h-9 w-9 place-items-center rounded-full bg-sky-soft font-extrabold text-sky">
-            {i + 1}
-          </span>
-          <h3 className="mb-1.5 text-[19px] font-bold">{title}</h3>
-          <p className="text-ink-muted">{body}</p>
+        <li key={title} className="overflow-hidden rounded-panel border border-line bg-paper-raised">
+          {art[i] && <Illustration name={art[i]} />}
+          <div className="p-[22px]">
+            <span aria-hidden className="mb-4 grid h-9 w-9 place-items-center rounded-full bg-sky-soft font-extrabold text-sky">
+              {i + 1}
+            </span>
+            <h3 className="mb-1.5 text-[19px] font-bold">{title}</h3>
+            <p className="text-ink-muted">{body}</p>
+          </div>
         </li>
       ))}
     </ol>

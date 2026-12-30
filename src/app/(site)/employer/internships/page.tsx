@@ -54,7 +54,7 @@ export default async function MyInternships() {
           ))}
         </ul>
       ) : (
-        <EmptyState title="No internships yet" body="Post your first listing — it takes about ten minutes." action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
+        <EmptyState art="empty-listings" title="No internships yet" body="Post your first listing — it takes about ten minutes." action={<ButtonLink href="/employer/internships/new">Post an internship</ButtonLink>} />
       )}
     </>
   );

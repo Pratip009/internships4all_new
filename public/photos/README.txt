@@ -8,4 +8,4 @@ students-laptop                home page, schools section, and sign-in pages
 patient-care                   About page
 
 Restart "npm run dev" (or push, for the live site) after adding them.
-Until a photo is here, the page shows a blue brand panel in its place.
+Until a photo is here, the page shows a matching drawing (public/illustrations/scene-*.svg) in its place.
